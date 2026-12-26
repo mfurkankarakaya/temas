@@ -1,0 +1,82 @@
+/* Kelime 351-375. Seçim ve sıra: New General Service List 1.2 (Browne, Culligan, Phillips; CC BY-SA 4.0).
+   Kural önceki dosyalarla aynı. Zarflar, edatlar ve belirsiz zamirler atlandı. sira: NGSL 1.2 sıklık sırası. */
+(function () {
+  'use strict';
+  window.Temas.kelimeler([
+    { id: 'picture', en: 'picture', tr: 'resim; fotoğraf', tur: 'isim', sira: 509, bicim: 'picture, pictures', not: 'Fotoğraf çekmek {take a picture}, resim çizmek {draw a picture}. Boyayla yapılan {painting}. {pitcher} (sürahi) ile karıştırma: {picture} “pikçır” diye okunur.', cumle: {
+      genis: ['That *picture* [hangs|hang] above the sofa.', 'O resim kanepenin üstünde asılıdır.'], simdi: ['Nora [is taking|take] a *picture* of her soup.', 'Nora çorbasının fotoğrafını çekiyor.'],
+      gecmis: ['The children [drew|draw] a *picture* of me.', 'Çocuklar benim resmimi çizdi.'], gelecek: ['I [will send|send] you the *pictures* tonight.', 'Fotoğrafları bu gece sana yollarım.'] } },
+    { id: 'boy', en: 'boy', tr: 'oğlan, erkek çocuk', tur: 'isim', sira: 510, bicim: 'boy, boys', not: 'Kendi oğlun {son}: {my son}. {boyfriend} erkek arkadaş, yani sevgili. Şaşırınca {Oh boy!} da denir, çocukla ilgisi yok.', cumle: {
+      genis: ['That *boy* always [wins|win] at chess.', 'O çocuk satrançta hep kazanır.'], simdi: ['Two *boys* [are looking|look] for their ball.', 'İki oğlan topunu arıyor.'],
+      gecmis: ['A small *boy* [gave|give] me his umbrella.', 'Küçük bir oğlan bana şemsiyesini verdi.'], gelecek: ['The *boys* [will clean|clean] the garden.', 'Oğlanlar bahçeyi temizleyecek.'] } },
+    { id: 'regard', en: 'regard', tr: 'saymak, görmek (öyle kabul etmek)', tur: 'fiil', sira: 511, bicim: 'regard / regards, regarding, regarded', not: '{as} ile gelir: {regard somebody as a friend}. Konuşurken {see} ya da {think of} daha sık. Mektup sonunda {Best regards}: “Saygılarımla”.', cumle: {
+      genis: ['My cat [regards|regard] me as a servant.', 'Kedim beni hizmetçisi sayar.'], simdi: ['Nobody [is regarding|regard] this as a joke.', 'Kimse bunu şaka saymıyor.'],
+      gecmis: ['We all [regarded|regard] her as family.', 'Hepimiz onu aileden sayardık.'], gelecek: ['They [will regard|regard] this as a promise.', 'Bunu bir söz sayacaklar.'] } },
+    { id: 'organization', en: 'organization', tr: 'kuruluş, örgüt; düzen', tur: 'isim', sira: 512, bicim: 'organization, organizations', not: 'İngiltere’de {organisation} da yazılır. Fiili {organize}. Türkçedeki “organizasyon” çoğu zaman {event}: {It was a great event.}', cumle: {
+      genis: ['This *organization* [helps|help] old people.', 'Bu kuruluş yaşlılara yardım eder.'], simdi: ['The *organization* [is looking|look] for drivers.', 'Kuruluş şoför arıyor.'],
+      gecmis: ['She [started|start] the *organization* in her kitchen.', 'Kuruluşu mutfağında başlattı.'], gelecek: ['The *organization* [will open|open] a free cafe.', 'Kuruluş ücretsiz bir kafe açacak.'] } },
+    { id: 'happy', en: 'happy', tr: 'mutlu; memnun', tur: 'sıfat', sira: 513, bicim: 'happy, happier, happiest', not: 'Bir şeyden memnun {happy with}: {Are you happy with your room?} Biri adına sevinmek {happy for you}. {y} harfi {i} olur: {happier}.', cumle: {
+      genis: ['Rain [makes|make] our ducks *happy*.', 'Yağmur ördeklerimizi mutlu eder.'], simdi: ['The *happy* winners [are singing|sing].', 'Mutlu kazananlar şarkı söylüyor.'],
+      gecmis: ['She [was|be] *happy* with the result.', 'Sonuçtan memnundu.'], gelecek: ['Your grandmother [will be|be] so *happy*!', 'Büyükannen çok sevinecek!'] } },
+    { id: 'couple', en: 'couple', tr: 'çift; birkaç', tur: 'isim', sira: 514, bicim: 'couple, couples', not: 'İki kişi {couple}, iki eş eşya {pair}: {a pair of shoes}. {a couple of days} “iki üç gün” demek. Fiil çoğul da olabilir: {The couple are dancing.}', cumle: {
+      genis: ['An old *couple* [lives|live] upstairs.', 'Üst katta yaşlı bir çift oturur.'], simdi: ['A young *couple* [is dancing|dance] in the rain.', 'Genç bir çift yağmurda dans ediyor.'],
+      gecmis: ['We [waited|wait] for a *couple* of hours.', 'Birkaç saat bekledik.'], gelecek: ['The *couple* [will move|move] here in June.', 'Çift haziranda buraya taşınacak.'] } },
+    { id: 'act', en: 'act', tr: 'davranmak; oynamak (rol); harekete geçmek', tur: 'fiil', sira: 515, bicim: 'act / acts, acting, acted', not: 'Sahnede oynamak {act}, oyun oynamak {play}. Tuhaf davranmak {act strangely}. İsimleri {action} ve {actor}.', cumle: {
+      genis: ['He [acts|act] like a king at home.', 'Evde kral gibi davranır.'], simdi: ['The dog [is acting|act] very strangely.', 'Köpek çok tuhaf davranıyor.'],
+      gecmis: ['The nurse [acted|act] fast.', 'Hemşire hızlı davrandı.'], gelecek: ['Ece [will act|act] in the school play.', 'Ece okul oyununda oynayacak.'] } },
+    { id: 'range', en: 'range', tr: 'çeşit, yelpaze; aralık', tur: 'isim', sira: 516, bicim: 'range, ranges', not: 'Çok çeşitli {a wide range of}: {a wide range of cheeses}. Fiyat aralığı {price range}, yaş aralığı {age range}. Sıradağ da {mountain range}.', cumle: {
+      genis: ['The shop [sells|sell] a wide *range* of cheeses.', 'Dükkân çok çeşitli peynir satar.'], simdi: ['We [are looking|look] for a car in this price *range*.', 'Bu fiyat aralığında bir araba arıyoruz.'],
+      gecmis: ['She [offered|offer] us a *range* of colours.', 'Bize bir dizi renk sundu.'], gelecek: ['The course [will cover|cover] a wide *range* of topics.', 'Kurs çok çeşitli konuları işleyecek.'] } },
+    { id: 'quality', en: 'quality', tr: 'kalite, nitelik', tur: 'isim', sira: 517, bicim: 'quality, qualities', not: 'Kalitesi yüksek {high quality}, düşük {poor quality}. İnsanın iyi yanı da {quality}: {Patience is her best quality.} Miktar {quantity}.', cumle: {
+      genis: ['The *quality* of the bread [changes|change] every day.', 'Ekmeğin kalitesi her gün değişir.'], simdi: ['The air *quality* [is getting|get] better.', 'Hava kalitesi iyileşiyor.'],
+      gecmis: ['The *quality* of the sound [was|be] awful.', 'Ses kalitesi berbattı.'], gelecek: ['A new camera [will improve|improve] the *quality*.', 'Yeni bir kamera kaliteyi artıracak.'] } },
+    { id: 'project', en: 'project', tr: 'proje', tur: 'isim', sira: 518, bicim: 'project, projects', not: 'İsimken vurgu başta: PRO-ject. Bir proje üzerinde çalışmak {work on a project}. Okulda verilen proje ödevi de {project}.', cumle: {
+      genis: ['Our *project* [needs|need] three more people.', 'Projemize üç kişi daha lazım.'], simdi: ['Kerem [is working|work] on a secret *project*.', 'Kerem gizli bir proje üzerinde çalışıyor.'],
+      gecmis: ['They [finished|finish] the *project* in a week.', 'Projeyi bir haftada bitirdiler.'], gelecek: ['The next *project* [will take|take] longer.', 'Bir sonraki proje daha uzun sürecek.'] } },
+    { id: 'round', en: 'round', tr: 'yuvarlak', tur: 'sıfat', sira: 519, bicim: 'round, rounder, roundest', not: 'İngilizler “etrafında” için de {round} der: {round the table}; Amerikalılar {around}. Gidiş dönüş {a round trip}. Kare {square}.', cumle: {
+      genis: ['This cafe only [has|have] *round* tables.', 'Bu kafede yalnızca yuvarlak masa vardır.'], simdi: ['She [is wearing|wear] small *round* glasses.', 'Küçük yuvarlak bir gözlük takıyor.'],
+      gecmis: ['We [found|find] a perfectly *round* stone.', 'Kusursuz yuvarlak bir taş bulduk.'], gelecek: ['I [will make|make] the biscuits *round*.', 'Bisküvileri yuvarlak yapacağım.'] } },
+    { id: 'opportunity', en: 'opportunity', tr: 'fırsat', tur: 'isim', sira: 520, bicim: 'opportunity, opportunities', not: 'İyi bir şey yapma imkânı {opportunity}, talih {luck}. {opportunity to}: {an opportunity to travel}. Fırsatı kaçırmak {miss an opportunity}. İndirim fırsatı ise {offer}.', cumle: {
+      genis: ['This job [gives|give] me the *opportunity* to travel.', 'Bu iş bana seyahat etme fırsatı verir.'], simdi: ['You [are missing|miss] a great *opportunity*.', 'Harika bir fırsatı kaçırıyorsun.'],
+      gecmis: ['He [had|have] an *opportunity* to meet her.', 'Onunla tanışma fırsatı oldu.'], gelecek: ['Another *opportunity* [will come|come].', 'Başka bir fırsat gelecek.'] } },
+    { id: 'road', en: 'road', tr: 'yol (karayolu)', tur: 'isim', sira: 521, bicim: 'road, roads', not: 'Araçların yolu {road}, evlerin dizildiği {street}, “nasıl gidilir” anlamındaki yol {way}: {Do you know the way?} Karşıya geçmek {cross the road}.', cumle: {
+      genis: ['This *road* [goes|go] to the sea.', 'Bu yol denize gider.'], simdi: ['A family of ducks [is crossing|cross] the *road*.', 'Bir ördek ailesi yolun karşısına geçiyor.'],
+      gecmis: ['Snow [closed|close] the *road* last night.', 'Dün gece kar yolu kapattı.'], gelecek: ['The new *road* [will save|save] us an hour.', 'Yeni yol bize bir saat kazandıracak.'] } },
+    { id: 'list', en: 'list', tr: 'liste', tur: 'isim', sira: 523, bicim: 'list, lists', not: 'Liste yapmak {make a list}. Listede {on the list}, {in} değil. Alışveriş listesi {shopping list}, yapılacaklar {to-do list}.', cumle: {
+      genis: ['My name never [appears|appear] on the *list*.', 'Adım listede hiç çıkmaz.'], simdi: ['Mum [is making|make] a shopping *list*.', 'Annem alışveriş listesi yapıyor.'],
+      gecmis: ['The cat [ate|eat] my *list*.', 'Kedi listemi yedi.'], gelecek: ['I [will add|add] cheese to the *list*.', 'Listeye peynir eklerim.'] } },
+    { id: 'wish', en: 'wish', tr: 'dilemek; keşke demek', tur: 'fiil', sira: 524, bicim: 'wish / wishes, wishing, wished', not: '“Keşke” için {I wish} + geçmiş biçim: {I wish I had a boat.} İyi dilek {I wish you luck}. İsim olarak {make a wish}: dilek tut.', cumle: {
+      genis: ['She [wishes|wish] she lived near the sea.', 'Keşke denize yakın otursam diyor.'], simdi: ['Everyone [is wishing|wish] him luck.', 'Herkes ona şans diliyor.'],
+      gecmis: ['They [wished|wish] us a safe journey.', 'Bize iyi yolculuklar dilediler.'], gelecek: ['We [will wish|wish] her a happy birthday at midnight.', 'Gece yarısı doğum gününü kutlayacağız.'] } },
+    { id: 'wear', en: 'wear', tr: 'giymek; takmak (üstünde olmak)', tur: 'fiil', sira: 526, bicim: 'wear / wears, wearing, wore', not: 'Üçüncü biçim {worn}. Giysi, gözlük, saat, parfüm: hepsi {wear}. Giyme anı {put on}: {Put on your coat.} Çıkarmak {take off}.', cumle: {
+      genis: ['Grandpa [wears|wear] two pairs of glasses.', 'Dedem iki gözlük birden takar.'], simdi: ['You [are wearing|wear] my shoes!', 'Benim ayakkabılarımı giymişsin!'],
+      gecmis: ['The bride [wore|wear] red boots.', 'Gelin kırmızı çizme giymişti.'], gelecek: ['I [will wear|wear] something warm.', 'Sıcak tutan bir şey giyerim.'] } },
+    { id: 'fund', en: 'fund', tr: 'fon; bir amaç için ayrılan para', tur: 'isim', sira: 527, bicim: 'fund, funds', not: 'Çoğul {funds} eldeki para demek: {We’ve run out of funds.} Para toplama etkinliği {fundraiser}. Okurken “fand”, {found} ile karıştırma.', cumle: {
+      genis: ['The holiday *fund* [lives|live] in an old jar.', 'Tatil parası eski bir kavanozda durur.'], simdi: ['The *fund* [is helping|help] forty families.', 'Fon kırk aileye yardım ediyor.'],
+      gecmis: ['They [started|start] a *fund* for the new library.', 'Yeni kütüphane için bir fon kurdular.'], gelecek: ['The *fund* [will pay|pay] for her studies.', 'Eğitim masraflarını fon karşılayacak.'] } },
+    { id: 'rest', en: 'rest', tr: 'geri kalan; dinlenme', tur: 'isim', sira: 528, bicim: 'rest', not: 'Geri kalanı {the rest of}: {the rest of the day}. Dinlenmek {have a rest}. Bağlama göre anlaşılır. Üstü kalsın {Keep the change}, {rest} değil.', cumle: {
+      genis: ['The *rest* of the family [arrives|arrive] at six.', 'Ailenin geri kalanı altıda gelir.'], simdi: ['The players [are having|have] a short *rest*.', 'Oyuncular kısa bir mola veriyor.'],
+      gecmis: ['He [ate|eat] the *rest* of the cake at night.', 'Pastanın kalanını gece yedi.'], gelecek: ['I [will tell|tell] you the *rest* tomorrow.', 'Gerisini yarın anlatırım.'] } },
+    { id: 'kid', en: 'kid', tr: 'çocuk (konuşma dili)', tur: 'isim', sira: 529, bicim: 'kid, kids', not: '{child} her yerde, {kid} sohbette. Yetişkin çocukların da {kids}: {My kids are in their thirties.} Şaka yapıyorum {I’m kidding}.', cumle: {
+      genis: ['Their *kids* [speak|speak] three languages.', 'Çocukları üç dil konuşur.'], simdi: ['The *kids* [are hiding|hide] behind the curtain.', 'Çocuklar perdenin arkasında saklanıyor.'],
+      gecmis: ['The *kids* [built|build] a boat from boxes.', 'Çocuklar kutulardan bir tekne yaptı.'], gelecek: ['The *kids* [will love|love] this place.', 'Çocuklar buraya bayılacak.'] } },
+    { id: 'industry', en: 'industry', tr: 'sanayi; sektör', tur: 'isim', sira: 530, bicim: 'industry, industries', not: 'Yalnız fabrikalar değil, bütün bir iş alanı: {the music industry, the film industry}. Türkçedeki “sektör” çoğu zaman {industry} olur.', cumle: {
+      genis: ['The film *industry* [loves|love] a sad ending.', 'Film sektörü hüzünlü sonu sever.'], simdi: ['The *industry* [is changing|change] very fast.', 'Sektör çok hızlı değişiyor.'],
+      gecmis: ['The town [lost|lose] its shoe *industry*.', 'Kasaba ayakkabı sanayisini kaybetti.'], gelecek: ['The music *industry* [will need|need] new ideas.', 'Müzik sektörünün yeni fikirlere ihtiyacı olacak.'] } },
+    { id: 'education', en: 'education', tr: 'eğitim, öğrenim', tur: 'isim', sira: 531, bicim: 'education', not: 'Genel konuşurken yalın: {Education is important.} İş yerindeki kısa eğitim {training}. İyi bir öğrenim {a good education}.', cumle: {
+      genis: ['A good *education* [opens|open] doors.', 'İyi bir eğitim kapılar açar.'], simdi: ['She [is paying|pay] for her brother’s *education*.', 'Kardeşinin öğrenim masraflarını karşılıyor.'],
+      gecmis: ['My grandmother [had|have] no formal *education*.', 'Büyükannem okula gitmemişti.'], gelecek: ['The city [will spend|spend] more on *education*.', 'Şehir eğitime daha çok para harcayacak.'] } },
+    { id: 'measure', en: 'measure', tr: 'ölçmek', tur: 'fiil', sira: 532, bicim: 'measure / measures, measuring, measured', not: 'Ortadaki ses “j”: “mejır”. Boyu şu kadar demek için de {measure}: {The room measures four metres.} İsim olarak “önlem” {measures}. Tartmak {weigh}.', cumle: {
+      genis: ['The room [measures|measure] four metres by three.', 'Oda dört metreye üç metredir.'], simdi: ['Dad [is measuring|measure] the fridge again.', 'Babam yine buzdolabını ölçüyor.'],
+      gecmis: ['We [measured|measure] the door twice.', 'Kapıyı iki kez ölçtük.'], gelecek: ['The tailor [will measure|measure] you first.', 'Terzi önce ölçünü alacak.'] } },
+    { id: 'kill', en: 'kill', tr: 'öldürmek', tur: 'fiil', sira: 533, bicim: 'kill / kills, killing, killed', not: 'Günlük abartıda çok geçer: {My feet are killing me} “Ayaklarım mahvoldu”. Vakit öldürmek {kill time}. Ölmek ise {die}.', cumle: {
+      genis: ['Too much water [kills|kill] this plant.', 'Fazla su bu bitkiyi öldürür.'], simdi: ['These shoes [are killing|kill] me!', 'Bu ayakkabılar canıma okuyor!'],
+      gecmis: ['We [killed|kill] an hour in the museum shop.', 'Müze dükkânında bir saat oyalandık.'], gelecek: ['The frost [will kill|kill] the tomatoes.', 'Don domatesleri öldürecek.'] } },
+    { id: 'serve', en: 'serve', tr: 'servis etmek; hizmet vermek', tur: 'fiil', sira: 534, bicim: 'serve / serves, serving, served', not: 'Yemeği {serve}, müşteriye de {serve}: {Are you being served?} İsmi {service}. Kendin al {Help yourself}. Kaç kişilik {serves four}.', cumle: {
+      genis: ['This cafe [serves|serve] breakfast all day.', 'Bu kafe bütün gün kahvaltı verir.'], simdi: ['Ali [is serving|serve] the soup.', 'Ali çorbayı servis ediyor.'],
+      gecmis: ['They [served|serve] fish with chocolate.', 'Çikolatalı balık ikram ettiler.'], gelecek: ['We [will serve|serve] dinner at eight.', 'Yemeği sekizde servis edeceğiz.'] } },
+    { id: 'likely', en: 'likely', tr: 'muhtemel, olası', tur: 'sıfat', sira: 535, bicim: 'likely, likelier / more likely', not: '{-ly} ile bitse de sıfat. En sık {be likely to}: {It’s likely to rain.} Olası değil {unlikely}. Hiç sanmam {Not likely!}', cumle: {
+      genis: ['Snow [is|be] *likely* in January.', 'Ocakta kar olasıdır.'], simdi: ['A *likely* winner [is appearing|appear] now.', 'Olası bir kazanan şimdi ortaya çıkıyor.'],
+      gecmis: ['A storm [was|be] *likely*, so we stayed in.', 'Fırtına olasıydı, biz de içeride kaldık.'], gelecek: ['The most *likely* answer [will surprise|surprise] you.', 'En olası cevap seni şaşırtacak.'] } }
+  ]);
+})();

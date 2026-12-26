@@ -1,0 +1,82 @@
+/* Kelime 226-250. Seçim ve sıra: New General Service List 1.2 (Browne, Culligan, Phillips; CC BY-SA 4.0).
+   Kural önceki dosyalarla aynı. Zarflar, edatlar ve belirsiz zamirler atlandı. sira: NGSL 1.2 sıklık sırası. */
+(function () {
+  'use strict';
+  window.Temas.kelimeler([
+    { id: 'language', en: 'language', tr: 'dil', tur: 'isim', sira: 360, bicim: 'language, languages', not: 'Ağızdaki dil {tongue}, konuşulan dil {language}. Yabancı dil {foreign language}, ana dil {first language}, işaret dili {sign language}.', cumle: {
+      genis: ['My aunt [speaks|speak] five *languages*.', 'Teyzem beş dil konuşur.'], simdi: ['Kerem [is learning|learn] sign *language*.', 'Kerem işaret dili öğreniyor.'],
+      gecmis: ['We [invented|invent] a secret *language* at school.', 'Okulda gizli bir dil uydurmuştuk.'], gelecek: ['Music [will be|be] our common *language*.', 'Ortak dilimiz müzik olacak.'] } },
+    { id: 'subject', en: 'subject', tr: 'konu; ders', tur: 'isim', sira: 361, bicim: 'subject, subjects', not: 'Okulda bir ders dalı {subject}, tek bir ders saati {lesson}. E-postanın konu satırı da {subject}. Konuyu değiştirmek {change the subject}.', cumle: {
+      genis: ['He always [changes|change] the *subject*.', 'Hep konuyu değiştirir.'], simdi: ['They [are discussing|discuss] a difficult *subject*.', 'Zor bir konuyu konuşuyorlar.'],
+      gecmis: ['Art [was|be] my favourite *subject*.', 'En sevdiğim ders resimdi.'], gelecek: ['She [will choose|choose] her *subjects* in May.', 'Derslerini mayısta seçecek.'] } },
+    { id: 'class', en: 'class', tr: 'sınıf; ders', tur: 'isim', sira: 362, bicim: 'class, classes', not: 'Öğrenci topluluğu da {class}, girdiğin ders de. Dört duvarlı oda {classroom}. Derste {in class}, trende birinci sınıf {first class}.', cumle: {
+      genis: ['Our dance *class* [starts|start] at seven.', 'Dans dersimiz yedide başlar.'], simdi: ['The whole *class* [is laughing|laugh].', 'Bütün sınıf gülüyor.'],
+      gecmis: ['I [missed|miss] my first *class* this morning.', 'Bu sabah ilk dersimi kaçırdım.'], gelecek: ['Mina [will take|take] a cooking *class* in autumn.', 'Mina sonbaharda yemek kursuna gidecek.'] } },
+    { id: 'development', en: 'development', tr: 'gelişme, gelişim', tur: 'isim', sira: 363, bicim: 'development, developments', not: '{develop} fiilinin ismi, tek p ile yazılır. Haberde {the latest developments} son gelişmeler. Yazılım geliştirme {software development}.', cumle: {
+      genis: ['Play [helps|help] a child’s *development*.', 'Oyun çocuğun gelişimine yardımcı olur.'], simdi: ['Deniz [is studying|study] software *development*.', 'Deniz yazılım geliştirme okuyor.'],
+      gecmis: ['The *development* of this phone [took|take] three years.', 'Bu telefonun geliştirilmesi üç yıl sürdü.'], gelecek: ['We [will tell|tell] you about any new *developments*.', 'Yeni gelişmeleri sana bildireceğiz.'] } },
+    { id: 'town', en: 'town', tr: 'kasaba, küçük şehir', tur: 'isim', sira: 364, bicim: 'town, towns', not: '{village} köy, {town} kasaba, {city} şehir. {go into town} çarşıya, merkeze inmek; araya {the} girmez.', cumle: {
+      genis: ['Everyone [knows|know] everyone in this *town*.', 'Bu kasabada herkes herkesi tanır.'], simdi: ['We [are driving|drive] into *town*.', 'Arabayla merkeze iniyoruz.'],
+      gecmis: ['She [grew|grow] up in a small *town* by the sea.', 'Deniz kenarında küçük bir kasabada büyüdü.'], gelecek: ['The circus [will come|come] to *town* next week.', 'Sirk gelecek hafta kasabaya geliyor.'] } },
+    { id: 'half', en: 'half', tr: 'yarım, yarı', tur: 'isim', sira: 365, bicim: 'half, halves', not: 'l okunmaz: “haf”. Yarım saat {half an hour}. Türkçede “yedi buçuk”, İngilizcede yediyi geçen yarım: {half past seven}.', cumle: {
+      genis: ['*Half* of the class [comes|come] by bus.', 'Sınıfın yarısı otobüsle gelir.'], simdi: ['He [is cutting|cut] the melon in *half*.', 'Kavunu ikiye bölüyor.'],
+      gecmis: ['I [ate|eat] *half* of your sandwich. Sorry!', 'Sandviçinin yarısını yedim. Pardon!'], gelecek: ['The second *half* [will start|start] in five minutes.', 'İkinci yarı beş dakika sonra başlayacak.'] } },
+    { id: 'minute', en: 'minute', tr: 'dakika', tur: 'isim', sira: 366, bicim: 'minute, minutes', not: '“Minit” diye okunur. Bir dakika bekle {wait a minute}, son dakikada {at the last minute}.', cumle: {
+      genis: ['The journey [takes|take] ten *minutes*.', 'Yol on dakika sürer.'], simdi: ['I [am counting|count] the *minutes*!', 'Dakikaları sayıyorum!'],
+      gecmis: ['They [arrived|arrive] at the last *minute*.', 'Son dakikada geldiler.'], gelecek: ['I [will be|be] ready in two *minutes*.', 'İki dakikaya hazır olurum.'] } },
+    { id: 'food', en: 'food', tr: 'yemek, yiyecek', tur: 'isim', sira: 367, bicim: 'food, foods', not: 'Genellikle sayılmaz: {some food}. Bir öğün yemek {meal}, tabaktaki belirli yemek {dish}. {foods} yalnızca yiyecek çeşitleri için.', cumle: {
+      genis: ['This cat [steals|steal] *food* from the table.', 'Bu kedi masadan yiyecek çalar.'], simdi: ['Mina [is putting|put] the *food* on the table.', 'Mina yemeği masaya koyuyor.'],
+      gecmis: ['We [bought|buy] too much *food* for the picnic.', 'Piknik için fazla yiyecek aldık.'], gelecek: ['My brother [will bring|bring] the *food*.', 'Yiyecekleri ağabeyim getirecek.'] } },
+    { id: 'break', en: 'break', tr: 'kırmak, kırılmak; bozmak', tur: 'fiil', sira: 368, bicim: 'break / breaks, breaking, broke', not: 'Üçüncü biçim {broken}. Bozulmak {break down}: {The car broke down.} İsim olarak “mola”: {have a break}. Sözünü tutmamak {break a promise}.', cumle: {
+      genis: ['My little cousin [breaks|break] all his toys.', 'Küçük kuzenim bütün oyuncaklarını kırar.'], simdi: ['You [are breaking|break] the rules!', 'Kuralları çiğniyorsun!'],
+      gecmis: ['She [broke|break] her arm on the ice.', 'Buzda kolunu kırdı.'], gelecek: ['Be careful! You [will break|break] the chair.', 'Dikkat et! Sandalyeyi kıracaksın.'] } },
+    { id: 'clear', en: 'clear', tr: 'açık, net, anlaşılır; berrak', tur: 'sıfat', sira: 369, bicim: 'clear, clearer, clearest', not: 'Gökyüzü, su, anlatım ve ses için aynı kelime. Kapı “açık” ise {open}, renk açıksa {light}. Anlaşıldı mı? {Is that clear?}', cumle: {
+      genis: ['The water [is|be] *clear* and warm here.', 'Su burada berrak ve ılıktır.'], simdi: ['The sky [is getting|get] *clearer*.', 'Gökyüzü açılıyor.'],
+      gecmis: ['The teacher [gave|give] us *clear* instructions.', 'Öğretmen bize anlaşılır yönergeler verdi.'], gelecek: ['Everything [will be|be] *clear* tomorrow.', 'Yarın her şey açıklığa kavuşacak.'] } },
+    { id: 'future', en: 'future', tr: 'gelecek', tur: 'isim', sira: 370, bicim: 'future', not: 'Gelecekte {in the future}. “Bundan sonra” anlamında {in future} (İngiliz İngilizcesi): {Please be careful in future.} Gelecek hafta ise {next week}.', cumle: {
+      genis: ['Nobody [knows|know] the *future*.', 'Geleceği kimse bilmez.'], simdi: ['We [are planning|plan] our *future* together.', 'Geleceğimizi birlikte planlıyoruz.'],
+      gecmis: ['The old woman [saw|see] my *future* in a coffee cup.', 'Yaşlı kadın geleceğimi kahve fincanında gördü.'], gelecek: ['Cars [will be|be] very quiet in the *future*.', 'Gelecekte arabalar çok sessiz olacak.'] } },
+    { id: 'remain', en: 'remain', tr: 'kalmak, olduğu gibi kalmak', tur: 'fiil', sira: 374, bicim: 'remain / remains, remained', not: 'Resmî bir kelime; konuşurken {stay} daha doğal. Anonslarda duyarsın: {Please remain in your seats.} {-ing} ile pek gelmez; şimdiki zaman cümlesinde süren iş {ask}.', cumle: {
+      genis: ['The door [remains|remain] closed in winter.', 'Kapı kışın kapalı kalır.'], simdi: ['The guard [is asking|ask] everyone to *remain* calm.', 'Görevli herkesten sakin olmasını istiyor.'],
+      gecmis: ['They [remained|remain] friends after school.', 'Okuldan sonra da arkadaş kaldılar.'], gelecek: ['His name [will remain|remain] a secret.', 'Adı bir sır olarak kalacak.'] } },
+    { id: 'top', en: 'top', tr: 'üst, tepe; zirve', tur: 'isim', sira: 375, bicim: 'top, tops', not: 'Tuzak kelime: oyundaki “top” {ball}. {on top of} üstünde, {at the top of} tepesinde, en başında. Giyimde bluz, tişört gibi üst parça da {top}.', cumle: {
+      genis: ['The keys [are|be] on *top* of the fridge.', 'Anahtarlar buzdolabının üstünde.'], simdi: ['Two climbers [are standing|stand] at the *top*.', 'Zirvede iki dağcı duruyor.'],
+      gecmis: ['We [reached|reach] the *top* before lunch.', 'Zirveye öğleden önce vardık.'], gelecek: ['I [will write|write] my name at the *top* of the page.', 'Adımı sayfanın en üstüne yazacağım.'] } },
+    { id: 'win', en: 'win', tr: 'kazanmak', tur: 'fiil', sira: 377, bicim: 'win / wins, winning, won', not: '{won} ile {one} aynı okunur. Maç, ödül, piyango {win}; çalışarak para kazanmak {earn}; rakibi yenmek {beat}: {We beat them.}', cumle: {
+      genis: ['My grandma always [wins|win] at cards.', 'Kâğıt oyununu hep büyükannem kazanır.'], simdi: ['Our team [is winning|win]!', 'Bizim takım kazanıyor!'],
+      gecmis: ['She [won|win] a bike in a competition.', 'Bir yarışmada bisiklet kazandı.'], gelecek: ['The red horse [will win|win] this race.', 'Bu yarışı kızıl at kazanacak.'] } },
+    { id: 'colour', en: 'colour', tr: 'renk', tur: 'isim', sira: 378, bicim: 'colour, colours', not: 'Amerikan yazımı {color}. Rengi sorarken {have} değil {be}: {What colour is it?} Boyama kitabı {colouring book}.', cumle: {
+      genis: ['The leaves [change|change] *colour* in autumn.', 'Yapraklar sonbaharda renk değiştirir.'], simdi: ['We [are choosing|choose] a *colour* for the kitchen.', 'Mutfak için bir renk seçiyoruz.'],
+      gecmis: ['The sea [had|have] a strange *colour* that day.', 'O gün denizin tuhaf bir rengi vardı.'], gelecek: ['This *colour* [will look|look] great on you.', 'Bu renk sana çok yakışacak.'] } },
+    { id: 'involve', en: 'involve', tr: 'içermek, gerektirmek; katmak', tur: 'fiil', sira: 379, bicim: 'involve / involves, involved', not: 'Yanındaki fiil {-ing} alır: {The job involves driving.} Bir işe karışmış, katılmış olmak {be involved in}. Durum fiili gibi davranır; şimdiki zaman cümlesinde süren iş {try}.', cumle: {
+      genis: ['My job [involves|involve] a lot of travel.', 'İşim çok seyahat gerektiriyor.'], simdi: ['We [are trying|try] to *involve* the whole family.', 'Bütün aileyi işin içine katmaya çalışıyoruz.'],
+      gecmis: ['The game [involved|involve] running and singing.', 'Oyunda koşmak ve şarkı söylemek vardı.'], gelecek: ['The project [will involve|involve] four schools.', 'Projede dört okul yer alacak.'] } },
+    { id: 'reach', en: 'reach', tr: 'ulaşmak, varmak; uzanmak', tur: 'fiil', sira: 380, bicim: 'reach / reaches, reaching, reached', not: 'Araya {to} girmez: {reach the top}. “-e varmak” için {get to, arrive in/at} daha gündelik. Rafa boyum yetmiyor {I can’t reach the shelf}.', cumle: {
+      genis: ['This road [reaches|reach] the village after a bridge.', 'Bu yol bir köprüden sonra köye varır.'], simdi: ['The baby [is reaching|reach] for your glasses.', 'Bebek gözlüğüne uzanıyor.'],
+      gecmis: ['We [reached|reach] the hotel at midnight.', 'Otele gece yarısı vardık.'], gelecek: ['The letter [will reach|reach] you in a week.', 'Mektup bir haftaya eline ulaşır.'] } },
+    { id: 'social', en: 'social', tr: 'sosyal, toplumsal', tur: 'sıfat', sira: 381, bicim: 'social', not: 'Sosyal medya {social media}, başına {the} almaz. “Sosyal biri” demek için {sociable} ya da {outgoing}: {She’s very outgoing.}', cumle: {
+      genis: ['Crows [are|be] very *social* animals.', 'Kargalar çok sosyal hayvanlardır.'], simdi: ['Everyone [is talking|talk] about it on *social* media.', 'Sosyal medyada herkes bundan söz ediyor.'],
+      gecmis: ['Mina [left|leave] *social* media last year.', 'Mina geçen yıl sosyal medyayı bıraktı.'], gelecek: ['A good neighbour [will improve|improve] your *social* life.', 'İyi bir komşu sosyal hayatını güzelleştirir.'] } },
+    { id: 'period', en: 'period', tr: 'dönem, süre', tur: 'isim', sira: 382, bicim: 'period, periods', not: 'Okulda ders saati anlamına da gelir. Amerikan İngilizcesinde cümle sonundaki nokta {period}, İngiliz İngilizcesinde {full stop}. Deneme süresi {trial period}.', cumle: {
+      genis: ['The trial *period* [lasts|last] two months.', 'Deneme süresi iki ay sürer.'], simdi: ['We [are going|go] through a busy *period*.', 'Yoğun bir dönemden geçiyoruz.'],
+      gecmis: ['He [painted|paint] this in his blue *period*.', 'Bunu mavi döneminde çizdi.'], gelecek: ['There [will be|be] a short *period* of rain.', 'Kısa süreli yağmur olacak.'] } },
+    { id: 'note', en: 'note', tr: 'not; nota', tur: 'isim', sira: 384, bicim: 'note, notes', not: 'Not almak {take notes}. Sınavdan aldığın not ise {mark}, Amerika’da {grade}. Kâğıt para {a ten-lira note}. Müzikte tek bir ses {a note}.', cumle: {
+      genis: ['Ece [leaves|leave] me funny *notes* on the fridge.', 'Ece bana buzdolabında komik notlar bırakır.'], simdi: ['I [am taking|take] *notes* in my notebook.', 'Defterime not alıyorum.'],
+      gecmis: ['The singer [missed|miss] the highest *note*.', 'Şarkıcı en tiz notayı kaçırdı.'], gelecek: ['She [will send|send] you a thank-you *note*.', 'Sana bir teşekkür notu gönderecek.'] } },
+    { id: 'history', en: 'history', tr: 'tarih, geçmiş', tur: 'isim', sira: 385, bicim: 'history, histories', not: 'Geçmişin bilgisi {history}, takvimdeki tarih {date}, anlatılan hikâye {story}. Tarayıcı geçmişi {browser history}.', cumle: {
+      genis: ['My uncle [teaches|teach] *history*.', 'Amcam tarih öğretmenliği yapıyor.'], simdi: ['Sam [is reading|read] about the *history* of tea.', 'Sam çayın tarihini okuyor.'],
+      gecmis: ['The guide [told|tell] us the *history* of the castle.', 'Rehber bize kalenin tarihini anlattı.'], gelecek: ['This match [will go|go] down in *history*.', 'Bu maç tarihe geçecek.'] } },
+    { id: 'create', en: 'create', tr: 'yaratmak, oluşturmak', tur: 'fiil', sira: 386, bicim: 'create / creates, creating, created', not: 'İki heceyle okunur: “kri-eyt”. Hesap açmak {create an account}. Yaratıcı {creative}. Yemek ya da masa için {make} yeter.', cumle: {
+      genis: ['She [creates|create] beautiful things from old paper.', 'Eski kâğıtlardan güzel şeyler yaratır.'], simdi: ['We [are creating|create] a small garden on the roof.', 'Çatıda küçük bir bahçe oluşturuyoruz.'],
+      gecmis: ['The storm [created|create] a lot of problems.', 'Fırtına bir sürü sorun çıkardı.'], gelecek: ['The factory [will create|create] two hundred jobs.', 'Fabrika iki yüz kişiye iş sağlayacak.'] } },
+    { id: 'drive', en: 'drive', tr: '(araba) sürmek; arabayla götürmek', tur: 'fiil', sira: 387, bicim: 'drive / drives, driving, drove', not: 'Üçüncü biçim {driven}. Araba ve otobüs {drive}, bisiklet, motosiklet ve at {ride}. Beni deli ediyor {It drives me crazy}.', cumle: {
+      genis: ['My sister [drives|drive] a school bus.', 'Ablam okul servisi kullanır.'], simdi: ['I can’t talk now, I [am driving|drive].', 'Şimdi konuşamam, araba kullanıyorum.'],
+      gecmis: ['We [drove|drive] along the coast all day.', 'Bütün gün kıyı boyunca araba sürdük.'], gelecek: ['Dad [will drive|drive] you to the airport.', 'Seni havaalanına babam götürecek.'] } },
+    { id: 'type', en: 'type', tr: 'tür, çeşit, tip', tur: 'isim', sira: 389, bicim: 'type, types', not: '{type of} yanında tekil isim: {this type of music}. {kind, sort} aynı anlamda. Fiil olarak klavyede yazmak: {I type with two fingers.}', cumle: {
+      genis: ['This shop [sells|sell] fifty *types* of cheese.', 'Bu dükkânda elli çeşit peynir satılır.'], simdi: ['They [are testing|test] a new *type* of battery.', 'Yeni tip bir pili deniyorlar.'],
+      gecmis: ['We [saw|see] three *types* of dolphin.', 'Üç tür yunus gördük.'], gelecek: ['The nurse [will check|check] your blood *type*.', 'Hemşire kan grubuna bakacak.'] } },
+    { id: 'sound', en: 'sound', tr: 'ses; kulağa ... gelmek', tur: 'isim', sira: 390, bicim: 'sound, sounds', not: '{sound} her türlü ses, {noise} rahatsız eden ses, {voice} insan sesi. Fiil olarak sıfatla gelir: {That sounds great!} “Kulağa harika geliyor!”', cumle: {
+      genis: ['I [love|love] the *sound* of rain.', 'Yağmurun sesine bayılırım.'], simdi: ['Deniz [is recording|record] the *sounds* of the forest.', 'Deniz ormanın seslerini kaydediyor.'],
+      gecmis: ['We [heard|hear] a strange *sound* upstairs.', 'Üst katta tuhaf bir ses duyduk.'], gelecek: ['The new speakers [will give|give] a better *sound*.', 'Yeni hoparlörler daha iyi ses verecek.'] } }
+  ]);
+})();

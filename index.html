@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Temas: Kendi kendine İngilizce</title>
+<meta name="description" content="Çevrimdışı çalışan, kendi kendine İngilizce öğrenme uygulaması.">
+<script>
+/* Tema ve yazı boyutu, sayfa çizilmeden önce uygulanır. Tema seçilmemişse varsayılan koyudur. */
+(function () {
+  var k = document.documentElement, a = {};
+  try { a = JSON.parse(localStorage.getItem('temas:ayar') || '{}') || {}; } catch (e) { a = {}; }
+  if (!a.tema) {
+    a.tema = 'koyu';
+    try { localStorage.setItem('temas:ayar', JSON.stringify(a)); } catch (e) { /* depolama kapalı */ }
+  }
+  var koyu = a.tema === 'koyu';
+  if (a.tema !== 'acik' && a.tema !== 'koyu') {
+    try { koyu = window.matchMedia('(prefers-color-scheme: dark)').matches; } catch (e) { koyu = false; }
+  }
+  k.setAttribute('data-tema', koyu ? 'koyu' : 'acik');
+  k.setAttribute('data-yazi', a.yazi || 'normal');
+})();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<noscript>Bu uygulama JavaScript ile çalışır. Tarayıcı ayarlarından JavaScript’i açman gerekiyor.</noscript>
+<div id="uygulama"></div>
+
+<!-- 1. Çekirdek -->
+<script src="js/app.js"></script>
+<script src="js/dil.js"></script>
+<script src="js/dil-gecmis.js"></script>
+<script src="js/dil-11-20.js"></script>
+<script src="js/dil-kalip.js"></script>
+<script src="js/ses.js"></script>
+<script src="js/iz.js"></script>
+<script src="js/tekrar.js"></script>
+
+<!-- 2. Veri: yeni ünite veya kelime dosyasını buraya bir satırla ekle -->
+<script src="veri/harita.js"></script>
+<script src="veri/ortak.js"></script>
+<script src="veri/gunluk.js"></script>
+<script src="veri/unite-001.js"></script>
+<script src="veri/unite-002.js"></script>
+<script src="veri/unite-003.js"></script>
+<script src="veri/unite-004.js"></script>
+<script src="veri/unite-005.js"></script>
+<script src="veri/unite-006.js"></script>
+<script src="veri/unite-007.js"></script>
+<script src="veri/unite-008.js"></script>
+<script src="veri/unite-009.js"></script>
+<script src="veri/unite-010.js"></script>
+<script src="veri/unite-011.js"></script>
+<script src="veri/unite-012.js"></script>
+<script src="veri/unite-013.js"></script>
+<script src="veri/unite-014.js"></script>
+<script src="veri/unite-015.js"></script>
+<script src="veri/unite-016.js"></script>
+<script src="veri/unite-017.js"></script>
+<script src="veri/unite-018.js"></script>
+<script src="veri/unite-019.js"></script>
+<script src="veri/unite-020.js"></script>
+<script src="veri/unite-021.js"></script>
+<script src="veri/unite-022.js"></script>
+<script src="veri/unite-023.js"></script>
+<script src="veri/unite-024.js"></script>
+<script src="veri/unite-025.js"></script>
+<script src="veri/unite-026.js"></script>
+<script src="veri/unite-027.js"></script>
+<script src="veri/unite-028.js"></script>
+<script src="veri/unite-029.js"></script>
+<script src="veri/unite-030.js"></script>
+<script src="veri/unite-031.js"></script>
+<script src="veri/unite-032.js"></script>
+<script src="veri/unite-033.js"></script>
+<script src="veri/unite-034.js"></script>
+<script src="veri/unite-035.js"></script>
+<script src="veri/unite-036.js"></script>
+<script src="veri/unite-037.js"></script>
+<script src="veri/unite-038.js"></script>
+<script src="veri/unite-039.js"></script>
+<script src="veri/unite-040.js"></script>
+<script src="veri/unite-041.js"></script>
+<script src="veri/unite-042.js"></script>
+<script src="veri/unite-043.js"></script>
+<script src="veri/unite-044.js"></script>
+<script src="veri/unite-045.js"></script>
+<script src="veri/unite-046.js"></script>
+<script src="veri/unite-047.js"></script>
+<script src="veri/unite-048.js"></script>
+<script src="veri/unite-049.js"></script>
+<script src="veri/unite-050.js"></script>
+<script src="veri/unite-051.js"></script>
+<script src="veri/unite-052.js"></script>
+<script src="veri/unite-053.js"></script>
+<script src="veri/unite-054.js"></script>
+<script src="veri/unite-055.js"></script>
+<script src="veri/unite-056.js"></script>
+<script src="veri/unite-057.js"></script>
+<script src="veri/unite-058.js"></script>
+<script src="veri/unite-059.js"></script>
+<script src="veri/unite-060.js"></script>
+<script src="veri/unite-061.js"></script>
+<script src="veri/unite-062.js"></script>
+<script src="veri/unite-063.js"></script>
+<script src="veri/unite-064.js"></script>
+<script src="veri/unite-065.js"></script>
+<script src="veri/unite-066.js"></script>
+<script src="veri/unite-067.js"></script>
+<script src="veri/unite-068.js"></script>
+<script src="veri/unite-069.js"></script>
+<script src="veri/unite-070.js"></script>
+<script src="veri/unite-071.js"></script>
+<script src="veri/unite-072.js"></script>
+<script src="veri/unite-073.js"></script>
+<script src="veri/unite-074.js"></script>
+<script src="veri/unite-075.js"></script>
+<script src="veri/unite-076.js"></script>
+<script src="veri/unite-077.js"></script>
+<script src="veri/unite-078.js"></script>
+<script src="veri/unite-079.js"></script>
+<script src="veri/unite-080.js"></script>
+<script src="veri/unite-081.js"></script>
+<script src="veri/unite-082.js"></script>
+<script src="veri/unite-083.js"></script>
+<script src="veri/unite-084.js"></script>
+<script src="veri/unite-085.js"></script>
+<script src="veri/unite-086.js"></script>
+<script src="veri/unite-087.js"></script>
+<script src="veri/unite-088.js"></script>
+<script src="veri/unite-089.js"></script>
+<script src="veri/unite-090.js"></script>
+<script src="veri/unite-091.js"></script>
+<script src="veri/unite-092.js"></script>
+<script src="veri/unite-093.js"></script>
+<script src="veri/unite-094.js"></script>
+<script src="veri/unite-095.js"></script>
+<script src="veri/unite-096.js"></script>
+<script src="veri/unite-097.js"></script>
+<script src="veri/unite-098.js"></script>
+<script src="veri/unite-099.js"></script>
+<script src="veri/unite-100.js"></script>
+<script src="veri/unite-101.js"></script>
+<script src="veri/unite-102.js"></script>
+<script src="veri/unite-103.js"></script>
+<script src="veri/unite-104.js"></script>
+<script src="veri/unite-105.js"></script>
+<script src="veri/kelime-001-030.js"></script>
+<script src="veri/kelime-031-060.js"></script>
+<script src="veri/kelime-061-100.js"></script>
+<script src="veri/kelime-101-125.js"></script>
+<script src="veri/kelime-126-150.js"></script>
+<script src="veri/kelime-151-175.js"></script>
+<script src="veri/kelime-176-200.js"></script>
+<script src="veri/kelime-201-225.js"></script>
+<script src="veri/kelime-226-250.js"></script>
+<script src="veri/kelime-251-275.js"></script>
+<script src="veri/kelime-276-300.js"></script>
+<script src="veri/kelime-301-325.js"></script>
+<script src="veri/kelime-326-350.js"></script>
+<script src="veri/kelime-351-375.js"></script>
+<script src="veri/kelime-376-400.js"></script>
+<script src="veri/kelime-401-425.js"></script>
+<script src="veri/kelime-426-450.js"></script>
+<script src="veri/kelime-451-475.js"></script>
+<script src="veri/kelime-476-500.js"></script>
+<script src="veri/kelime-501-525.js"></script>
+
+<!-- 3. Bileşenler -->
+<script src="js/soru.js"></script>
+<script src="js/karisim.js"></script>
+<script src="js/tur.js"></script>
+<script src="js/kesif.js"></script>
+<script src="js/kesif-gecmis.js"></script>
+<script src="js/kesif-11-20.js"></script>
+
+<!-- 4. Sayfalar -->
+<script src="js/sayfa-bugun.js"></script>
+<script src="js/sayfa-gramer.js"></script>
+<script src="js/sayfa-kelime.js"></script>
+<script src="js/sayfa-karisik.js"></script>
+<script src="js/sayfa-kutu.js"></script>
+<script src="js/sayfa-surec.js"></script>
+<script src="js/sayfa-ayar.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+/* Kelime 276-300. Seçim ve sıra: New General Service List 1.2 (Browne, Culligan, Phillips; CC BY-SA 4.0).
+   Kural önceki dosyalarla aynı. Zarflar, edatlar ve belirsiz zamirler atlandı. sira: NGSL 1.2 sıklık sırası. */
+(function () {
+  'use strict';
+  window.Temas.kelimeler([
+    { id: 'short', en: 'short', tr: 'kısa', tur: 'sıfat', sira: 419, bicim: 'short, shorter, shortest', not: 'İnsan boyu için de {short}: {He’s short.} Tersi boyda {tall}, uzunlukta {long}. Kestirme yol {shortcut}. Şort {shorts}, hep çoğul.', cumle: {
+      genis: ['February [is|be] a *short* month.', 'Şubat kısa bir aydır.'], simdi: ['The days [are getting|get] *shorter*.', 'Günler kısalıyor.'],
+      gecmis: ['He [told|tell] us a *short* story.', 'Bize kısa bir hikâye anlattı.'], gelecek: ['The meeting [will be|be] *short*, I promise.', 'Toplantı kısa olacak, söz.'] } },
+    { id: 'agree', en: 'agree', tr: 'aynı fikirde olmak, katılmak; kabul etmek', tur: 'fiil', sira: 420, bicim: 'agree / agrees, agreed', not: '{be} almaz: {I agree}; {I am agree} kurulmaz. Kişiyle {agree with}, konuda {agree on}, yapmayı kabul etmek {agree to do}. Şimdiki zaman cümlesinde süren iş {start}.', cumle: {
+      genis: ['My parents never [agree|agree] about films.', 'Annemle babam filmler konusunda hiç anlaşamaz.'], simdi: ['I [am starting|start] to *agree* with you.', 'Sana hak vermeye başlıyorum.'],
+      gecmis: ['We [agreed|agree] to meet at the station.', 'İstasyonda buluşmak üzere anlaştık.'], gelecek: ['She [will agree|agree] if you ask nicely.', 'Güzelce sorarsan kabul eder.'] } },
+    { id: 'law', en: 'law', tr: 'kanun, yasa; hukuk', tur: 'isim', sira: 421, bicim: 'law, laws', not: 'Kanuna aykırı {against the law}. Hukuk okumak {study law}, araya {the} girmez. Avukat {lawyer}. {-in-law} eşin ailesi: {brother-in-law}.', cumle: {
+      genis: ['The *law* [protects|protect] these old trees.', 'Yasa bu yaşlı ağaçları korur.'], simdi: ['My cousin [is studying|study] *law* in Ankara.', 'Kuzenim Ankara’da hukuk okuyor.'],
+      gecmis: ['They [changed|change] the *law* last year.', 'Yasayı geçen yıl değiştirdiler.'], gelecek: ['The new *law* [will start|start] in January.', 'Yeni yasa ocakta yürürlüğe girecek.'] } },
+    { id: 'research', en: 'research', tr: 'araştırma', tur: 'isim', sira: 423, bicim: 'research', not: 'Sayılmaz: {some research}; {a research} denmez. Araştırma yapmak {do research}, konusu {into} ya da {on} ile. Araştırmacı {researcher}.', cumle: {
+      genis: ['Good *research* [takes|take] time.', 'İyi araştırma zaman ister.'], simdi: ['She [is doing|do] *research* on bird songs.', 'Kuş sesleri üzerine araştırma yapıyor.'],
+      gecmis: ['Their *research* [surprised|surprise] everyone.', 'Araştırmaları herkesi şaşırttı.'], gelecek: ['I [will do|do] some *research* before I buy it.', 'Almadan önce biraz araştırma yapacağım.'] } },
+    { id: 'cover', en: 'cover', tr: 'örtmek, kaplamak; kapsamak', tur: 'fiil', sira: 424, bicim: 'cover / covers, covering, covered', not: 'İle kaplı {covered in} ya da {covered with}: {covered in snow}. İsim olarak kapak: {book cover}. Eski bir şarkının yeni yorumu da {cover}.', cumle: {
+      genis: ['Snow [covers|cover] the village all winter.', 'Köyü bütün kış kar kaplar.'], simdi: ['He [is covering|cover] the cake with chocolate.', 'Pastayı çikolatayla kaplıyor.'],
+      gecmis: ['I [covered|cover] my ears.', 'Kulaklarımı kapattım.'], gelecek: ['This lesson [will cover|cover] the basic rules.', 'Bu ders temel kuralları kapsayacak.'] } },
+    { id: 'paper', en: 'paper', tr: 'kâğıt; gazete', tur: 'isim', sira: 425, bicim: 'paper, papers', not: 'Malzeme olarak sayılmaz: {a piece of paper}. {a paper} dersen gazete ya da akademik yazı anlaşılır. Evraklar {papers}, tuvalet kâğıdı {toilet paper}.', cumle: {
+      genis: ['This shop [uses|use] *paper* bags.', 'Bu dükkân kâğıt torba kullanır.'], simdi: ['The printer [is eating|eat] my *paper* again!', 'Yazıcı yine kâğıdımı yutuyor!'],
+      gecmis: ['She [wrote|write] her number on a piece of *paper*.', 'Numarasını bir kâğıda yazdı.'], gelecek: ['We [will need|need] more *paper* for the posters.', 'Afişler için daha çok kâğıt gerekecek.'] } },
+    { id: 'position', en: 'position', tr: 'konum, yer; durum; görev', tur: 'isim', sira: 426, bicim: 'position, positions', not: 'İş ilanlarında “kadro, görev”: {apply for a position}. Zor durumda {in a difficult position}. Futbolda oynadığın yer de {position}.', cumle: {
+      genis: ['My cat [sleeps|sleep] in a very strange *position*.', 'Kedim çok tuhaf bir pozisyonda uyur.'], simdi: ['You [are putting|put] me in a difficult *position*.', 'Beni zor durumda bırakıyorsun.'],
+      gecmis: ['The ship [changed|change] its *position* at night.', 'Gemi gece konumunu değiştirdi.'], gelecek: ['She [will apply|apply] for the same *position*.', 'Aynı göreve başvuracak.'] } },
+    { id: 'human', en: 'human', tr: 'insani, insana ait; insan', tur: 'sıfat', sira: 428, bicim: 'human', not: 'İnsan vücudu {the human body}, insan hakları {human rights}. Sıradan konuşmada “insanlar” {people}; {humans} hayvanlardan ya da robotlardan ayırırken.', cumle: {
+      genis: ['The *human* body [needs|need] sleep.', 'İnsan vücudunun uykuya ihtiyacı vardır.'], simdi: ['Robots [are learning|learn] *human* languages.', 'Robotlar insan dillerini öğreniyor.'],
+      gecmis: ['It [was|be] a *human* mistake, not a computer problem.', 'İnsan hatasıydı, bilgisayar sorunu değil.'], gelecek: ['A *human* voice [will answer|answer] your call.', 'Çağrınıza gerçek bir insan sesi cevap verecek.'] } },
+    { id: 'computer', en: 'computer', tr: 'bilgisayar', tur: 'isim', sira: 429, bicim: 'computer, computers', not: 'Bilgisayarda {on the computer}. Dizüstü {laptop}, masaüstü {desktop}. Bilgisayar oyunu {computer game}, başta çoğul olmaz.', cumle: {
+      genis: ['This *computer* [makes|make] a terrible noise.', 'Bu bilgisayar korkunç bir ses çıkarıyor.'], simdi: ['Grandma [is playing|play] chess on the *computer*.', 'Büyükannem bilgisayarda satranç oynuyor.'],
+      gecmis: ['My *computer* [died|die] in the middle of the film.', 'Bilgisayarım filmin ortasında öldü.'], gelecek: ['He [will fix|fix] your *computer* for free.', 'Bilgisayarını bedavaya tamir edecek.'] } },
+    { id: 'situation', en: 'situation', tr: 'durum', tur: 'isim', sira: 430, bicim: 'situation, situations', not: 'Bir olayın içinde bulunduğun koşullar. Sağlık durumu {condition}, medeni durum {marital status}. Bu durumda {in this situation}.', cumle: {
+      genis: ['He always [stays|stay] calm in difficult *situations*.', 'Zor durumlarda hep sakin kalır.'], simdi: ['The *situation* [is getting|get] better.', 'Durum iyiye gidiyor.'],
+      gecmis: ['Nobody [understood|understand] the *situation*.', 'Durumu kimse anlamadı.'], gelecek: ['One phone call [will change|change] the *situation*.', 'Tek bir telefon durumu değiştirecek.'] } },
+    { id: 'staff', en: 'staff', tr: 'personel, çalışanlar', tur: 'isim', sira: 431, bicim: 'staff', not: 'Bütün ekip birden; bir kişi için {a member of staff}. İngiltere’de çoğul fiil sık: {The staff are friendly.} Kapıda {Staff only} yazar.', cumle: {
+      genis: ['The hotel *staff* [speak|speak] three languages.', 'Otel personeli üç dil konuşur.'], simdi: ['The *staff* [are having|have] a meeting.', 'Personel toplantı yapıyor.'],
+      gecmis: ['The *staff* [gave|give] him a watch when he left.', 'Ayrılırken çalışanlar ona bir saat verdi.'], gelecek: ['We [will need|need] more *staff* in summer.', 'Yazın daha çok personele ihtiyacımız olacak.'] } },
+    { id: 'activity', en: 'activity', tr: 'etkinlik, faaliyet', tur: 'isim', sira: 432, bicim: 'activity, activities', not: 'Okul dışı etkinlikler {after-school activities}. Hareketli kişi {active}. Tek bir düzenlenmiş olay, konser ya da şenlik için {event}.', cumle: {
+      genis: ['The camp [offers|offer] ten different *activities*.', 'Kampta on ayrı etkinlik var.'], simdi: ['The children [are choosing|choose] an *activity*.', 'Çocuklar bir etkinlik seçiyor.'],
+      gecmis: ['Swimming [was|be] the most popular *activity*.', 'En sevilen etkinlik yüzmeydi.'], gelecek: ['We [will start|start] with an easy *activity*.', 'Kolay bir etkinlikle başlayacağız.'] } },
+    { id: 'film', en: 'film', tr: 'film', tur: 'isim', sira: 433, bicim: 'film, films', not: 'Amerikan İngilizcesinde {movie}. Filmin yıldızı {film star}. Fiil olarak “filme çekmek”: {They filmed it in Mardin.}', cumle: {
+      genis: ['This *film* [makes|make] me cry every time.', 'Bu film beni her seferinde ağlatır.'], simdi: ['They [are making|make] a *film* in our street!', 'Sokağımızda film çekiyorlar!'],
+      gecmis: ['The *film* [ended|end] very suddenly.', 'Film çok ani bitti.'], gelecek: ['The *film* [will start|start] after the adverts.', 'Film reklamlardan sonra başlayacak.'] } },
+    { id: 'morning', en: 'morning', tr: 'sabah', tur: 'isim', sira: 434, bicim: 'morning, mornings', not: 'Sabahleyin {in the morning}, bu sabah {this morning}, pazartesi sabahı {on Monday morning}. Gece birde bile {one in the morning} denir.', cumle: {
+      genis: ['I [drink|drink] two coffees every *morning*.', 'Her sabah iki kahve içerim.'], simdi: ['This *morning* the sea [is shining|shine].', 'Bu sabah deniz parlıyor.'],
+      gecmis: ['It [snowed|snow] on Sunday *morning*.', 'Pazar sabahı kar yağdı.'], gelecek: ['I [will call|call] you in the *morning*.', 'Seni sabah ararım.'] } },
+    { id: 'war', en: 'war', tr: 'savaş', tur: 'isim', sira: 435, bicim: 'war, wars', not: '“Vor” diye okunur. Savaşta {at war}, tek bir çatışma {battle}. Tersi {peace}. İç savaş {civil war}.', cumle: {
+      genis: ['This museum [shows|show] letters from the *war*.', 'Bu müzede savaştan kalma mektuplar sergilenir.'], simdi: ['He [is writing|write] a book about the *war*.', 'Savaş üzerine bir kitap yazıyor.'],
+      gecmis: ['The *war* [ended|end] in spring.', 'Savaş ilkbaharda bitti.'], gelecek: ['Nobody [will win|win] this *war*.', 'Bu savaşı kimse kazanmayacak.'] } },
+    { id: 'account', en: 'account', tr: 'hesap', tur: 'isim', sira: 436, bicim: 'account, accounts', not: 'Banka ya da site hesabı {account}. Lokantada gelen hesap {bill}, Amerika’da {check}. Hesaba katmak {take into account}. Muhasebeci {accountant}.', cumle: {
+      genis: ['She [has|have] two bank *accounts*.', 'İki banka hesabı var.'], simdi: ['I [am opening|open] a new *account*.', 'Yeni bir hesap açıyorum.'],
+      gecmis: ['Someone [used|use] my *account* last night.', 'Dün gece biri hesabımı kullandı.'], gelecek: ['The money [will reach|reach] your *account* tomorrow.', 'Para yarın hesabına geçecek.'] } },
+    { id: 'shop', en: 'shop', tr: 'dükkân, mağaza', tur: 'isim', sira: 437, bicim: 'shop, shops', not: 'Amerikan İngilizcesinde {store}. Alışverişe gitmek {go shopping}, ekmek süt almak {do the shopping}. Dükkâncı {shopkeeper}.', cumle: {
+      genis: ['The *shop* on the corner [opens|open] at six.', 'Köşedeki dükkân altıda açılır.'], simdi: ['They [are painting|paint] the old *shop* blue.', 'Eski dükkânı maviye boyuyorlar.'],
+      gecmis: ['We [found|find] a tiny *shop* full of clocks.', 'Saatlerle dolu küçücük bir dükkân bulduk.'], gelecek: ['My aunt [will open|open] a flower *shop*.', 'Teyzem bir çiçekçi dükkânı açacak.'] } },
+    { id: 'major', en: 'major', tr: 'büyük, önemli', tur: 'sıfat', sira: 438, bicim: 'major', not: 'Tersi {minor}. Bir şeyin eni boyu değil, önemi büyükse. Müzikte majör ve minör de bunlar. Amerika’da üniversite bölümü {major}.', cumle: {
+      genis: ['Traffic [is|be] a *major* problem here.', 'Trafik burada büyük bir sorun.'], simdi: ['The team [is making|make] *major* changes.', 'Takım büyük değişiklikler yapıyor.'],
+      gecmis: ['She [had|have] a *major* role in the film.', 'Filmde önemli bir rolü vardı.'], gelecek: ['This road [will need|need] *major* repairs.', 'Bu yolun büyük onarıma ihtiyacı olacak.'] } },
+    { id: 'design', en: 'design', tr: 'tasarlamak', tur: 'fiil', sira: 441, bicim: 'design / designs, designing, designed', not: 'g okunmaz: “dizayn”. İsim hâli de aynı: {a simple design}. Tasarımcı {designer}. İçin tasarlanmış {designed for}.', cumle: {
+      genis: ['Kerem [designs|design] book covers.', 'Kerem kitap kapağı tasarlar.'], simdi: ['We [are designing|design] our own kitchen.', 'Mutfağımızı kendimiz tasarlıyoruz.'],
+      gecmis: ['She [designed|design] this lamp on a train.', 'Bu lambayı bir trende tasarladı.'], gelecek: ['Students [will design|design] the new playground.', 'Yeni oyun alanını öğrenciler tasarlayacak.'] } },
+    { id: 'event', en: 'event', tr: 'olay; etkinlik', tur: 'isim', sira: 442, bicim: 'event, events', not: 'Konser, düğün, maç gibi önceden düzenlenen iş ya da tarihî bir olay. Güncel olaylar {current events}. Yine de, her durumda {in any event}.', cumle: {
+      genis: ['The town [holds|hold] a music *event* every June.', 'Kasabada her haziran bir müzik etkinliği düzenlenir.'], simdi: ['Mina [is planning|plan] a big *event*.', 'Mina büyük bir etkinlik planlıyor.'],
+      gecmis: ['That night [was|be] a strange *event* for everyone.', 'O gece herkes için tuhaf bir olaydı.'], gelecek: ['The *event* [will start|start] with a short film.', 'Etkinlik kısa bir filmle başlayacak.'] } },
+    { id: 'special', en: 'special', tr: 'özel', tur: 'sıfat', sira: 443, bicim: 'special', not: 'Sıradan olmayan {special}, başkasına kapalı olan {private}: {private life} özel hayat. Kişisel {personal}. Günün yemeği {today’s special}.', cumle: {
+      genis: ['She [wears|wear] this ring on *special* days.', 'Bu yüzüğü özel günlerde takar.'], simdi: ['We [are preparing|prepare] something *special* for you.', 'Senin için özel bir şey hazırlıyoruz.'],
+      gecmis: ['Grandpa [gave|give] me a *special* key.', 'Dedem bana özel bir anahtar verdi.'], gelecek: ['Tonight [will be|be] very *special*.', 'Bu gece çok özel olacak.'] } },
+    { id: 'condition', en: 'condition', tr: 'durum, hâl; koşul, şart', tur: 'isim', sira: 445, bicim: 'condition, conditions', not: 'İyi durumda {in good condition}. Şartıyla {on condition that}. Çalışma koşulları {working conditions}. Tek bir olayın durumu ise {situation}.', cumle: {
+      genis: ['This old car [is|be] in perfect *condition*.', 'Bu eski araba kusursuz durumda.'], simdi: ['The weather *conditions* [are getting|get] worse.', 'Hava koşulları kötüleşiyor.'],
+      gecmis: ['He [agreed|agree] on one *condition*.', 'Tek bir şartla kabul etti.'], gelecek: ['The doctor [will check|check] her *condition* again.', 'Doktor durumunu yeniden kontrol edecek.'] } },
+    { id: 'carry', en: 'carry', tr: 'taşımak', tur: 'fiil', sira: 446, bicim: 'carry / carries, carrying, carried', not: 'Elinde, sırtında taşımak. Üstünde giymek {wear}. Devam etmek {carry on}, yürütmek, gerçekleştirmek {carry out}.', cumle: {
+      genis: ['She always [carries|carry] a small notebook.', 'Yanında hep küçük bir defter taşır.'], simdi: ['Two men [are carrying|carry] a piano upstairs.', 'İki adam yukarı piyano taşıyor.'],
+      gecmis: ['Dad [carried|carry] me home on his back.', 'Babam beni eve sırtında taşıdı.'], gelecek: ['I [will carry|carry] the heavy bag.', 'Ağır çantayı ben taşırım.'] } },
+    { id: 'choose', en: 'choose', tr: 'seçmek', tur: 'fiil', sira: 447, bicim: 'choose / chooses, choosing, chose', not: 'Üçüncü biçim {chosen}. İsmi {choice}: {make a choice}. {choose} “çuuz”, {chose} “çouz” diye okunur. Arasından seçmek {choose from}.', cumle: {
+      genis: ['My sister always [chooses|choose] the window seat.', 'Ablam hep pencere kenarını seçer.'], simdi: ['They [are choosing|choose] a present for you.', 'Sana hediye seçiyorlar.'],
+      gecmis: ['He [chose|choose] the smallest kitten.', 'En küçük yavru kediyi seçti.'], gelecek: ['We [will choose|choose] a winner at eight.', 'Kazananı sekizde seçeceğiz.'] } },
+    { id: 'father', en: 'father', tr: 'baba', tur: 'isim', sira: 448, bicim: 'father, fathers', not: 'Seslenirken {Dad}, küçükler {Daddy}. Kayınpeder {father-in-law}, dede {grandfather}. {farther} “daha uzak” ile söylenişi çok yakın.', cumle: {
+      genis: ['Her *father* [cooks|cook] better than a chef.', 'Babası bir aşçıdan daha iyi yemek yapar.'], simdi: ['My *father* [is learning|learn] to use emojis.', 'Babam emoji kullanmayı öğreniyor.'],
+      gecmis: ['His *father* [built|build] this house by hand.', 'Bu evi babası elleriyle yaptı.'], gelecek: ['Nora’s *father* [will meet|meet] us at the airport.', 'Bizi havaalanında Nora’nın babası karşılayacak.'] } }
+  ]);
+})();
