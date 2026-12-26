@@ -6,8 +6,8 @@ Haftada 2 saatlik bir ders, haftanın 168 saatinin 84’te biridir. Uygulama kal
 
 ## Neler var?
 
-- **Gramer:** 145 konuluk harita. Her ünitede keşfet, öğren, uygula (Normal, Orta, Zor) ve kendini dene aşamaları. Şu an ilk 105 ünite açık.
-- **Kelimeler:** En sık kullanılan ilk 525 isim, fiil ve sıfat, her biri dört zamanda (Simple Present, Present Continuous, Simple Past, Future).
+- **Gramer:** 145 konuluk harita. Her ünitede keşfet, öğren, uygula (Normal, Orta, Zor) ve kendini dene aşamaları. 145 ünitenin tamamı açık.
+- **Kelimeler:** En sık kullanılan ilk 725 isim, fiil ve sıfat, her biri dört zamanda (Simple Present, Present Continuous, Simple Past, Future).
 - **Karışık alıştırma:** Seçilen ünite ve kelimelerden rastgele, çoğu o anda üretilen sorular.
 - **Tekrar Kutusu:** Yanlış yapılan veya işaretlenen kartlar 1, 3, 7 ve 16 günlük aralarla geri gelir.
 - **Bugünün teması:** Birkaç dakikalık günlük tur.

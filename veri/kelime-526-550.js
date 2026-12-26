@@ -1,0 +1,82 @@
+/* Kelime 526-550. Seçim ve sıra: New General Service List 1.2 (Browne, Culligan, Phillips; CC BY-SA 4.0).
+   Kural önceki dosyalarla aynı. Zarflar, edatlar ve belirsiz zamirler atlandı. sira: NGSL 1.2 sıklık sırası. */
+(function () {
+  'use strict';
+  window.Temas.kelimeler([
+    { id: 'image', en: 'image', tr: 'görüntü; imaj', tur: 'isim', sira: 704, bicim: 'image, images', not: 'Okunuşu “imic”. Ekrandaki, aynadaki görüntü. Kendi çektiğin fotoğrafa {photo, picture} denir. İnsanların gözündeki hâlin de {image}.', cumle: {
+      genis: ['The *image* on the screen [moves|move].', 'Ekrandaki görüntü hareket ediyor.'], simdi: ['The company [is changing|change] its *image*.', 'Şirket imajını değiştiriyor.'],
+      gecmis: ['I [saved|save] the *image* on my phone.', 'Görüntüyü telefonuma kaydettim.'], gelecek: ['This *image* [will open|open] in a new window.', 'Bu görüntü yeni bir pencerede açılacak.'] } },
+    { id: 'size', en: 'size', tr: 'boy, büyüklük; beden', tur: 'isim', sira: 705, bicim: 'size, sizes', not: 'Mağazada: {What size are you?} Cevap {I’m a 38}. Numara küçük geldiyse {Have you got a bigger size?} Uzunluk {length}, kilo {weight}.', cumle: {
+      genis: ['This jacket [comes|come] in every *size*.', 'Bu ceketin her bedeni var.'], simdi: ['She [is looking|look] for a bigger *size*.', 'Daha büyük beden arıyor.'],
+      gecmis: ['The *size* of the cake [surprised|surprise] everyone.', 'Pastanın büyüklüğü herkesi şaşırttı.'], gelecek: ['We [will need|need] a table this *size*.', 'Bu büyüklükte bir masa lazım olacak.'] } },
+    { id: 'behaviour', en: 'behaviour', tr: 'davranış', tur: 'isim', sira: 706, bicim: 'behaviour', not: 'Çoğu zaman {-s} almaz: {good behaviour}. Tek bir hareket değil, genel tutum. ABD yazımı {behavior}. Fiili {behave}: {Behave yourself!} “Uslu dur!”', cumle: {
+      genis: ['His *behaviour* [worries|worry] his teachers.', 'Davranışları öğretmenlerini kaygılandırıyor.'], simdi: ['Scientists [are studying|study] the *behaviour* of cats.', 'Bilim insanları kedilerin davranışını inceliyor.'],
+      gecmis: ['She [apologised|apologise] for her *behaviour*.', 'Davranışı için özür diledi.'], gelecek: ['Good *behaviour* [will help|help] you.', 'İyi davranış sana yarar.'] } },
+    { id: 'addition', en: 'addition', tr: 'ek; toplama', tur: 'isim', sira: 707, bicim: 'addition, additions', not: 'Sonradan eklenen şey: {a great addition to the team}. Matematikte toplama. {In addition} “ayrıca” yazıda geçer, konuşurken {also} yeter.', cumle: {
+      genis: ['The garden [is|be] a lovely *addition* to the house.', 'Bahçe eve çok yakışan bir ek.'], simdi: ['The children [are learning|learn] *addition*.', 'Çocuklar toplama öğreniyor.'],
+      gecmis: ['Your brother [was|be] a great *addition* to the team.', 'Kardeşin ekibe çok şey kattı.'], gelecek: ['A window [will be|be] a good *addition* here.', 'Buraya bir pencere iyi gider.'] } },
+    { id: 'determine', en: 'determine', tr: 'belirlemek', tur: 'fiil', sira: 708, bicim: 'determine / determines, determining, determined', not: 'Sonucu belirleyen neyse odur. Resmî durur; konuşurken {decide} ya da {find out}. {determined} sıfat: kararlı, yılmaz: {a determined runner}.', cumle: {
+      genis: ['The weather [determines|determine] the price of tomatoes.', 'Domatesin fiyatını hava belirler.'], simdi: ['The police [are determining|determine] the cause of the fire.', 'Polis yangının nedenini belirliyor.'],
+      gecmis: ['One question [determined|determine] the winner.', 'Kazananı tek bir soru belirledi.'], gelecek: ['The test [will determine|determine] your level.', 'Test düzeyini belirleyecek.'] } },
+    { id: 'station', en: 'station', tr: 'istasyon, gar', tur: 'isim', sira: 709, bicim: 'station, stations', not: 'Tren, metro, otobüs garı: {bus station}. Sokaktaki durak {stop}. Radyo kanalı da {station}. Buluşurken {at the station}. Karakol {police station}.', cumle: {
+      genis: ['The *station* [closes|close] at midnight.', 'İstasyon gece yarısı kapanır.'], simdi: ['We [are waiting|wait] at the *station*.', 'İstasyonda bekliyoruz.'],
+      gecmis: ['He [ran|run] all the way to the *station*.', 'İstasyona kadar koştu.'], gelecek: ['I [will meet|meet] you at the *station*.', 'Seni istasyonda karşılarım.'] } },
+    { id: 'population', en: 'population', tr: 'nüfus', tur: 'isim', sira: 710, bicim: 'population, populations', not: 'Kaç kişi yaşıyor: {a population of 9,000}. Hayvanlar için de: {the bird population}. Az nüfus {small}, çok nüfus {large}: {few, many} değil.', cumle: {
+      genis: ['The village [has|have] a *population* of nine.', 'Köyün nüfusu dokuz.'], simdi: ['The *population* [is growing|grow] fast.', 'Nüfus hızla artıyor.'],
+      gecmis: ['The *population* [fell|fall] in the nineties.', 'Nüfus doksanlarda azaldı.'], gelecek: ['The city’s *population* [will double|double].', 'Şehrin nüfusu ikiye katlanacak.'] } },
+    { id: 'fail', en: 'fail', tr: 'başaramamak; sınavdan kalmak', tur: 'fiil', sira: 711, bicim: 'fail / fails, failing, failed', not: 'Sınavdan kalmak {fail the exam}: {from} yok. Tersi {pass}. Fren tutmayınca da {The brakes failed}. {without fail} “aksatmadan”. İsmi {failure}.', cumle: {
+      genis: ['This plan never [fails|fail].', 'Bu plan hiç şaşmaz.'], simdi: ['My eyes [are failing|fail].', 'Gözlerim zayıflıyor.'],
+      gecmis: ['He [failed|fail] his driving test twice.', 'Ehliyet sınavından iki kere kaldı.'], gelecek: ['You [will fail|fail] if you don’t sleep.', 'Uyumazsan sınavdan kalırsın.'] } },
+    { id: 'environment', en: 'environment', tr: 'çevre; ortam', tur: 'isim', sira: 712, bicim: 'environment, environments', not: 'Doğa anlamında {the} ile: {protect the environment}. İş ortamı {a working environment}. Yazarken {n} unutulur: envir-on-ment.', cumle: {
+      genis: ['Plastic [harms|harm] the *environment*.', 'Plastik çevreye zarar verir.'], simdi: ['They [are creating|create] a friendly *environment*.', 'Sıcak bir ortam yaratıyorlar.'],
+      gecmis: ['The factory [damaged|damage] the *environment*.', 'Fabrika çevreye zarar verdi.'], gelecek: ['The new law [will protect|protect] the *environment*.', 'Yeni yasa çevreyi koruyacak.'] } },
+    { id: 'production', en: 'production', tr: 'üretim; yapım', tur: 'isim', sira: 713, bicim: 'production, productions', not: 'Fabrikada üretim, tiyatroda yapım: {a school production of Hamlet}. Fiili {produce}, üretilen şey {product}. Okunuşu “prıdakşın”.', cumle: {
+      genis: ['Tea *production* [begins|begin] in May.', 'Çay üretimi mayısta başlar.'], simdi: ['The *production* of electric cars [is rising|rise].', 'Elektrikli araba üretimi artıyor.'],
+      gecmis: ['The strike [stopped|stop] *production*.', 'Grev üretimi durdurdu.'], gelecek: ['The new machine [will increase|increase] *production*.', 'Yeni makine üretimi artıracak.'] } },
+    { id: 'contract', en: 'contract', tr: 'sözleşme', tur: 'isim', sira: 714, bicim: 'contract, contracts', not: 'Vurgu başta: CON-tract. İmzalamak {sign a contract}, bozmak {break a contract}. Türkçedeki “kontrat” ile aynı kök. Kontrol etmek ise {check}.', cumle: {
+      genis: ['My *contract* [ends|end] in June.', 'Sözleşmem haziranda bitiyor.'], simdi: ['The lawyer [is reading|read] the *contract*.', 'Avukat sözleşmeyi okuyor.'],
+      gecmis: ['She [signed|sign] a two-year *contract*.', 'İki yıllık sözleşme imzaladı.'], gelecek: ['They [will send|send] us the *contract* tomorrow.', 'Sözleşmeyi bize yarın gönderecekler.'] } },
+    { id: 'player', en: 'player', tr: 'oyuncu', tur: 'isim', sira: 715, bicim: 'player, players', not: 'Sporda, oyunda, müzikte: {a tennis player, a guitar player}. Film oyuncusu {actor}. Futbolcu {footballer}. Müzik çalan alet de {player}.', cumle: {
+      genis: ['Every *player* [wears|wear] a number.', 'Her oyuncu bir numara taşır.'], simdi: ['The *players* [are arguing|argue] with each other.', 'Oyuncular birbiriyle tartışıyor.'],
+      gecmis: ['The youngest *player* [scored|score] the goal.', 'Golü en genç oyuncu attı.'], gelecek: ['She [will be|be] a great *player*.', 'Harika bir oyuncu olacak.'] } },
+    { id: 'comment', en: 'comment', tr: 'yorum; yorum yapmak', tur: 'isim / fiil', sira: 716, bicim: 'comment, comments; commenting, commented', not: 'İnternetteki yorum da, sözlü yorum da. Hangi konuda: {comment on}. Yapmak {make a comment}. Gazeteciye cevap: {No comment!} “Yorum yok.”', cumle: {
+      genis: ['She never [comments|comment] on my cooking.', 'Yemeğim hakkında hiç yorum yapmaz.'], simdi: ['People [are commenting|comment] on your photo.', 'İnsanlar fotoğrafına yorum yapıyor.'],
+      gecmis: ['Nobody [commented|comment] on the smell.', 'Kimse koku hakkında bir şey demedi.'], gelecek: ['The mayor [will comment|comment] on it tomorrow.', 'Belediye başkanı bu konuda yarın konuşacak.'] } },
+    { id: 'enter', en: 'enter', tr: 'girmek', tur: 'fiil', sira: 717, bicim: 'enter / enters, entering, entered', not: 'Doğrudan yer alır: {enter the room}, {to} yok. Konuşurken {go in, come in}. Yarışmaya katılmak {enter a competition}. Şifre girmek {enter a password}.', cumle: {
+      genis: ['The river [enters|enter] the sea here.', 'Nehir denize burada karışır.'], simdi: ['You [are entering|enter] a quiet village.', 'Sessiz bir köye giriyorsunuz.'],
+      gecmis: ['A bird [entered|enter] the classroom.', 'Sınıfa bir kuş girdi.'], gelecek: ['I [will enter|enter] the competition.', 'Yarışmaya katılacağım.'] } },
+    { id: 'occur', en: 'occur', tr: 'meydana gelmek', tur: 'fiil', sira: 718, bicim: 'occur / occurs, occurring, occurred', not: 'Resmî: haberlerde, raporlarda. Konuşurken {happen}. Geçmişte iki {c}, iki {r}: {occurred}. Aklına gelmek {It occurred to me that ...}.', cumle: {
+      genis: ['Most accidents [occur|occur] at home.', 'Kazaların çoğu evde olur.'], simdi: ['Big changes [are occurring|occur] in the Arctic.', 'Kuzey Kutbu’nda büyük değişiklikler yaşanıyor.'],
+      gecmis: ['The storm [occurred|occur] at night.', 'Fırtına gece meydana geldi.'], gelecek: ['The same problem [will occur|occur] again.', 'Aynı sorun yine çıkacak.'] } },
+    { id: 'significant', en: 'significant', tr: 'önemli, belirgin', tur: 'sıfat', sira: 720, bicim: 'significant, more significant, most significant', not: 'Fark edilecek kadar büyük: {a significant change}. Haberde, raporda sık. Gündelikte {big, important} yeter. Vurgu ikinci hecede: sig-NI-ficant.', cumle: {
+      genis: ['Sleep [has|have] a *significant* effect on memory.', 'Uykunun bellek üzerinde önemli bir etkisi vardır.'], simdi: ['We [are making|make] *significant* progress.', 'Belirgin bir ilerleme kaydediyoruz.'],
+      gecmis: ['The team [saw|see] a *significant* change.', 'Ekip belirgin bir değişiklik gördü.'], gelecek: ['The new road [will save|save] a *significant* amount of time.', 'Yeni yol önemli ölçüde zaman kazandıracak.'] } },
+    { id: 'drug', en: 'drug', tr: 'ilaç; uyuşturucu', tur: 'isim', sira: 721, bicim: 'drug, drugs', not: 'Tıpta ve haberde “ilaç”: {a new drug for headaches}. Çoğulu {drugs} tek başına çoğu zaman “uyuşturucu”. Evdeki ilaca {medicine} de.', cumle: {
+      genis: ['This *drug* [lowers|lower] your temperature.', 'Bu ilaç ateşini düşürür.'], simdi: ['Doctors [are testing|test] a new *drug*.', 'Doktorlar yeni bir ilacı deniyor.'],
+      gecmis: ['The *drug* [helped|help] thousands of people.', 'İlaç binlerce insana yardım etti.'], gelecek: ['The new *drug* [will cost|cost] less.', 'Yeni ilaç daha ucuz olacak.'] } },
+    { id: 'wall', en: 'wall', tr: 'duvar', tur: 'isim', sira: 722, bicim: 'wall, walls', not: 'Duvardaki resim {on the wall}. İnce duvarlı evde {The walls have ears}: “Yerin kulağı var.” Şehrin surları da {walls}.', cumle: {
+      genis: ['A big map [covers|cover] the *wall*.', 'Duvarı büyük bir harita kaplıyor.'], simdi: ['The cat [is sitting|sit] on the garden *wall*.', 'Kedi bahçe duvarında oturuyor.'],
+      gecmis: ['They [painted|paint] the *walls* yellow.', 'Duvarları sarıya boyadılar.'], gelecek: ['I [will hang|hang] it on this *wall*.', 'Bunu bu duvara asacağım.'] } },
+    { id: 'series', en: 'series', tr: 'dizi; seri', tur: 'isim', sira: 723, bicim: 'series, series', not: 'Tekili de çoğulu da {series}: {a series, two series}. Televizyon dizisi {a TV series}. ABD’de tek sezona {season} denir. Bölüm {episode}.', cumle: {
+      genis: ['The *series* [has|have] eight episodes.', 'Dizinin sekiz bölümü var.'], simdi: ['We [are watching|watch] a new *series*.', 'Yeni bir dizi izliyoruz.'],
+      gecmis: ['The *series* [ended|end] badly.', 'Dizi kötü bitti.'], gelecek: ['They [will make|make] a second *series*.', 'İkinci sezonu çekecekler.'] } },
+    { id: 'direct', en: 'direct', tr: 'doğrudan, aktarmasız', tur: 'sıfat', sira: 724, bicim: 'direct, more direct, most direct', not: 'Aktarmasız uçuş {a direct flight}. Lafı dolandırmayan kişi {direct}. Fiil olarak film yönetmek: {She directs films}. Zarfı {directly}.', cumle: {
+      genis: ['There [is|be] a *direct* flight to Van.', 'Van’a doğrudan uçuş var.'], simdi: ['I [am asking|ask] you a *direct* question.', 'Sana açık bir soru soruyorum.'],
+      gecmis: ['We [took|take] the most *direct* road.', 'En kestirme yolu tuttuk.'], gelecek: ['She [will give|give] you a *direct* answer.', 'Sana açık bir cevap verir.'] } },
+    { id: 'success', en: 'success', tr: 'başarı', tur: 'isim', sira: 725, bicim: 'success, successes', not: 'Yazılışı: iki {c}, iki {s}. Genel başarı sayılmaz: {the key to success}. Başarılı bir olay sayılır: {The party was a success}. Fiili {succeed}.', cumle: {
+      genis: ['*Success* [takes|take] time.', 'Başarı zaman ister.'], simdi: ['They [are celebrating|celebrate] the team’s *success*.', 'Takımın başarısını kutluyorlar.'],
+      gecmis: ['The dinner [was|be] a big *success*.', 'Yemek çok başarılı geçti.'], gelecek: ['Your plan [will be|be] a *success*.', 'Planın başarılı olacak.'] } },
+    { id: 'director', en: 'director', tr: 'yönetmen; müdür', tur: 'isim', sira: 727, bicim: 'director, directors', not: 'Filmde yönetmen, şirkette üst düzey müdür. Okul müdürüne {director} denmez: {head teacher}, ABD’de {principal}. Yapımcı {producer}.', cumle: {
+      genis: ['The *director* [shouts|shout] “Cut!” a lot.', 'Yönetmen sık sık “Kestik!” diye bağırır.'], simdi: ['The *director* [is looking|look] for an actor.', 'Yönetmen bir oyuncu arıyor.'],
+      gecmis: ['A young *director* [won|win] the prize.', 'Ödülü genç bir yönetmen kazandı.'], gelecek: ['The new *director* [will start|start] on Monday.', 'Yeni müdür pazartesi başlayacak.'] } },
+    { id: 'lack', en: 'lack', tr: 'eksiklik; yoksun olmak', tur: 'isim / fiil', sira: 729, bicim: 'lack / lacks, lacked', not: 'İsim: {a lack of sleep}, {of} ile. Fiil: {He lacks confidence}, {of} yok, {-ing} de almaz. Konuşurken {We haven’t got enough ...} daha doğal.', cumle: {
+      genis: ['This soup [lacks|lack] salt.', 'Bu çorbanın tuzu eksik.'], simdi: ['A *lack* of rain [is hurting|hurt] the farmers.', 'Yağmursuzluk çiftçileri zorluyor.'],
+      gecmis: ['The room [lacked|lack] light.', 'Oda karanlıktı, ışığı yetersizdi.'], gelecek: ['A *lack* of sleep [will make|make] you ill.', 'Uykusuzluk seni hasta eder.'] } },
+    { id: 'review', en: 'review', tr: 'eleştiri, yorum; gözden geçirmek', tur: 'isim / fiil', sira: 730, bicim: 'review, reviews; reviewing, reviewed', not: 'Film, kitap, otel için yazılan değerlendirme: {good reviews}. Fiil olarak bir şeyi baştan gözden geçirmek. ABD’de sınava çalışmak da {review}.', cumle: {
+      genis: ['She [reviews|review] films for a newspaper.', 'Bir gazete için film eleştirisi yazar.'], simdi: ['We [are reviewing|review] your application.', 'Başvurunuzu inceliyoruz.'],
+      gecmis: ['I [wrote|write] a nice *review* for the cafe.', 'Kafe için güzel bir yorum yazdım.'], gelecek: ['He [will write|write] a bad *review*.', 'Kötü bir yorum yazacak.'] } },
+    { id: 'depend', en: 'depend', tr: 'bağlı olmak; güvenmek', tur: 'fiil', sira: 731, bicim: 'depend / depends, depended', not: 'Hep {on} ile: {It depends on the weather}. “Hava-ya bağlı” diye {to} deme. Kararsızsan tek başına: {It depends.} “Duruma göre.”', cumle: {
+      genis: ['It [depends|depend] on the traffic.', 'Trafiğe bağlı.'], simdi: ['We [are learning|learn] to *depend* on each other.', 'Birbirimize güvenmeyi öğreniyoruz.'],
+      gecmis: ['The village [depended|depend] on fishing.', 'Köyün geçimi balıkçılığa bağlıydı.'], gelecek: ['The price [will depend|depend] on the size.', 'Fiyat büyüklüğe göre değişecek.'] } }
+  ]);
+})();

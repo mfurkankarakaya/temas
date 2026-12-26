@@ -22,8 +22,8 @@
     kesif: {
       tur: 'sinif',
       giris: 'Altı cümlede de {try} var. Kimi **uğraşıyor**, başarmak istiyor. Kimi bir çözümü **deniyor**, bakalım işe yarayacak mı? Ayır.',
-      soru: 'Uğraşmak mı, denemek mi?',
-      etiketler: [['ugras', 'Uğraşmak'], ['dene', 'Deneyip görmek']],
+      soru: 'Çabalamak mı, denemek mi?',
+      etiketler: [['ugras', 'Çabalamak'], ['dene', 'Denemek']],
       maddeler: [
         { f: 'I tried to move the sofa.', tr: 'Koltuk yerinden kıpırdamadı.', k: 'ugras', cumle: 'I pushed hard, but it was too heavy.', ipucu: 'Koltuk taşındı mı, yoksa yalnızca zorlandın mı?' },
         { f: 'Try moving the sofa.', tr: 'Oda dar geliyor, arkadaşın bir çözüm öneriyor.', k: 'dene', cumle: 'Maybe the room will look bigger.', ipucu: 'Arkadaşın işin zor olduğunu mu söylüyor, bir fikir mi veriyor?' },

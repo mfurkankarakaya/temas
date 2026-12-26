@@ -23,7 +23,7 @@
       tur: 'sinif',
       giris: '{be supposed to} üç ayrı işe koşuyor. Altı cümlenin her birinde hangisi var? Durumu oku, seç.',
       soru: 'Bu cümlede supposed to ne anlatıyor?',
-      etiketler: [['laf', 'Öyle deniyor'], ['plan', 'Plan öyleydi'], ['kural', 'Kural öyle']],
+      etiketler: [['laf', 'Söylenti'], ['plan', 'Plan'], ['kural', 'Kural']],
       maddeler: [
         { f: 'Let’s try that cafe. The cakes are supposed to be amazing.', tr: 'Kafeye hiç gitmedin, pastalarını duydun.', k: 'laf', cumle: 'People say the cakes are amazing.', ipucu: 'Pastaları tattın mı, yoksa birinden mi duydun?' },
         { f: 'Where’s Kerem? He was supposed to be here at two.', tr: 'Saat üç, Kerem ortada yok.', k: 'plan', cumle: 'That was the plan, but he isn’t here.', ipucu: 'Saat ikide ne olacaktı, ne oldu?' },
