@@ -17,7 +17,7 @@
       gecmis: ['The *development* of this phone [took|take] three years.', 'Bu telefonun geliştirilmesi üç yıl sürdü.'], gelecek: ['We [will tell|tell] you about any new *developments*.', 'Yeni gelişmeleri sana bildireceğiz.'] } },
     { id: 'town', en: 'town', tr: 'kasaba, küçük şehir', tur: 'isim', sira: 364, bicim: 'town, towns', not: '{village} köy, {town} kasaba, {city} şehir. {go into town} çarşıya, merkeze inmek; araya {the} girmez.', cumle: {
       genis: ['Everyone [knows|know] everyone in this *town*.', 'Bu kasabada herkes herkesi tanır.'], simdi: ['We [are driving|drive] into *town*.', 'Arabayla merkeze iniyoruz.'],
-      gecmis: ['She [grew|grow] up in a small *town* by the sea.', 'Deniz kenarında küçük bir kasabada büyüdü.'], gelecek: ['The circus [will come|come] to *town* next week.', 'Sirk gelecek hafta kasabaya geliyor.'] } },
+      gecmis: ['She [grew|grow] up in a small *town* by the sea.', 'Deniz kenarında küçük bir kasabada büyüdü.'], gelecek: ['The circus [will come|come] to *town* next week.', 'Sirk gelecek hafta kasabaya gelecek.'] } },
     { id: 'half', en: 'half', tr: 'yarım, yarı', tur: 'isim', sira: 365, bicim: 'half, halves', not: 'l okunmaz: “haf”. Yarım saat {half an hour}. Türkçede “yedi buçuk”, İngilizcede yediyi geçen yarım: {half past seven}.', cumle: {
       genis: ['*Half* of the class [comes|come] by bus.', 'Sınıfın yarısı otobüsle gelir.'], simdi: ['He [is cutting|cut] the melon in *half*.', 'Kavunu ikiye bölüyor.'],
       gecmis: ['I [ate|eat] *half* of your sandwich. Sorry!', 'Sandviçinin yarısını yedim. Pardon!'], gelecek: ['The second *half* [will start|start] in five minutes.', 'İkinci yarı beş dakika sonra başlayacak.'] } },
@@ -59,7 +59,7 @@
       gecmis: ['Mina [left|leave] *social* media last year.', 'Mina geçen yıl sosyal medyayı bıraktı.'], gelecek: ['A good neighbour [will improve|improve] your *social* life.', 'İyi bir komşu sosyal hayatını güzelleştirir.'] } },
     { id: 'period', en: 'period', tr: 'dönem, süre', tur: 'isim', sira: 382, bicim: 'period, periods', not: 'Okulda ders saati anlamına da gelir. Amerikan İngilizcesinde cümle sonundaki nokta {period}, İngiliz İngilizcesinde {full stop}. Deneme süresi {trial period}.', cumle: {
       genis: ['The trial *period* [lasts|last] two months.', 'Deneme süresi iki ay sürer.'], simdi: ['We [are going|go] through a busy *period*.', 'Yoğun bir dönemden geçiyoruz.'],
-      gecmis: ['He [painted|paint] this in his blue *period*.', 'Bunu mavi döneminde çizdi.'], gelecek: ['There [will be|be] a short *period* of rain.', 'Kısa süreli yağmur olacak.'] } },
+      gecmis: ['It [was|be] a difficult *period* for my family.', 'Ailem için zor bir dönemdi.'], gelecek: ['There [will be|be] a short *period* of rain.', 'Kısa süreli yağmur olacak.'] } },
     { id: 'note', en: 'note', tr: 'not; nota', tur: 'isim', sira: 384, bicim: 'note, notes', not: 'Not almak {take notes}. Sınavdan aldığın not ise {mark}, Amerika’da {grade}. Kâğıt para {a ten-lira note}. Müzikte tek bir ses {a note}.', cumle: {
       genis: ['Ece [leaves|leave] me funny *notes* on the fridge.', 'Ece bana buzdolabında komik notlar bırakır.'], simdi: ['I [am taking|take] *notes* in my notebook.', 'Defterime not alıyorum.'],
       gecmis: ['The singer [missed|miss] the highest *note*.', 'Şarkıcı en tiz notayı kaçırdı.'], gelecek: ['She [will send|send] you a thank-you *note*.', 'Sana bir teşekkür notu gönderecek.'] } },

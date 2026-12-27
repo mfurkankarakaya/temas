@@ -34,7 +34,7 @@
       genis: ['Our house [is|be] on the sunny *side* of the street.', 'Evimiz sokağın güneş alan tarafında.'], simdi: ['They [are sitting|sit] *side* by *side*.', 'Yan yana oturuyorlar.'],
       gecmis: ['He [parked|park] on the wrong *side* of the road.', 'Yolun yanlış tarafına park etti.'], gelecek: ['I [will wait|wait] on the other *side*.', 'Karşı tarafta bekleyeceğim.'] } },
     { id: 'sure', en: 'sure', tr: 'emin', tur: 'sıfat', sira: 279, bicim: 'sure', not: 'Cevap olarak “tabii”: {Can you help me? Sure!} {make sure} “emin ol, kontrol et” demektir.', cumle: {
-      genis: ['I [am|be] *sure* about his name.', 'Adından eminim.'], simdi: ['She [is making|make] *sure* the door is locked.', 'Kapının kilitli olduğundan emin oluyor.'],
+      genis: ['I [am|be] *sure* about his name.', 'Adından eminim.'], simdi: ['She [is making|make] *sure* the door is locked.', 'Emin olmak için kapının kilidine bakıyor.'],
       gecmis: ['We [were|be] *sure* of the answer.', 'Cevaptan emindik.'], gelecek: ['Try it once and you [will be|be] *sure*.', 'Bir kez dene, emin olacaksın.'] } },
     { id: 'term', en: 'term', tr: 'dönem; terim', tur: 'isim', sira: 280, bicim: 'term, terms', not: 'Okul dönemi Britanya’da {term}, Amerika’da {semester}. {long-term} “uzun vadeli”.', cumle: {
       genis: ['The autumn *term* [starts|start] in September.', 'Güz dönemi eylülde başlar.'], simdi: ['We [are studying|study] history this *term*.', 'Bu dönem tarih işliyoruz.'],
@@ -56,7 +56,7 @@
       gecmis: ['He [sang|sing] in *public* for the first time.', 'İlk kez herkesin içinde şarkı söyledi.'], gelecek: ['Monday [will be|be] a *public* holiday.', 'Pazartesi resmî tatil olacak.'] } },
     { id: 'train', en: 'train', tr: 'tren', tur: 'isim', sira: 289, bicim: 'train, trains', not: '“Trenle” {by train}. Fiil olarak “eğitmek, antrenman yapmak”: {She trains three times a week.}', cumle: {
       genis: ['The *train* [stops|stop] at every village.', 'Tren her köyde durur.'], simdi: ['We [are taking|take] the night *train* to Ankara.', 'Ankara’ya gece treniyle gidiyoruz.'],
-      gecmis: ['I [met|meet] my wife on a *train*.', 'Eşimle trende tanıştım.'], gelecek: ['The next *train* [will arrive|arrive] in ten minutes.', 'Bir sonraki tren on dakika içinde gelecek.'] } },
+      gecmis: ['I [met|meet] my wife on a *train*.', 'Eşimle trende tanıştım.'], gelecek: ['The next *train* [will arrive|arrive] in ten minutes.', 'Bir sonraki tren on dakika sonra gelecek.'] } },
     { id: 'possible', en: 'possible', tr: 'mümkün, olası', tur: 'sıfat', sira: 290, bicim: 'possible', not: '{as soon as possible} “en kısa sürede” (ASAP). Tersi {impossible}.', cumle: {
       genis: ['Anything [is|be] *possible*.', 'Her şey mümkün.'], simdi: ['They [are looking|look] at every *possible* answer.', 'Olası her cevaba bakıyorlar.'],
       gecmis: ['It [was|be] not *possible* to park there.', 'Oraya park etmek mümkün değildi.'], gelecek: ['I [will call|call] you as soon as *possible*.', 'Seni en kısa sürede ararım.'] } },
@@ -64,13 +64,13 @@
       genis: ['Our balcony [has|have] a lovely *view* of the lake.', 'Balkonumuzun harika bir göl manzarası var.'], simdi: ['Everyone [is taking|take] photos of the *view*.', 'Herkes manzaranın fotoğrafını çekiyor.'],
       gecmis: ['We [stopped|stop] to enjoy the *view*.', 'Manzaranın tadını çıkarmak için durduk.'], gelecek: ['The new building [will block|block] our *view*.', 'Yeni bina manzaramızı kapatacak.'] } },
     { id: 'consider', en: 'consider', tr: 'düşünmek, göz önüne almak', tur: 'fiil', sira: 295, bicim: 'consider / considers, considering, considered', not: 'Yanına {-ing} gelir: {I’m considering moving.} Konuşurken {think about} daha sık: {I’m thinking about moving.}', cumle: {
-      genis: ['She always [considers|consider] the price first.', 'Önce hep fiyatı göz önüne alır.'], simdi: ['We [are considering|consider] a move to İzmir.', 'İzmir’e taşınmayı düşünüyoruz.'],
+      genis: ['She always [considers|consider] the price first.', 'Önce hep fiyatı göz önüne alır.'], simdi: ['We [are considering|consider] a move to Izmir.', 'İzmir’e taşınmayı düşünüyoruz.'],
       gecmis: ['I [considered|consider] both jobs carefully.', 'İki işi de dikkatle düşündüm.'], gelecek: ['The company [will consider|consider] your idea.', 'Şirket fikrinizi değerlendirecek.'] } },
     { id: 'price', en: 'price', tr: 'fiyat', tur: 'isim', sira: 296, bicim: 'price, prices', not: '{price} bir şeyin fiyatı, {cost} sana mal olduğu tutar. İndirim {discount}.', cumle: {
       genis: ['The *price* [includes|include] breakfast and a towel.', 'Fiyata kahvaltı ve havlu dahil.'], simdi: ['House *prices* [are going|go] up again.', 'Ev fiyatları yine yükseliyor.'],
       gecmis: ['We [agreed|agree] on a *price*.', 'Bir fiyatta anlaştık.'], gelecek: ['They [will lower|lower] the *price* next week.', 'Gelecek hafta fiyatı düşürecekler.'] } },
     { id: 'parent', en: 'parent', tr: 'anne ya da baba, veli', tur: 'isim', sira: 297, bicim: 'parent, parents', not: '{parents} anne baba demektir. {relatives} ise akrabalardır; ikisini karıştırma.', cumle: {
-      genis: ['My *parents* [live|live] in a small village.', 'Annemle babam küçük bir köyde yaşar.'], simdi: ['Two *parents* [are talking|talk] to the teacher.', 'İki veli öğretmenle konuşuyor.'],
+      genis: ['My *parents* [live|live] in a small village.', 'Annemle babam küçük bir köyde yaşıyor.'], simdi: ['Two *parents* [are talking|talk] to the teacher.', 'İki veli öğretmenle konuşuyor.'],
       gecmis: ['Her *parents* [met|meet] at university.', 'Annesiyle babası üniversitede tanışmış.'], gelecek: ['A *parent* [will come|come] with each group.', 'Her gruba bir veli eşlik edecek.'] } },
     { id: 'hard', en: 'hard', tr: 'zor; sert', tur: 'sıfat', sira: 298, bicim: 'hard, harder, hardest', not: 'Zarfı da {hard}: {She works hard.} {hardly} ise “neredeyse hiç” demektir: {She hardly works.}', cumle: {
       genis: ['This chair [is|be] too *hard* for me.', 'Bu sandalye bana fazla sert.'], simdi: ['He [is having|have] a *hard* time at work.', 'İşte zor günler geçiriyor.'],

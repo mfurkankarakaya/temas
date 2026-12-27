@@ -7,10 +7,10 @@
       genis: ['That *picture* [hangs|hang] above the sofa.', 'O resim kanepenin üstünde asılıdır.'], simdi: ['Nora [is taking|take] a *picture* of her soup.', 'Nora çorbasının fotoğrafını çekiyor.'],
       gecmis: ['The children [drew|draw] a *picture* of me.', 'Çocuklar benim resmimi çizdi.'], gelecek: ['I [will send|send] you the *pictures* tonight.', 'Fotoğrafları bu gece sana yollarım.'] } },
     { id: 'boy', en: 'boy', tr: 'oğlan, erkek çocuk', tur: 'isim', sira: 510, bicim: 'boy, boys', not: 'Kendi oğlun {son}: {my son}. {boyfriend} erkek arkadaş, yani sevgili. Şaşırınca {Oh boy!} da denir, çocukla ilgisi yok.', cumle: {
-      genis: ['That *boy* always [wins|win] at chess.', 'O çocuk satrançta hep kazanır.'], simdi: ['Two *boys* [are looking|look] for their ball.', 'İki oğlan topunu arıyor.'],
+      genis: ['That *boy* always [wins|win] at chess.', 'O çocuk satrançta hep kazanır.'], simdi: ['Two *boys* [are looking|look] for their ball.', 'İki oğlan toplarını arıyor.'],
       gecmis: ['A small *boy* [gave|give] me his umbrella.', 'Küçük bir oğlan bana şemsiyesini verdi.'], gelecek: ['The *boys* [will clean|clean] the garden.', 'Oğlanlar bahçeyi temizleyecek.'] } },
     { id: 'regard', en: 'regard', tr: 'saymak, görmek (öyle kabul etmek)', tur: 'fiil', sira: 511, bicim: 'regard / regards, regarding, regarded', not: '{as} ile gelir: {regard somebody as a friend}. Konuşurken {see} ya da {think of} daha sık. Mektup sonunda {Best regards}: “Saygılarımla”.', cumle: {
-      genis: ['My cat [regards|regard] me as a servant.', 'Kedim beni hizmetçisi sayar.'], simdi: ['Nobody [is regarding|regard] this as a joke.', 'Kimse bunu şaka saymıyor.'],
+      genis: ['My cat [regards|regard] me as a servant.', 'Kedim beni hizmetçisi sayar.'], simdi: ['People [are starting|start] to *regard* him as a hero.', 'İnsanlar onu kahraman saymaya başlıyor.'],
       gecmis: ['We all [regarded|regard] her as family.', 'Hepimiz onu aileden sayardık.'], gelecek: ['They [will regard|regard] this as a promise.', 'Bunu bir söz sayacaklar.'] } },
     { id: 'organization', en: 'organization', tr: 'kuruluş, örgüt; düzen', tur: 'isim', sira: 512, bicim: 'organization, organizations', not: 'İngiltere’de {organisation} da yazılır. Fiili {organize}. Türkçedeki “organizasyon” çoğu zaman {event}: {It was a great event.}', cumle: {
       genis: ['This *organization* [helps|help] old people.', 'Bu kuruluş yaşlılara yardım eder.'], simdi: ['The *organization* [is looking|look] for drivers.', 'Kuruluş şoför arıyor.'],
@@ -76,7 +76,7 @@
       genis: ['This cafe [serves|serve] breakfast all day.', 'Bu kafe bütün gün kahvaltı verir.'], simdi: ['Ali [is serving|serve] the soup.', 'Ali çorbayı servis ediyor.'],
       gecmis: ['They [served|serve] fish with chocolate.', 'Çikolatalı balık ikram ettiler.'], gelecek: ['We [will serve|serve] dinner at eight.', 'Yemeği sekizde servis edeceğiz.'] } },
     { id: 'likely', en: 'likely', tr: 'muhtemel, olası', tur: 'sıfat', sira: 535, bicim: 'likely, likelier / more likely', not: '{-ly} ile bitse de sıfat. En sık {be likely to}: {It’s likely to rain.} Olası değil {unlikely}. Hiç sanmam {Not likely!}', cumle: {
-      genis: ['Snow [is|be] *likely* in January.', 'Ocakta kar olasıdır.'], simdi: ['A *likely* winner [is appearing|appear] now.', 'Olası bir kazanan şimdi ortaya çıkıyor.'],
+      genis: ['Snow [is|be] *likely* in January.', 'Ocakta kar olasıdır.'], simdi: ['Rain [is becoming|become] more *likely*.', 'Yağmur olasılığı artıyor.'],
       gecmis: ['A storm [was|be] *likely*, so we stayed in.', 'Fırtına olasıydı, biz de içeride kaldık.'], gelecek: ['The most *likely* answer [will surprise|surprise] you.', 'En olası cevap seni şaşırtacak.'] } }
   ]);
 })();

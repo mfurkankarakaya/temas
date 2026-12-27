@@ -46,7 +46,7 @@
       genis: ['The *average* cat [sleeps|sleep] most of the day.', 'Ortalama bir kedi günün çoğunu uyuyarak geçirir.'], simdi: ['The *average* [is going|go] up this month.', 'Bu ay ortalama yükseliyor.'],
       gecmis: ['The food [was|be] *average*, but the view was great.', 'Yemek vasattı ama manzara harikaydı.'], gelecek: ['The trip [will take|take] two hours on *average*.', 'Yolculuk ortalama iki saat sürecek.'] } },
     { id: 'stock', en: 'stock', tr: 'stok, mal; hisse', tur: 'isim', sira: 691, bicim: 'stock, stocks', not: 'Dükkânda var {in stock}, tükendi {out of stock}. Borsa {the stock market}. Yemekte et suyu da {stock}: {chicken stock}.', cumle: {
-      genis: ['The shop [keeps|keep] its *stock* downstairs.', 'Dükkân mallarını alt katta tutar.'], simdi: ['They [are counting|count] the *stock*.', 'Stok sayıyorlar.'],
+      genis: ['The shop [keeps|keep] its *stock* downstairs.', 'Dükkân mallarını alt katta tutar.'], simdi: ['They [are counting|count] the *stock*.', 'Stoku sayıyorlar.'],
       gecmis: ['We [sold|sell] all our *stock* in a day.', 'Bütün stoku bir günde sattık.'], gelecek: ['The new *stock* [will arrive|arrive] on Monday.', 'Yeni mallar pazartesi gelecek.'] } },
     { id: 'management', en: 'management', tr: 'yönetim', tur: 'isim', sira: 692, bicim: 'management', not: 'Hem iş hem o işi yapanlar: {the management}. Tek kişi {manager}. Zamanı iyi kullanmak {time management}. Fiili {manage}.', cumle: {
       genis: ['Good *management* [saves|save] money.', 'İyi yönetim para kazandırır.'], simdi: ['The *management* [is planning|plan] a new office.', 'Yönetim yeni bir ofis planlıyor.'],
@@ -64,7 +64,7 @@
       genis: ['The law [establishes|establish] clear rules.', 'Yasa açık kurallar koyar.'], simdi: ['They [are establishing|establish] a small museum.', 'Küçük bir müze kuruyorlar.'],
       gecmis: ['His family [established|establish] the school in 1950.', 'Okulu 1950’de ailesi kurdu.'], gelecek: ['The city [will establish|establish] a new hospital.', 'Şehir yeni bir hastane kuracak.'] } },
     { id: 'final', en: 'final', tr: 'son, nihai', tur: 'sıfat', sira: 698, bicim: 'final', not: 'Dizinin en sonuncusu: {the final chapter}. Değişmez karar: {That’s final!} Geçen hafta {last week}, {final} değil. Kupada {the final}. Zarfı {finally}.', cumle: {
-      genis: ['The *final* bus [leaves|leave] at midnight.', 'Son otobüs gece yarısı kalkar.'], simdi: ['She [is writing|write] the *final* chapter.', 'Son bölümü yazıyor.'],
+      genis: ['The *final* page [has|have] a map.', 'Son sayfada bir harita var.'], simdi: ['She [is writing|write] the *final* chapter.', 'Son bölümü yazıyor.'],
       gecmis: ['They [made|make] their *final* decision.', 'Son kararlarını verdiler.'], gelecek: ['The *final* exam [will be|be] in June.', 'Son sınav haziranda olacak.'] } },
     { id: 'economy', en: 'economy', tr: 'ekonomi', tur: 'isim', sira: 699, bicim: 'economy, economies', not: 'Vurgu ikinci hecede: e-CO-nomy. Ülkeninki {the economy}, {the} ile. Okuldaki ders {economics}. Uçakta ucuz bölüm {economy class}.', cumle: {
       genis: ['Tourism [helps|help] the local *economy*.', 'Turizm yerel ekonomiye katkı sağlar.'], simdi: ['The *economy* [is growing|grow] slowly.', 'Ekonomi yavaş büyüyor.'],

@@ -17,7 +17,7 @@
       gecmis: ['She [wrote|write] a book on *political* history.', 'Siyasi tarih üzerine bir kitap yazdı.'], gelecek: ['The film [will start|start] a *political* argument.', 'Film siyasi bir tartışma başlatacak.'] } },
     { id: 'free', en: 'free', tr: 'özgür; boş, müsait; bedava', tur: 'sıfat', sira: 395, bicim: 'free, freer, freest', not: 'Üç anlamını cümle ayırır: {Are you free tonight?} müsait misin, {It’s free} bedava, {a free country} özgür. {sugar-free} şekersiz.', cumle: {
       genis: ['The museum [is|be] *free* on Sundays.', 'Müze pazar günleri ücretsizdir.'], simdi: ['They [are giving|give] away *free* ice cream!', 'Bedava dondurma dağıtıyorlar!'],
-      gecmis: ['The bird [felt|feel] *free* again.', 'Kuş kendini yeniden özgür hissetti.'], gelecek: ['I [will be|be] *free* after five.', 'Beşten sonra müsaidim.'] } },
+      gecmis: ['The bird [felt|feel] *free* again.', 'Kuş kendini yeniden özgür hissetti.'], gelecek: ['I [will be|be] *free* after five.', 'Beşten sonra müsait olacağım.'] } },
     { id: 'receive', en: 'receive', tr: 'almak (gönderilen, verilen şeyi)', tur: 'fiil', sira: 396, bicim: 'receive / receives, receiving, received', not: 'Yazılışı ters gelir: c’den sonra {ei}. Konuşurken {get} daha doğal: {I got your message.} Fiş, makbuz {receipt}, p okunmaz.', cumle: {
       genis: ['The shop [receives|receive] fresh bread twice a day.', 'Dükkâna günde iki kez taze ekmek gelir.'], simdi: ['We [are receiving|receive] a lot of calls today.', 'Bugün çok telefon alıyoruz.'],
       gecmis: ['He [received|receive] a letter without a name.', 'Adsız bir mektup aldı.'], gelecek: ['You [will receive|receive] an email in a few minutes.', 'Birkaç dakika içinde bir e-posta alacaksınız.'] } },

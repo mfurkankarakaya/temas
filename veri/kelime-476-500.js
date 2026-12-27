@@ -16,7 +16,7 @@
       genis: ['The hotel [has|have] a *private* beach.', 'Otelin özel bir plajı var.'], simdi: ['They [are having|have] a *private* conversation.', 'Özel bir konuşma yapıyorlar.'],
       gecmis: ['He [read|read] my *private* messages!', 'Özel mesajlarımı okumuş!'], gelecek: ['We [will find|find] a more *private* table.', 'Daha tenha bir masa buluruz.'] } },
     { id: 'pause', en: 'pause', tr: 'duraklamak, ara vermek', tur: 'fiil', sira: 649, bicim: 'pause / pauses, pausing, paused', not: 'Kısa durup sonra sürdürmek. Tamamen durmak {stop}. Filmi dondurmak {pause the film}. İsim de olur: {a long pause}. Kahve molası ise {a break}.', cumle: {
-      genis: ['He always [pauses|pause] before a joke.', 'Şakadan önce hep duraklar.'], simdi: ['I [am pausing|pause] the film. Go and get the popcorn!', 'Filmi durduruyorum. Koş mısırı getir!'],
+      genis: ['He always [pauses|pause] before a joke.', 'Şakadan önce hep duraklar.'], simdi: ['I [am pausing|pause] the film. Go and get the popcorn!', 'Filmi durduruyorum. Koş, patlamış mısırı getir!'],
       gecmis: ['She [paused|pause] at the door and smiled.', 'Kapıda duraksadı ve gülümsedi.'], gelecek: ['We [will pause|pause] here for questions.', 'Sorular için burada duracağız.'] } },
     { id: 'forget', en: 'forget', tr: 'unutmak', tur: 'fiil', sira: 651, bicim: 'forget / forgets, forgetting, forgot, forgotten', not: 'Yapmayı unutmak {forget to do}: {Don’t forget to call!} Yaşadığını unutmak {forget doing}. Bir yerde unuttuysan {leave}: {I left my bag on the bus}.', cumle: {
       genis: ['He always [forgets|forget] my name.', 'Adımı hep unutur.'], simdi: ['We [are forgetting|forget] something. The baby!', 'Bir şey unutuyoruz. Bebeği!'],
@@ -29,7 +29,7 @@
       gecmis: ['His silence [worried|worry] me.', 'Sessizliği beni endişelendirdi.'], gelecek: ['She [will worry|worry] if you don’t call.', 'Aramazsan endişelenir.'] } },
     { id: 'summer', en: 'summer', tr: 'yaz (mevsim)', tur: 'isim', sira: 654, bicim: 'summer, summers', not: 'Yazın {in (the) summer}, bu yaz {this summer}, geçen yaz {last summer}: bu ikisinde {in} yok. Küçük harfle yazılır. Yaz tatili {the summer holidays}.', cumle: {
       genis: ['*Summer* [starts|start] in May here.', 'Burada yaz mayısta başlar.'], simdi: ['We [are spending|spend] the *summer* by the sea.', 'Yazı deniz kenarında geçiriyoruz.'],
-      gecmis: ['Last *summer* [was|be] too hot for the cat.', 'Geçen yaz kediye fazla sıcaktı.'], gelecek: ['This *summer* I [will learn|learn] to swim.', 'Bu yaz yüzmeyi öğreneceğim.'] } },
+      gecmis: ['Last *summer* [was|be] too hot for the cat.', 'Geçen yaz kedi için fazla sıcaktı.'], gelecek: ['This *summer* I [will learn|learn] to swim.', 'Bu yaz yüzmeyi öğreneceğim.'] } },
     { id: 'drink', en: 'drink', tr: 'içmek', tur: 'fiil', sira: 655, bicim: 'drink / drinks, drinking, drank, drunk', not: 'Su, çay {drink}, sigara {smoke}, çorba çoğu zaman {eat}, ilaç {take}! İsim de olur: {a cold drink}. {He drinks} tek başına: “alkol alır”.', cumle: {
       genis: ['She [drinks|drink] nine cups of tea a day.', 'Günde dokuz bardak çay içer.'], simdi: ['The cat [is drinking|drink] my milk!', 'Kedi sütümü içiyor!'],
       gecmis: ['We [drank|drink] coffee on the roof.', 'Çatıda kahve içtik.'], gelecek: ['I [will drink|drink] some water first.', 'Önce biraz su içeyim.'] } },
@@ -49,7 +49,7 @@
       genis: ['The *manager* [knows|know] everyone’s name.', 'Müdür herkesin adını bilir.'], simdi: ['The *manager* [is talking|talk] to a customer.', 'Müdür bir müşteriyle konuşuyor.'],
       gecmis: ['I [asked|ask] to speak to the *manager*.', 'Müdürle konuşmak istedim.'], gelecek: ['She [will be|be] a good *manager*.', 'İyi bir yönetici olacak.'] } },
     { id: 'international', en: 'international', tr: 'uluslararası', tur: 'sıfat', sira: 662, bicim: 'international', not: 'Vurgu ortada: inter-NA-tional. {inter} arası, {nation} ulus. Uçuşta {international}, yurt içi {domestic}. Yurt dışından gelen öğrenci {international student}.', cumle: {
-      genis: ['She [works|work] for an *international* company.', 'Uluslararası bir şirkette çalışır.'], simdi: ['They [are building|build] an *international* airport.', 'Uluslararası bir havalimanı yapıyorlar.'],
+      genis: ['She [works|work] for an *international* company.', 'Uluslararası bir şirkette çalışıyor.'], simdi: ['They [are building|build] an *international* airport.', 'Uluslararası bir havalimanı yapıyorlar.'],
       gecmis: ['The film [won|win] an *international* prize.', 'Film uluslararası bir ödül kazandı.'], gelecek: ['The city [will hold|hold] an *international* music festival.', 'Şehir uluslararası bir müzik festivali düzenleyecek.'] } },
     { id: 'contain', en: 'contain', tr: 'içermek', tur: 'fiil', sira: 663, bicim: 'contain / contains, containing, contained', not: 'İçinde ne var? Paketlerde: {Contains nuts}. {-ing} biçiminde pek kullanılmaz. Konuşurken {have ... in it} daha doğal: {It’s got nuts in it}. Kap {container}.', cumle: {
       genis: ['This cake [contains|contain] nuts.', 'Bu kekte kuruyemiş var.'], simdi: ['I [am checking|check] what these biscuits *contain*.', 'Bu bisküvilerin içinde ne var, ona bakıyorum.'],

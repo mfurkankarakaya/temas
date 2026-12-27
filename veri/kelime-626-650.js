@@ -10,7 +10,7 @@
       genis: ['The *village* [has|have] one shop and ten cats.', 'Köyde bir dükkân ve on kedi var.'], simdi: ['My parents [are moving|move] to a *village*.', 'Annemle babam bir köye taşınıyor.'],
       gecmis: ['The whole *village* [came|come] to the wedding.', 'Bütün köy düğüne geldi.'], gelecek: ['The bus [will stop|stop] in the next *village*.', 'Otobüs bir sonraki köyde duracak.'] } },
     { id: 'worth', en: 'worth', tr: 'değer, değerinde', tur: 'sıfat', sira: 816, bicim: 'worth', not: 'Fiyatı: {It’s worth 500 lira}. Değer mi? {It’s worth it!} Fiille {-ing}: {worth visiting}. Önünde hep {be} var, tek başına fiil olmaz.', cumle: {
-      genis: ['This old coin [is|be] *worth* a lot.', 'Bu eski para çok değerli.'], simdi: ['The painting [is becoming|become] *worth* more every year.', 'Tablo her yıl daha değerli oluyor.'],
+      genis: ['This old coin [is|be] *worth* a lot.', 'Bu eski para çok değerli.'], simdi: ['We [are wondering|wonder] what this ring is *worth*.', 'Bu yüzüğün değeri ne kadar, merak ediyoruz.'],
       gecmis: ['The view [was|be] *worth* the climb.', 'Manzara tırmanmaya değdi.'], gelecek: ['It [will be|be] *worth* the wait.', 'Beklemeye değecek.'] } },
     { id: 'natural', en: 'natural', tr: 'doğal', tur: 'sıfat', sira: 817, bicim: 'natural, more natural', not: 'Doğadan gelen ya da yapmacıksız. {It’s natural to be nervous.} Zarfı {naturally}, ismi {nature}. Okunuşu “neçırıl”.', cumle: {
       genis: ['It [is|be] *natural* to be nervous.', 'Gergin olmak doğaldır.'], simdi: ['She [is learning|learn] a more *natural* way to speak.', 'Daha doğal konuşmayı öğreniyor.'],
@@ -65,12 +65,12 @@
       gecmis: ['He [touched|touch] the wet paint.', 'Islak boyaya dokundu.'], gelecek: ['Nobody [will touch|touch] your cake.', 'Pastana kimse dokunmayacak.'] } },
     { id: 'file', en: 'file', tr: 'dosya', tur: 'isim', sira: 835, bicim: 'file, files', not: 'Bilgisayarda ya da dolapta. Açmak {open a file}, kaydetmek {save a file}, eklemek {attach a file}. Tek sıra halinde {in single file}.', cumle: {
       genis: ['This *file* [contains|contain] all our photos.', 'Bu dosyada bütün fotoğraflarımız var.'], simdi: ['I [am sending|send] you the *file* now.', 'Dosyayı sana şimdi gönderiyorum.'],
-      gecmis: ['She [deleted|delete] the wrong *file*.', 'Yanlış dosyayı sildi.'], gelecek: ['The *file* [will open|open] in a minute.', 'Dosya bir dakika içinde açılacak.'] } },
+      gecmis: ['She [deleted|delete] the wrong *file*.', 'Yanlış dosyayı sildi.'], gelecek: ['The *file* [will open|open] in a minute.', 'Dosya birazdan açılacak.'] } },
     { id: 'middle', en: 'middle', tr: 'orta', tur: 'isim / sıfat', sira: 836, bicim: 'middle', not: '{in the middle of}: ortasında. Bir işin ortasındayken de: {I’m in the middle of dinner}. Ortanca çocuk {the middle child}. Ortaokul {middle school}.', cumle: {
       genis: ['A fountain [stands|stand] in the *middle* of the square.', 'Meydanın ortasında bir çeşme durur.'], simdi: ['He [is sitting|sit] in the *middle*.', 'Ortada oturuyor.'],
       gecmis: ['I [woke|wake] up in the *middle* of the night.', 'Gecenin ortasında uyandım.'], gelecek: ['The *middle* child [will get|get] the big room.', 'Büyük odayı ortanca çocuk alacak.'] } },
-    { id: 'bar', en: 'bar', tr: 'bar; çubuk', tur: 'isim', sira: 837, bicim: 'bar, bars', not: 'İçki içilen yer, çikolata çubuğu {a bar of chocolate}, sabun kalıbı {a bar of soap}. Ekranın üstündeki menü çubuğu {menu bar}. Müzikte ölçü de {bar}!', cumle: {
-      genis: ['The *bar* [closes|close] at midnight.', 'Bar gece yarısı kapanır.'], simdi: ['She [is eating|eat] a *bar* of chocolate.', 'Bir çubuk çikolata yiyor.'],
+    { id: 'bar', en: 'bar', tr: 'bar; çubuk', tur: 'isim', sira: 837, bicim: 'bar, bars', not: 'İçki içilen yer, kalıp çikolata {a bar of chocolate}, sabun kalıbı {a bar of soap}. Ekranın üstündeki menü çubuğu {menu bar}. Müzikte ölçü de {bar}!', cumle: {
+      genis: ['The *bar* [closes|close] at midnight.', 'Bar gece yarısı kapanır.'], simdi: ['She [is eating|eat] a *bar* of chocolate.', 'Bir kalıp çikolata yiyor.'],
       gecmis: ['The band [stopped|stop] after four *bars*.', 'Grup dört ölçü sonra durdu.'], gelecek: ['We [will meet|meet] at the juice *bar*.', 'Meyve suyu barında buluşacağız.'] } },
     { id: 'suffer', en: 'suffer', tr: 'acı çekmek; çekmek', tur: 'fiil', sira: 838, bicim: 'suffer / suffers, suffering, suffered', not: 'Hastalıkta {from} ile: {suffer from headaches}. {suffer} tek başına “acı çekmek”. Zarar görmek için de: {His work suffered}.', cumle: {
       genis: ['My aunt [suffers|suffer] from headaches.', 'Teyzem baş ağrısı çeker.'], simdi: ['The plants [are suffering|suffer] in this heat.', 'Bitkiler bu sıcakta perişan oluyor.'],

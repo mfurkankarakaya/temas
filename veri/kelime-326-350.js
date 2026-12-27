@@ -34,7 +34,7 @@
       genis: ['This *door* never [closes|close] properly.', 'Bu kapı hiç tam kapanmaz.'], simdi: ['Someone [is knocking|knock] at the *door*.', 'Biri kapıyı çalıyor.'],
       gecmis: ['The wind [opened|open] the *door*.', 'Rüzgâr kapıyı açtı.'], gelecek: ['I [will leave|leave] the *door* open for you.', 'Sana kapıyı açık bırakırım.'] } },
     { id: 'economic', en: 'economic', tr: 'ekonomik (ekonomiyle ilgili)', tur: 'sıfat', sira: 493, bicim: 'economic', not: 'Ekonomiyle ilgili {economic}, hesaplı ve az yakan {economical}: {an economical car}. Bilim dalı {economics}, ülkenin ekonomisi {economy}.', cumle: {
-      genis: ['The paper [has|have] a long *economic* section.', 'Gazetenin uzun bir ekonomi bölümü vardır.'], simdi: ['The country [is making|make] *economic* progress.', 'Ülke ekonomik ilerleme kaydediyor.'],
+      genis: ['This plan [makes|make] *economic* sense.', 'Bu plan ekonomik açıdan mantıklı.'], simdi: ['The country [is making|make] *economic* progress.', 'Ülke ekonomik ilerleme kaydediyor.'],
       gecmis: ['The town [had|have] serious *economic* problems.', 'Kasabanın ciddi ekonomik sorunları vardı.'], gelecek: ['Tourism [will bring|bring] *economic* growth.', 'Turizm ekonomik büyüme getirecek.'] } },
     { id: 'site', en: 'site', tr: 'yer, alan; internet sitesi', tur: 'isim', sira: 494, bicim: 'site, sites', not: '{sight} (görme, manzara) ile aynı okunur. Şantiye {building site}, kamp alanı {campsite}, tarihî alan {historic site}. Apartman “sitesi” ise {housing complex}.', cumle: {
       genis: ['The *site* [opens|open] to visitors at nine.', 'Alan ziyaretçilere dokuzda açılır.'], simdi: ['They [are building|build] a hotel on this *site*.', 'Bu alana bir otel yapıyorlar.'],
@@ -49,7 +49,7 @@
       genis: ['Her family [owns|own] *land* near the river.', 'Ailesinin nehir kenarında arazisi var.'], simdi: ['They [are selling|sell] their *land*.', 'Arazilerini satıyorlar.'],
       gecmis: ['After ten days the sailors [saw|see] *land*.', 'On gün sonra denizciler karayı gördü.'], gelecek: ['The farmer [will use|use] this *land* for olives.', 'Çiftçi bu araziyi zeytin için kullanacak.'] } },
     { id: 'charge', en: 'charge', tr: 'ücret almak; şarj etmek', tur: 'fiil', sira: 498, bicim: 'charge / charges, charging, charged', not: 'Ücretsiz {free of charge}. Sorumlu kişi {the person in charge}. “Şarjım bitti” {My battery’s dead}.', cumle: {
-      genis: ['The hotel [charges|charge] ten euros for parking.', 'Otel park için on euro alır.'], simdi: ['My phone [is charging|charge] in the kitchen.', 'Telefonum mutfakta şarj oluyor.'],
+      genis: ['The hotel [charges|charge] ten euros for parking.', 'Otel park için on avro alır.'], simdi: ['My phone [is charging|charge] in the kitchen.', 'Telefonum mutfakta şarj oluyor.'],
       gecmis: ['The taxi driver [charged|charge] us too much.', 'Taksici bizden fazla para aldı.'], gelecek: ['I [will charge|charge] the camera tonight.', 'Kamerayı bu gece şarj ederim.'] } },
     { id: 'sign', en: 'sign', tr: 'tabela; işaret, belirti', tur: 'isim', sira: 500, bicim: 'sign, signs', not: 'g okunmaz: “sayn”. Fiil olarak imzalamak: {Sign here, please.} İmza {signature}. İşaret dili {sign language}.', cumle: {
       genis: ['That *sign* [says|say] “No swimming”.', 'O tabelada “Yüzmek yasak” yazıyor.'], simdi: ['The driver [is looking|look] for a *sign*.', 'Sürücü bir tabela arıyor.'],

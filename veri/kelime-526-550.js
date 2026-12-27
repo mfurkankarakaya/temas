@@ -16,7 +16,7 @@
       genis: ['The garden [is|be] a lovely *addition* to the house.', 'Bahçe eve çok yakışan bir ek.'], simdi: ['The children [are learning|learn] *addition*.', 'Çocuklar toplama öğreniyor.'],
       gecmis: ['Your brother [was|be] a great *addition* to the team.', 'Kardeşin ekibe çok şey kattı.'], gelecek: ['A window [will be|be] a good *addition* here.', 'Buraya bir pencere iyi gider.'] } },
     { id: 'determine', en: 'determine', tr: 'belirlemek', tur: 'fiil', sira: 708, bicim: 'determine / determines, determining, determined', not: 'Sonucu belirleyen neyse odur. Resmî durur; konuşurken {decide} ya da {find out}. {determined} sıfat: kararlı, yılmaz: {a determined runner}.', cumle: {
-      genis: ['The weather [determines|determine] the price of tomatoes.', 'Domatesin fiyatını hava belirler.'], simdi: ['The police [are determining|determine] the cause of the fire.', 'Polis yangının nedenini belirliyor.'],
+      genis: ['The weather [determines|determine] the price of tomatoes.', 'Domatesin fiyatını hava belirler.'], simdi: ['The police [are trying|try] to *determine* the cause of the fire.', 'Polis yangının nedenini belirlemeye çalışıyor.'],
       gecmis: ['One question [determined|determine] the winner.', 'Kazananı tek bir soru belirledi.'], gelecek: ['The test [will determine|determine] your level.', 'Test düzeyini belirleyecek.'] } },
     { id: 'station', en: 'station', tr: 'istasyon, gar', tur: 'isim', sira: 709, bicim: 'station, stations', not: 'Tren, metro, otobüs garı: {bus station}. Sokaktaki durak {stop}. Radyo kanalı da {station}. Buluşurken {at the station}. Karakol {police station}.', cumle: {
       genis: ['The *station* [closes|close] at midnight.', 'İstasyon gece yarısı kapanır.'], simdi: ['We [are waiting|wait] at the *station*.', 'İstasyonda bekliyoruz.'],
@@ -37,7 +37,7 @@
       genis: ['My *contract* [ends|end] in June.', 'Sözleşmem haziranda bitiyor.'], simdi: ['The lawyer [is reading|read] the *contract*.', 'Avukat sözleşmeyi okuyor.'],
       gecmis: ['She [signed|sign] a two-year *contract*.', 'İki yıllık sözleşme imzaladı.'], gelecek: ['They [will send|send] us the *contract* tomorrow.', 'Sözleşmeyi bize yarın gönderecekler.'] } },
     { id: 'player', en: 'player', tr: 'oyuncu', tur: 'isim', sira: 715, bicim: 'player, players', not: 'Sporda, oyunda, müzikte: {a tennis player, a guitar player}. Film oyuncusu {actor}. Futbolcu {footballer}. Müzik çalan alet de {player}.', cumle: {
-      genis: ['Every *player* [wears|wear] a number.', 'Her oyuncu bir numara taşır.'], simdi: ['The *players* [are arguing|argue] with each other.', 'Oyuncular birbiriyle tartışıyor.'],
+      genis: ['Every *player* [wears|wear] a number.', 'Her oyuncunun formasında bir numara vardır.'], simdi: ['The *players* [are arguing|argue] with each other.', 'Oyuncular birbiriyle tartışıyor.'],
       gecmis: ['The youngest *player* [scored|score] the goal.', 'Golü en genç oyuncu attı.'], gelecek: ['She [will be|be] a great *player*.', 'Harika bir oyuncu olacak.'] } },
     { id: 'comment', en: 'comment', tr: 'yorum; yorum yapmak', tur: 'isim / fiil', sira: 716, bicim: 'comment, comments; commenting, commented', not: 'İnternetteki yorum da, sözlü yorum da. Hangi konuda: {comment on}. Yapmak {make a comment}. Gazeteciye cevap: {No comment!} “Yorum yok.”', cumle: {
       genis: ['She never [comments|comment] on my cooking.', 'Yemeğim hakkında hiç yorum yapmaz.'], simdi: ['People [are commenting|comment] on your photo.', 'İnsanlar fotoğrafına yorum yapıyor.'],

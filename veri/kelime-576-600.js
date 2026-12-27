@@ -5,7 +5,7 @@
   window.Temas.kelimeler([
     { id: 'military', en: 'military', tr: 'askerî', tur: 'sıfat', sira: 758, bicim: 'military', not: 'Orduyla ilgili: {a military base}. Ordu {the army} ya da {the military}. Asker {soldier}. Askerlik yapmak {do military service}.', cumle: {
       genis: ['He [wears|wear] *military* boots every day.', 'Her gün asker botu giyer.'], simdi: ['My cousin [is doing|do] his *military* service.', 'Kuzenim askerliğini yapıyor.'],
-      gecmis: ['The *military* museum [was|be] closed.', 'Askerî müze kapalıydı.'], gelecek: ['A *military* band [will play|play] in the square.', 'Meydanda bir bando çalacak.'] } },
+      gecmis: ['The *military* museum [was|be] closed.', 'Askerî müze kapalıydı.'], gelecek: ['A *military* band [will play|play] in the square.', 'Meydanda askerî bir bando çalacak.'] } },
     { id: 'hotel', en: 'hotel', tr: 'otel', tur: 'isim', sira: 759, bicim: 'hotel, hotels', not: 'Vurgu ikinci hecede: ho-TEL. Otelde kalmak {stay at a hotel}. Ucuz, ranzalı olanı {hostel}: tek harf fark. Oda ayırtmak {book a room}.', cumle: {
       genis: ['The *hotel* [has|have] a pool on the roof.', 'Otelin çatısında bir havuz var.'], simdi: ['We [are staying|stay] at a small *hotel*.', 'Küçük bir otelde kalıyoruz.'],
       gecmis: ['The *hotel* [lost|lose] our bags.', 'Otel çantalarımızı kaybetti.'], gelecek: ['I [will book|book] the *hotel* tonight.', 'Oteli bu akşam ayırtırım.'] } },
@@ -29,12 +29,12 @@
       gecmis: ['He [challenged|challenge] me to a game of chess.', 'Bana satrançta meydan okudu.'], gelecek: ['Nobody [will challenge|challenge] the champion.', 'Şampiyona kimse meydan okumayacak.'] } },
     { id: 'nation', en: 'nation', tr: 'ulus', tur: 'isim', sira: 767, bicim: 'nation, nations', not: 'Halkıyla birlikte ülke: haberlerde sık. Gündelikte {country} yeter. Birleşmiş Milletler {the United Nations}. Sıfatı {national}, okunuşu “neşınıl”.', cumle: {
       genis: ['The whole *nation* [watches|watch] the final.', 'Finali bütün ulus izler.'], simdi: ['The *nation* [is celebrating|celebrate].', 'Ulus kutlama yapıyor.'],
-      gecmis: ['Her song [moved|move] the *nation*.', 'Şarkısı bütün ulusu duygulandırdı.'], gelecek: ['The president [will speak|speak] to the *nation* tonight.', 'Başkan bu akşam ulusa seslenecek.'] } },
+      gecmis: ['Her song [moved|move] the *nation*.', 'Şarkısı bütün ulusu duygulandırdı.'], gelecek: ['The president [will speak|speak] to the *nation* tonight.', 'Cumhurbaşkanı bu akşam ulusa seslenecek.'] } },
     { id: 'statement', en: 'statement', tr: 'açıklama; hesap özeti', tur: 'isim', sira: 769, bicim: 'statement, statements', not: 'Resmî açıklama: {make a statement}. Bankadan gelen hesap özeti {bank statement}. Poliste ifade vermek {give a statement}.', cumle: {
       genis: ['The bank [sends|send] a *statement* every month.', 'Banka her ay hesap özeti gönderir.'], simdi: ['The actor [is making|make] a *statement*.', 'Oyuncu bir açıklama yapıyor.'],
       gecmis: ['Her *statement* [surprised|surprise] the reporters.', 'Açıklaması gazetecileri şaşırttı.'], gelecek: ['We [will prepare|prepare] a short *statement*.', 'Kısa bir açıklama hazırlayacağız.'] } },
     { id: 'link', en: 'link', tr: 'bağlantı; bağlamak', tur: 'isim / fiil', sira: 770, bicim: 'link, links; linking, linked', not: 'İnternette tıkladığın {link}. İki şey arasındaki bağ: {a link between sleep and memory}. Fiil: iki yeri, iki fikri bağlamak. İple bağlamak {tie}.', cumle: {
-      genis: ['This bridge [links|link] the two villages.', 'Bu köprü iki köyü birbirine bağlar.'], simdi: ['The new road [is linking|link] the farms to the town.', 'Yeni yol çiftlikleri kasabaya bağlıyor.'],
+      genis: ['This bridge [links|link] the two villages.', 'Bu köprü iki köyü birbirine bağlar.'], simdi: ['They [are linking|link] the farms to the town with a new road.', 'Çiftlikleri yeni bir yolla kasabaya bağlıyorlar.'],
       gecmis: ['The police [linked|link] him to the crime.', 'Polis onu suçla ilişkilendirdi.'], gelecek: ['The train [will link|link] Ankara and Izmir.', 'Tren Ankara ile İzmir’i bağlayacak.'] } },
     { id: 'introduce', en: 'introduce', tr: 'tanıştırmak; başlatmak', tur: 'fiil', sira: 772, bicim: 'introduce / introduces, introducing, introduced', not: 'Birini birine {introduce Ece to Sam}: {to} ile. Kendini tanıtmak {introduce yourself}. Yeni kural, ürün getirmek de {introduce}.', cumle: {
       genis: ['She [introduces|introduce] her dog first.', 'Önce köpeğini tanıştırır.'], simdi: ['They [are introducing|introduce] a new rule.', 'Yeni bir kural getiriyorlar.'],

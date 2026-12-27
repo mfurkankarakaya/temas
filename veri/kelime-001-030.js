@@ -57,7 +57,7 @@
       gecmis: ['Someone [took|take] my umbrella.', 'Biri şemsiyemi aldı.'], gelecek: ['I [will take|take] the stairs.', 'Merdivenden çıkacağım.'] } },
     { id: 'come', en: 'come', tr: 'gelmek', tur: 'fiil', sira: 65, bicim: 'come / comes, coming, came', not: 'Konuşana ya da dinleyene doğru gelen {come}, oradan uzaklaşan {go}. Çağrılınca “Geliyorum!” demek {I’m coming!}, {I’m going} değil.', cumle: {
       genis: ['My cousin [comes|come] to see us in summer.', 'Kuzenim yazın bizi görmeye gelir.'], simdi: ['Look, the train [is coming|come].', 'Bak, tren geliyor.'],
-      gecmis: ['The letter [came|come] on Tuesday.', 'Mektup salı günü geldi.'], gelecek: ['The doctor [will come|come] in ten minutes.', 'Doktor on dakika içinde gelecek.'] } },
+      gecmis: ['The letter [came|come] on Tuesday.', 'Mektup salı günü geldi.'], gelecek: ['The doctor [will come|come] in ten minutes.', 'Doktor on dakika sonra gelecek.'] } },
     { id: 'work', en: 'work', tr: 'çalışmak; işe yaramak', tur: 'fiil', sira: 67, bicim: 'work / works, working, worked', not: 'İsim olarak “iş” demektir ve sayılmaz: {I have a lot of work.}', cumle: {
       genis: ['This machine [works|work] without electricity.', 'Bu makine elektriksiz çalışır.'], simdi: ['Mina [is working|work] in the library today.', 'Mina bugün kütüphanede çalışıyor.'],
       gecmis: ['We [worked|work] late on Thursday.', 'Perşembe günü geç saate kadar çalıştık.'], gelecek: ['This plan [will work|work].', 'Bu plan işe yarayacak.'] } },
@@ -69,7 +69,7 @@
       gecmis: ['He [looked|look] at the clock and smiled.', 'Saate baktı ve gülümsedi.'], gelecek: ['The room [will look|look] bigger in white.', 'Oda beyaz olunca daha büyük görünecek.'] } },
     { id: 'want', en: 'want', tr: 'istemek', tur: 'fiil', sira: 76, bicim: 'want / wants, wanted', not: '{want} normalde {-ing} almaz. “Şu an istiyorum” bile {I want} olur. Şimdiki zaman cümlesinde süren iş {ask}.', cumle: {
       genis: ['My daughter [wants|want] a bicycle.', 'Kızım bisiklet istiyor.'], simdi: ['The waiter [is asking|ask] what you *want*.', 'Garson ne istediğini soruyor.'],
-      gecmis: ['I [wanted|want] a window seat.', 'Pencere kenarı istedim.'], gelecek: ['You [will want|want] a coat this evening.', 'Bu akşam bir mont isteyeceksin.'] } },
+      gecmis: ['I [wanted|want] a window seat.', 'Pencere kenarı istedim.'], gelecek: ['You [will want|want] a coat this evening.', 'Bu akşam üstüne bir mont isteyeceksin.'] } },
     { id: 'give', en: 'give', tr: 'vermek', tur: 'fiil', sira: 77, bicim: 'give / gives, giving, gave', not: 'İki dizilişi var: {Give me the book.} ya da {Give the book to me.} Pes etmek, bırakmak {give up}, geri vermek {give back}.', cumle: {
       genis: ['Our neighbour [gives|give] us tomatoes every summer.', 'Komşumuz her yaz bize domates verir.'], simdi: ['They [are giving|give] free tickets at the door.', 'Kapıda ücretsiz bilet veriyorlar.'],
       gecmis: ['My aunt [gave|give] me this watch.', 'Bu saati bana teyzem verdi.'], gelecek: ['I [will give|give] you my number.', 'Sana numaramı vereceğim.'] } },

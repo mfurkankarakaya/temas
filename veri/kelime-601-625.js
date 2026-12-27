@@ -35,7 +35,7 @@
       gecmis: ['It [was|be] a *serious* mistake.', 'Ciddi bir hataydı.'], gelecek: ['She [will ask|ask] you a *serious* question.', 'Sana ciddi bir soru soracak.'] } },
     { id: 'target', en: 'target', tr: 'hedef', tur: 'isim / fiil', sira: 797, bicim: 'target, targets; targeting, targeted', not: 'Okun, satışın, reklamın hedefi. Tutturmak {hit the target}. {aim} neyi istediğini, {target} ulaşılacak noktayı ya da sayıyı söyler.', cumle: {
       genis: ['The team [has|have] a new *target* every month.', 'Ekibin her ay yeni bir hedefi var.'], simdi: ['The advert [is targeting|target] young parents.', 'Reklam genç anne babaları hedefliyor.'],
-      gecmis: ['The arrow [hit|hit] the *target* yesterday.', 'Ok dün hedefi vurdu.'], gelecek: ['We [will reach|reach] our *target* in June.', 'Hazirandaki hedefimize ulaşacağız.'] } },
+      gecmis: ['The arrow [hit|hit] the *target* yesterday.', 'Ok dün hedefi vurdu.'], gelecek: ['We [will reach|reach] our *target* in June.', 'Hedefimize haziranda ulaşacağız.'] } },
     { id: 'degree', en: 'degree', tr: 'derece; diploma', tur: 'isim', sira: 798, bicim: 'degree, degrees', not: 'Hava: {It’s thirty degrees}. Üniversite: {a degree in music}, {in} ile. Yüksek lisans {a master’s degree}. “Bir dereceye kadar” {to some degree}.', cumle: {
       genis: ['She [has|have] a *degree* in history.', 'Tarih bölümü mezunu.'], simdi: ['He [is doing|do] a *degree* in music.', 'Müzik okuyor.'],
       gecmis: ['It [was|be] forty *degrees* in the shade.', 'Gölgede kırk dereceydi.'], gelecek: ['The temperature [will fall|fall] by ten *degrees*.', 'Sıcaklık on derece düşecek.'] } },

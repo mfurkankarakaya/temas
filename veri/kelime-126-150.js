@@ -8,10 +8,10 @@
       gecmis: ['She [showed|show] us an *example* of her work.', 'Bize işlerinden bir örnek gösterdi.'], gelecek: ['One *example* [will explain|explain] everything.', 'Tek bir örnek her şeyi açıklayacak.'] } },
     { id: 'happen', en: 'happen', tr: 'olmak, meydana gelmek', tur: 'fiil', sira: 236, bicim: 'happen / happens, happening, happened', not: 'Soruda {did} gerekmez, çünkü {What} öznedir: {What happened?} “Sana ne oldu?” {What happened to you?}', cumle: {
       genis: ['This [happens|happen] every winter.', 'Bu her kış olur.'], simdi: ['Something strange [is happening|happen] outside.', 'Dışarıda garip bir şeyler oluyor.'],
-      gecmis: ['The accident [happened|happen] near our school.', 'Kaza okulumuzun yakınında oldu.'], gelecek: ['The big match [will happen|happen] in May.', 'Büyük maç mayısta yapılacak.'] } },
+      gecmis: ['The accident [happened|happen] near our school.', 'Kaza okulumuzun yakınında oldu.'], gelecek: ['It [will happen|happen] again one day.', 'Bir gün yine olacak.'] } },
     { id: 'offer', en: 'offer', tr: 'teklif etmek, sunmak', tur: 'fiil', sira: 237, bicim: 'offer / offers, offering, offered', not: 'İki yol: {She offered me tea.} ya da {She offered to help.} İkincisinde {to} + yalın fiil gelir.', cumle: {
       genis: ['This cafe [offers|offer] free wifi.', 'Bu kafe ücretsiz wifi sunuyor.'], simdi: ['They [are offering|offer] me a better job.', 'Bana daha iyi bir iş teklif ediyorlar.'],
-      gecmis: ['A stranger [offered|offer] me his seat.', 'Tanımadığım biri bana yerini teklif etti.'], gelecek: ['The hotel [will offer|offer] us a discount.', 'Otel bize indirim önerecek.'] } },
+      gecmis: ['A stranger [offered|offer] me his seat.', 'Tanımadığım biri bana yerini teklif etti.'], gelecek: ['The hotel [will offer|offer] us a discount.', 'Otel bize indirim teklif edecek.'] } },
     { id: 'young', en: 'young', tr: 'genç, küçük (yaş)', tur: 'sıfat', sira: 238, bicim: 'young, younger, youngest', not: 'Küçük kardeş {younger brother/sister}. Yaşta {small} değil {young}: {She’s too young to drive.}', cumle: {
       genis: ['My *younger* sister [plays|play] the violin.', 'Kız kardeşim keman çalar.'], simdi: ['A *young* man [is helping|help] the old lady.', 'Genç bir adam yaşlı kadına yardım ediyor.'],
       gecmis: ['We [were|be] very *young* then.', 'O zamanlar çok gençtik.'], gelecek: ['The *young* players [will travel|travel] together.', 'Genç oyuncular birlikte yolculuk edecek.'] } },
@@ -20,7 +20,7 @@
       gecmis: ['She [closed|close] her eyes and smiled.', 'Gözlerini kapatıp gülümsedi.'], gelecek: ['I [will close|close] the window for you.', 'Senin için pencereyi kapatırım.'] } },
     { id: 'program', en: 'program', tr: 'program', tur: 'isim', sira: 240, bicim: 'program, programs', not: 'Bilgisayar yazılımı her yerde {program}. TV ve radyo programı Britanya’da {programme} diye yazılır.', cumle: {
       genis: ['This *program* [checks|check] your spelling.', 'Bu program yazımını denetler.'], simdi: ['I [am installing|install] the new *program*.', 'Yeni programı kuruyorum.'],
-      gecmis: ['The *program* [stopped|stop] working last night.', 'Program dün gece çalışmayı bıraktı.'], gelecek: ['The summer *program* [will start|start] in July.', 'Yaz programı temmuzda başlayacak.'] } },
+      gecmis: ['The *program* [stopped|stop] working last night.', 'Program dün gece çalışmaz oldu.'], gelecek: ['The summer *program* [will start|start] in July.', 'Yaz programı temmuzda başlayacak.'] } },
     { id: 'lead', en: 'lead', tr: 'önderlik etmek; götürmek', tur: 'fiil', sira: 241, bicim: 'lead / leads, leading, led', not: 'Geçmişi {led}, {lead} diye yazılmaz. {lead to} “-e yol açmak, -e çıkmak”: {This road leads to the lake.}', cumle: {
       genis: ['This path [leads|lead] to the beach.', 'Bu patika sahile çıkar.'], simdi: ['Mina [is leading|lead] the new project.', 'Yeni projeye Mina önderlik ediyor.'],
       gecmis: ['The guide [led|lead] us through the forest.', 'Rehber bizi ormanın içinden geçirdi.'], gelecek: ['She [will lead|lead] the team next year.', 'Gelecek yıl ekibi o yönetecek.'] } },
@@ -44,7 +44,7 @@
       gecmis: ['His *face* [turned|turn] red.', 'Yüzü kızardı.'], gelecek: ['The sun [will burn|burn] your *face*. Take a hat.', 'Güneş yüzünü yakar. Şapka al.'] } },
     { id: 'hope', en: 'hope', tr: 'ummak, umut etmek', tur: 'fiil', sira: 250, bicim: 'hope / hopes, hoping, hoped', not: 'Gelecekten söz etse de çoğunlukla present ile sürer: {I hope you like it.} Şu anki güçlü beklentide {I’m hoping} de doğaldır.', cumle: {
       genis: ['I [hope|hope] your mother feels better.', 'Umarım annen daha iyidir.'], simdi: ['We [are hoping|hope] for good weather.', 'Havanın güzel olmasını umuyoruz.'],
-      gecmis: ['They [hoped|hope] to win, but they came third.', 'Kazanmayı umuyorlardı ama üçüncü oldular.'], gelecek: ['We [will hope|hope] for the best.', 'Hayırlısını umacağız.'] } },
+      gecmis: ['They [hoped|hope] to win, but they came third.', 'Kazanmayı umuyorlardı ama üçüncü oldular.'], gelecek: ['We [will hope|hope] for the best.', 'En iyisini umut edeceğiz.'] } },
     { id: 'idea', en: 'idea', tr: 'fikir', tur: 'isim', sira: 251, bicim: 'idea, ideas', not: '{I have no idea} “hiçbir fikrim yok, bilmiyorum” demektir ve çok sık duyulur.', cumle: {
       genis: ['Kerem always [has|have] good *ideas*.', 'Kerem’in hep iyi fikirleri olur.'], simdi: ['We [are collecting|collect] *ideas* for the party.', 'Parti için fikir topluyoruz.'],
       gecmis: ['That [was|be] a brilliant *idea*!', 'Bu harika bir fikirdi!'], gelecek: ['She [will love|love] this *idea*.', 'Bu fikre bayılacak.'] } },
@@ -67,7 +67,7 @@
       genis: ['The baby [turns|turn] his *head* to the music.', 'Bebek başını müziğe doğru çevirir.'], simdi: ['She [is shaking|shake] her *head*.', 'Başını sallıyor (hayır diyor).'],
       gecmis: ['I [hit|hit] my *head* on the door yesterday.', 'Dün başımı kapıya çarptım.'], gelecek: ['The *head* of the company [will speak|speak] first.', 'Önce şirketin başkanı konuşacak.'] } },
     { id: 'car', en: 'car', tr: 'araba', tur: 'isim', sira: 260, bicim: 'car, cars', not: '“Arabayla” {by car}. Arabaya binmek {get in the car}, otobüse binmek {get on the bus}.', cumle: {
-      genis: ['Our *car* [uses|use] very little petrol.', 'Arabamız çok az benzin yakar.'], simdi: ['A red *car* [is blocking|block] the gate.', 'Kırmızı bir araba kapıyı kapatıyor.'],
+      genis: ['Our *car* [uses|use] very little petrol.', 'Arabamız çok az benzin yakar.'], simdi: ['A red *car* [is blocking|block] the gate.', 'Kırmızı bir araba kapının önünü kapatıyor.'],
       gecmis: ['The *car* [broke|break] down on the bridge.', 'Araba köprünün üstünde bozuldu.'], gelecek: ['I [will wait|wait] in the *car*.', 'Arabada beklerim.'] } },
     { id: 'learn', en: 'learn', tr: 'öğrenmek', tur: 'fiil', sira: 261, bicim: 'learn / learns, learning, learned', not: 'Geçmişi {learned} ya da {learnt}; ikisi de doğru, {learnt} daha çok Britanya’da. {learn to} + yalın fiil: {learn to swim}.', cumle: {
       genis: ['Children [learn|learn] very quickly.', 'Çocuklar çok çabuk öğrenir.'], simdi: ['My dad [is learning|learn] to cook.', 'Babam yemek yapmayı öğreniyor.'],

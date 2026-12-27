@@ -13,7 +13,7 @@
     kariyer: [['Can you answer ', 'phone', '? My hands are wet.', 'Telefona bakar mısın? Ellerim ıslak.'], ['Where’s ', 'manager', '? I’d like to speak to her.', 'Müdür nerede? Onunla konuşmak istiyorum.'], ['Be careful, ', 'floor', ' is wet.', 'Dikkat et, yer ıslak.'], ['Don’t touch ', 'printer', '. It’s still hot.', 'Yazıcıya dokunma. Hâlâ sıcak.']]
   };
   /* [cümle başı, doğru, ölçü, TR] */
-  var SIKLIK = [['I wash my hair three times ', 'a', 'week', 'Haftada üç kez saçımı yıkarım.'], ['The bus does ninety kilometres ', 'an', 'hour', 'Otobüs saatte doksan kilometre yapar.'], ['These cherries are two hundred lira ', 'a', 'kilo', 'Bu kirazların kilosu iki yüz lira.'], ['She calls her mother twice ', 'a', 'day', 'Günde iki kez annesini arar.'], ['He earns thirty euros ', 'an', 'hour', 'Saatte otuz euro kazanıyor.'], ['We meet once ', 'a', 'month', 'Ayda bir buluşuruz.']];
+  var SIKLIK = [['I wash my hair three times ', 'a', 'week', 'Haftada üç kez saçımı yıkarım.'], ['The bus does ninety kilometres ', 'an', 'hour', 'Otobüs saatte doksan kilometre yapar.'], ['These cherries are two hundred lira ', 'a', 'kilo', 'Bu kirazların kilosu iki yüz lira.'], ['She calls her mother twice ', 'a', 'day', 'Günde iki kez annesini arar.'], ['He earns thirty euros ', 'an', 'hour', 'Saatte otuz avro kazanıyor.'], ['We meet once ', 'a', 'month', 'Ayda bir buluşuruz.']];
   function al(h) { return R.sec(h[T.ayar.oku('baglam')] || h.gunluk); }
   function buyuk(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
 

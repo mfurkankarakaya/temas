@@ -12,7 +12,7 @@
       gecmis: ['He [took|take] a *different* bus this morning.', 'Bu sabah farklı bir otobüse bindi.'], gelecek: ['Next year [will be|be] *different*.', 'Gelecek yıl farklı olacak.'] } },
     { id: 'end', en: 'end', tr: 'son, uç', tur: 'isim', sira: 152, bicim: 'end, ends', not: '{at the end of} bir şeyin sonunda, {in the end} ise “sonunda, neticede” demektir.', cumle: {
       genis: ['The bakery [is|be] at the *end* of the street.', 'Fırın sokağın sonunda.'], simdi: ['They [are waiting|wait] at the *end* of the line.', 'Kuyruğun sonunda bekliyorlar.'],
-      gecmis: ['I [cried|cry] at the *end* of the film.', 'Filmin sonunda ağladım.'], gelecek: ['We [will finish|finish] by the *end* of the week.', 'Hafta sonuna kadar bitireceğiz.'] } },
+      gecmis: ['I [cried|cry] at the *end* of the film.', 'Filmin sonunda ağladım.'], gelecek: ['We [will finish|finish] by the *end* of the week.', 'Haftanın sonuna kadar bitireceğiz.'] } },
     { id: 'live', en: 'live', tr: 'yaşamak; oturmak', tur: 'fiil', sira: 153, bicim: 'live / lives, living, lived', not: 'Kalıcıysa yalın, geçiciyse {-ing}: {I live in Muğla. I’m living with a friend this month.}', cumle: {
       genis: ['My best friend [lives|live] next door.', 'En yakın arkadaşım yan evde oturuyor.'], simdi: ['We [are living|live] with my parents until June.', 'Hazirana kadar annemlerle yaşıyoruz.'],
       gecmis: ['She [lived|live] in Bursa for two years.', 'İki yıl Bursa’da yaşadı.'], gelecek: ['They [will live|live] near the sea one day.', 'Bir gün denize yakın yaşayacaklar.'] } },
@@ -26,13 +26,13 @@
       genis: ['Our neighbour [plays|play] the drums at night.', 'Komşumuz geceleri davul çalar.'], simdi: ['The children [are playing|play] in the garden.', 'Çocuklar bahçede oynuyor.'],
       gecmis: ['We [played|play] cards until midnight.', 'Gece yarısına kadar kâğıt oynadık.'], gelecek: ['He [will play|play] you his new song.', 'Sana yeni şarkısını çalacak.'] } },
     { id: 'home', en: 'home', tr: 'ev, yuva', tur: 'isim', sira: 161, bicim: 'home, homes', not: '{go home, come home, get home}: araya {to} girmez. Evde olmak için {at home}.', cumle: {
-      genis: ['I usually [have|have] lunch at *home*.', 'Öğle yemeğini genellikle evde yerim.'], simdi: ['Dad [is driving|drive] *home* from work.', 'Babam işten eve dönüyor, yolda.'],
+      genis: ['I usually [have|have] lunch at *home*.', 'Öğle yemeğini genellikle evde yerim.'], simdi: ['Dad [is driving|drive] *home* from work.', 'Babam işten arabayla eve dönüyor.'],
       gecmis: ['She [left|leave] *home* at seven.', 'Evden yedide çıktı.'], gelecek: ['I [will walk|walk] *home* after the film.', 'Filmden sonra eve yürüyeceğim.'] } },
     { id: 'include', en: 'include', tr: 'içermek, kapsamak', tur: 'fiil', sira: 163, bicim: 'include / includes, included', not: '“İçermek” bir durumdur, {-ing} almaz: {The price includes breakfast.} Şimdiki zaman cümlesinde süren iş {check}.', cumle: {
       genis: ['The price [includes|include] breakfast.', 'Fiyata kahvaltı dahil.'], simdi: ['He [is checking|check] what the ticket prices *include*.', 'Bilet fiyatlarına nelerin dahil olduğuna bakıyor.'],
       gecmis: ['The bill [included|include] two extra coffees.', 'Hesaba fazladan iki kahve eklenmişti.'], gelecek: ['The tour [will include|include] a boat trip.', 'Tura bir tekne gezisi de dahil olacak.'] } },
     { id: 'course', en: 'course', tr: 'kurs, ders', tur: 'isim', sira: 164, bicim: 'course, courses', not: '{of course} “tabii ki” demektir. Restoranda {main course} ana yemektir.', cumle: {
-      genis: ['The *course* [starts|start] in September.', 'Kurs eylülde başlıyor.'], simdi: ['I [am taking|take] an online *course* in design.', 'İnternetten bir tasarım kursu alıyorum.'],
+      genis: ['The *course* [starts|start] in September.', 'Kurs eylülde başlıyor.'], simdi: ['I [am taking|take] an online *course* in design.', 'İnternetten bir tasarım kursuna katılıyorum.'],
       gecmis: ['She [did|do] a first aid *course* last year.', 'Geçen yıl ilk yardım kursuna gitti.'], gelecek: ['This *course* [will help|help] you at work.', 'Bu kurs işinde sana yardımcı olacak.'] } },
     { id: 'house', en: 'house', tr: 'ev (bina)', tur: 'isim', sira: 165, bicim: 'house, houses', not: '{house} binadır, {home} yaşadığın yerdir: {It’s a small house, but it’s my home.}', cumle: {
       genis: ['Their *house* [has|have] a red door.', 'Evlerinin kırmızı bir kapısı var.'], simdi: ['We [are painting|paint] the *house* this weekend.', 'Bu hafta sonu evi boyuyoruz.'],
@@ -116,13 +116,13 @@
       genis: ['Your room [is|be] in a terrible *state*.', 'Odan berbat hâlde.'], simdi: ['They [are travelling|travel] from *state* to *state*.', 'Eyalet eyalet geziyorlar.'],
       gecmis: ['We [bought|buy] the flat in a bad *state*.', 'Daireyi kötü durumda aldık.'], gelecek: ['She [will start|start] at a *state* school.', 'Bir devlet okulunda başlayacak.'] } },
     { id: 'move', en: 'move', tr: 'hareket etmek; taşınmak', tur: 'fiil', sira: 200, bicim: 'move / moves, moving, moved', not: '“Taşınmak” tek başına {move}: {We moved in May.} Eve yerleşmek {move in}, evden çıkmak {move out}.', cumle: {
-      genis: ['The cat never [moves|move] from that chair.', 'Kedi o sandalyeden hiç kıpırdamaz.'], simdi: ['My cousin [is moving|move] to İzmir.', 'Kuzenim İzmir’e taşınıyor.'],
+      genis: ['The cat never [moves|move] from that chair.', 'Kedi o sandalyeden hiç kıpırdamaz.'], simdi: ['My cousin [is moving|move] to Izmir.', 'Kuzenim İzmir’e taşınıyor.'],
       gecmis: ['We [moved|move] the table near the window.', 'Masayı pencerenin yanına çektik.'], gelecek: ['They [will move|move] house in July.', 'Temmuzda taşınacaklar.'] } },
     { id: 'money', en: 'money', tr: 'para', tur: 'isim', sira: 201, bicim: 'money (sayılmaz)', not: 'Tekildir ve çoğulu yok: {The money is on the table.} “Bir para” denmez, {some money} denir.', cumle: {
       genis: ['He [saves|save] a little *money* every month.', 'Her ay biraz para biriktirir.'], simdi: ['We [are spending|spend] too much *money*.', 'Çok fazla para harcıyoruz.'],
       gecmis: ['I [lent|lend] him some *money* last week.', 'Geçen hafta ona biraz borç verdim.'], gelecek: ['The school [will need|need] more *money*.', 'Okulun daha çok paraya ihtiyacı olacak.'] } },
     { id: 'fact', en: 'fact', tr: 'gerçek, bilgi', tur: 'isim', sira: 202, bicim: 'fact, facts', not: '{in fact} “aslında, hatta” demektir: {It’s cheap. In fact, it’s free.}', cumle: {
-      genis: ['My son [knows|know] a lot of *facts* about space.', 'Oğlum uzay hakkında bir sürü bilgi bilir.'], simdi: ['The reporter [is checking|check] the *facts*.', 'Muhabir bilgileri kontrol ediyor.'],
+      genis: ['My son [knows|know] a lot of *facts* about space.', 'Oğlumun uzay hakkında bir sürü bilgisi var.'], simdi: ['The reporter [is checking|check] the *facts*.', 'Muhabir bilgileri kontrol ediyor.'],
       gecmis: ['She [told|tell] me a funny *fact* about cats.', 'Bana kediler hakkında komik bir bilgi verdi.'], gelecek: ['The *facts* [will surprise|surprise] you.', 'Gerçekler seni şaşırtacak.'] } }
   ]);
 })();

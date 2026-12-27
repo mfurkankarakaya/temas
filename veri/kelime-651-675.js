@@ -49,7 +49,7 @@
       genis: ['My *goal* [is|be] to run ten kilometres.', 'Amacım on kilometre koşmak.'], simdi: ['They [are celebrating|celebrate] the *goal*.', 'Golü kutluyorlar.'],
       gecmis: ['She [scored|score] a *goal* in the last minute.', 'Son dakikada bir gol attı.'], gelecek: ['You [will reach|reach] your *goal*.', 'Amacına ulaşacaksın.'] } },
     { id: 'associate', en: 'associate', tr: 'ilişkilendirmek; ortak', tur: 'fiil / isim', sira: 857, bicim: 'associate / associates, associating, associated', not: 'Aklında bağ kurmak: {associate summer with watermelon}. {with} ile. İş dünyasında ortak, iş arkadaşı {business associate}.', cumle: {
-      genis: ['I [associate|associate] this smell with my school.', 'Bu kokuyu okulumla bağdaştırırım.'], simdi: ['Doctors [are associating|associate] the problem with bad sleep.', 'Doktorlar sorunu kötü uykuyla ilişkilendiriyor.'],
+      genis: ['I [associate|associate] this smell with my school.', 'Bu kokuyu okulumla bağdaştırırım.'], simdi: ['Doctors [are starting|start] to *associate* the problem with bad sleep.', 'Doktorlar sorunu kötü uykuyla ilişkilendirmeye başlıyor.'],
       gecmis: ['People [associated|associate] him with danger.', 'İnsanlar onu tehlikeyle özdeşleştirdi.'], gelecek: ['We [will associate|associate] this song with today.', 'Bu şarkı bize hep bugünü hatırlatacak.'] } },
     { id: 'blue', en: 'blue', tr: 'mavi', tur: 'sıfat', sira: 858, bicim: 'blue, bluer, bluest', not: 'Lacivert {dark blue}, açık mavi {light blue}. Üzgün olmak da {feel blue}: müzikteki {the blues} oradan gelir.', cumle: {
       genis: ['The sea [looks|look] very *blue* today.', 'Deniz bugün masmavi görünüyor.'], simdi: ['He [is wearing|wear] one *blue* sock.', 'Tek bir mavi çorap giyiyor.'],

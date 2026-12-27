@@ -55,7 +55,7 @@
       genis: ['Birds [build|build] a nest on our balcony every year.', 'Kuşlar her yıl balkonumuza yuva yapar.'], simdi: ['They [are building|build] a bridge over the river.', 'Nehrin üzerine köprü yapıyorlar.'],
       gecmis: ['We [built|build] a snowman in the garden.', 'Bahçede kardan adam yaptık.'], gelecek: ['He [will build|build] the shelves himself.', 'Rafları kendisi yapacak.'] } },
     { id: 'hold', en: 'hold', tr: 'tutmak', tur: 'fiil', sira: 222, bicim: 'hold / holds, holding, held', not: 'Telefonda “bekle” demek için {hold on}: {Hold on a second.} Kap ya da salon için “alır” anlamında {-ing} almaz: {The hall holds 200 people.}', cumle: {
-      genis: ['This bottle [holds|hold] two litres.', 'Bu şişe iki litre alır.'], simdi: ['She [is holding|hold] the baby.', 'Bebeği o tutuyor.'],
+      genis: ['This bottle [holds|hold] two litres.', 'Bu şişe iki litre alır.'], simdi: ['She [is holding|hold] the baby.', 'Bebeği kucağında tutuyor.'],
       gecmis: ['He [held|hold] my hand on the plane.', 'Uçakta elimi tuttu.'], gelecek: ['I [will hold|hold] the ladder for you.', 'Merdiveni senin için tutarım.'] } },
     { id: 'service', en: 'service', tr: 'hizmet, servis', tur: 'isim', sira: 223, bicim: 'service, services', not: 'Okul servisi {school bus} olur. {service} lokantadaki hizmet, banka hizmeti, araba bakımı içindir.', cumle: {
       genis: ['The food is good, but the *service* [is|be] slow.', 'Yemek güzel ama servis yavaş.'], simdi: ['The bank [is offering|offer] a new online *service*.', 'Banka yeni bir çevrimiçi hizmet sunuyor.'],

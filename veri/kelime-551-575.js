@@ -26,7 +26,7 @@
       gecmis: ['The storm [knocked|knock] down two *trees*.', 'Fırtına iki ağacı devirdi.'], gelecek: ['We [will plant|plant] a lemon *tree*.', 'Bir limon ağacı dikeceğiz.'] } },
     { id: 'college', en: 'college', tr: 'yüksekokul; üniversite (ABD)', tur: 'isim', sira: 739, bicim: 'college, colleges', not: 'Türkçedeki özel “kolej” değil! İngiltere’de çoğu zaman lise sonrası meslek okulu, ABD’de üniversite: {go to college}, {the} almadan.', cumle: {
       genis: ['My cousin [teaches|teach] at a *college*.', 'Kuzenim bir yüksekokulda ders verir.'], simdi: ['He [is studying|study] art at *college*.', 'Yüksekokulda sanat okuyor.'],
-      gecmis: ['We [met|meet] at *college*.', 'Okulda tanıştık.'], gelecek: ['She [will go|go] to *college* next year.', 'Gelecek yıl üniversiteye gidecek.'] } },
+      gecmis: ['We [met|meet] at *college*.', 'Üniversitede tanıştık.'], gelecek: ['She [will go|go] to *college* next year.', 'Gelecek yıl üniversiteye gidecek.'] } },
     { id: 'argue', en: 'argue', tr: 'tartışmak', tur: 'fiil', sira: 740, bicim: 'argue / argues, arguing, argued', not: 'Biriyle {argue with}, bir konuda {argue about}. Sakince konuşup tartmak {discuss}. {e} düşer: {arguing}. Bir görüşü savunmak da {argue that}.', cumle: {
       genis: ['They [argue|argue] about football all the time.', 'Sürekli futbol üzerine tartışırlar.'], simdi: ['They [are arguing|argue] about a spoon.', 'Bir kaşık yüzünden tartışıyorlar.'],
       gecmis: ['We [argued|argue] with the waiter.', 'Garsonla tartıştık.'], gelecek: ['We [will argue|argue] about it later.', 'Bunu sonra tartışırız.'] } },

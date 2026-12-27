@@ -62,7 +62,7 @@
       gecmis: ['She [designed|design] this lamp on a train.', 'Bu lambayı bir trende tasarladı.'], gelecek: ['Students [will design|design] the new playground.', 'Yeni oyun alanını öğrenciler tasarlayacak.'] } },
     { id: 'event', en: 'event', tr: 'olay; etkinlik', tur: 'isim', sira: 442, bicim: 'event, events', not: 'Konser, düğün, maç gibi önceden düzenlenen iş ya da tarihî bir olay. Güncel olaylar {current events}. Yine de, her durumda {in any event}.', cumle: {
       genis: ['The town [holds|hold] a music *event* every June.', 'Kasabada her haziran bir müzik etkinliği düzenlenir.'], simdi: ['Mina [is planning|plan] a big *event*.', 'Mina büyük bir etkinlik planlıyor.'],
-      gecmis: ['That night [was|be] a strange *event* for everyone.', 'O gece herkes için tuhaf bir olaydı.'], gelecek: ['The *event* [will start|start] with a short film.', 'Etkinlik kısa bir filmle başlayacak.'] } },
+      gecmis: ['The concert [was|be] the biggest *event* of the year.', 'Konser yılın en büyük etkinliğiydi.'], gelecek: ['The *event* [will start|start] with a short film.', 'Etkinlik kısa bir filmle başlayacak.'] } },
     { id: 'special', en: 'special', tr: 'özel', tur: 'sıfat', sira: 443, bicim: 'special', not: 'Sıradan olmayan {special}, başkasına kapalı olan {private}: {private life} özel hayat. Kişisel {personal}. Günün yemeği {today’s special}.', cumle: {
       genis: ['She [wears|wear] this ring on *special* days.', 'Bu yüzüğü özel günlerde takar.'], simdi: ['We [are preparing|prepare] something *special* for you.', 'Senin için özel bir şey hazırlıyoruz.'],
       gecmis: ['Grandpa [gave|give] me a *special* key.', 'Dedem bana özel bir anahtar verdi.'], gelecek: ['Tonight [will be|be] very *special*.', 'Bu gece çok özel olacak.'] } },

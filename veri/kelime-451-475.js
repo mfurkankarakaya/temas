@@ -14,10 +14,10 @@
       gecmis: ['We [laughed|laugh] until we cried.', 'Ağlayana kadar güldük.'], gelecek: ['You [will laugh|laugh] at this one day.', 'Bir gün buna güleceksin.'] } },
     { id: 'arm', en: 'arm', tr: 'kol', tur: 'isim', sira: 621, bicim: 'arm, arms', not: 'Omuzdan bileğe {arm}, el {hand}. Koltuğun kolu da {arm}, gömleğin kolu {sleeve}. Kol kola {arm in arm}. Çoğul {arms} “silahlar” da demek.', cumle: {
       genis: ['The baby [sleeps|sleep] in my *arms*.', 'Bebek kollarımda uyur.'], simdi: ['He [is waving|wave] both *arms* at us.', 'Bize iki kolunu sallıyor.'],
-      gecmis: ['Deniz [broke|break] her *arm* on the stairs.', 'Deniz merdivende kolunu kırdı.'], gelecek: ['Your *arm* [will feel|feel] better soon.', 'Kolun yakında iyileşir.'] } },
+      gecmis: ['Deniz [broke|break] his *arm* on the stairs.', 'Deniz merdivende kolunu kırdı.'], gelecek: ['Your *arm* [will feel|feel] better soon.', 'Kolun yakında iyileşir.'] } },
     { id: 'heart', en: 'heart', tr: 'kalp, yürek', tur: 'isim', sira: 622, bicim: 'heart, hearts', not: '“haart” diye okunur, {hurt} ile karıştırma. Ezbere {by heart}: {I know it by heart.} İyi yürekli {kind-hearted}. Cesaret kırmak {lose heart}.', cumle: {
       genis: ['My *heart* [beats|beat] faster on stage.', 'Sahnede kalbim daha hızlı atar.'], simdi: ['The doctor [is listening|listen] to her *heart*.', 'Doktor kalbini dinliyor.'],
-      gecmis: ['The film [broke|break] my *heart*.', 'Film kalbimi kırdı.'], gelecek: ['Walking [will help|help] your *heart*.', 'Yürümek kalbine iyi gelecek.'] } },
+      gecmis: ['The film [broke|break] my *heart*.', 'Film yüreğimi parçaladı.'], gelecek: ['Walking [will help|help] your *heart*.', 'Yürümek kalbine iyi gelecek.'] } },
     { id: 'source', en: 'source', tr: 'kaynak', tur: 'isim', sira: 623, bicim: 'source, sources', not: 'Bilginin, suyun, gelirin çıktığı yer: {a source of energy}. {sauce} (sos) ile sesi çok yakın, yemekte dikkat! Güvenilir kaynak {a reliable source}.', cumle: {
       genis: ['Fish [is|be] a good *source* of protein.', 'Balık iyi bir protein kaynağıdır.'], simdi: ['We [are looking|look] for the *source* of the noise.', 'Gürültünün kaynağını arıyoruz.'],
       gecmis: ['They [found|find] the *source* of the river.', 'Irmağın kaynağını buldular.'], gelecek: ['The writer [will check|check] every *source*.', 'Yazar her kaynağı kontrol edecek.'] } },

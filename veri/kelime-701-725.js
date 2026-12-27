@@ -34,7 +34,7 @@
       genis: ['Water [is|be] our most important *resource*.', 'Su en önemli kaynağımız.'], simdi: ['We [are using|use] too many *resources*.', 'Çok fazla kaynak kullanıyoruz.'],
       gecmis: ['The teacher [shared|share] her *resources* online.', 'Öğretmen kaynaklarını internette paylaştı.'], gelecek: ['The town [will need|need] more *resources*.', 'Kasabaya daha çok kaynak gerekecek.'] } },
     { id: 'science', en: 'science', tr: 'bilim, fen', tur: 'isim', sira: 905, bicim: 'science, sciences', not: '{c} yazılır, okunmaz: “sayıns”. Bilim insanı {scientist}, sıfatı {scientific}. Fen dersi {a science lesson}. Bilim kurgu {science fiction}.', cumle: {
-      genis: ['*Science* [starts|start] with a question.', 'Bilim bir soruyla başlar.'], simdi: ['Our class [is studying|study] *science* outside today.', 'Sınıfımız bugün feni dışarıda çalışıyor.'],
+      genis: ['*Science* [starts|start] with a question.', 'Bilim bir soruyla başlar.'], simdi: ['Our class [is studying|study] *science* outside today.', 'Sınıfımız bugün fen dersini dışarıda işliyor.'],
       gecmis: ['I [loved|love] *science* at school.', 'Okulda fen dersini çok severdim.'], gelecek: ['*Science* [will answer|answer] that one day.', 'Bilim bunu bir gün cevaplayacak.'] } },
     { id: 'disease', en: 'disease', tr: 'hastalık', tur: 'isim', sira: 906, bicim: 'disease, diseases', not: 'Adı konmuş, tıbbi hastalık: {heart disease}. Genel olarak hasta olma hâli {illness}. Okunuşu dı-ZİİZ. {ease} rahatlık, {dis-} onu bozar.', cumle: {
       genis: ['This *disease* [affects|affect] young trees.', 'Bu hastalık genç ağaçları etkiler.'], simdi: ['Doctors [are fighting|fight] the *disease*.', 'Doktorlar hastalıkla savaşıyor.'],
@@ -52,8 +52,8 @@
       genis: ['The *author* [lives|live] in a lighthouse.', 'Yazar bir deniz fenerinde yaşıyor.'], simdi: ['The *author* [is reading|read] from her new book.', 'Yazar yeni kitabından okuyor.'],
       gecmis: ['The *author* [signed|sign] my copy.', 'Yazar kitabımı imzaladı.'], gelecek: ['The *author* [will visit|visit] our school.', 'Yazar okulumuzu ziyaret edecek.'] } },
     { id: 'basic', en: 'basic', tr: 'temel, basit', tur: 'sıfat', sira: 911, bicim: 'basic, more basic', not: 'En gerekli olan: {basic rules}. Lüksü olmayan: {The room was very basic}. Temel bilgiler {the basics}. Zarfı {basically}: aslında.', cumle: {
-      genis: ['The *basic* rules [are|be] easy.', 'Temel kurallar kolay.'], simdi: ['I [am learning|learn] some *basic* Greek.', 'Biraz temel Yunanca öğreniyorum.'],
-      gecmis: ['The room [was|be] *basic* but clean.', 'Oda sade ama temizdi.'], gelecek: ['This course [will teach|teach] you *basic* cooking.', 'Bu kurs sana temel yemek yapmayı öğretecek.'] } },
+      genis: ['The *basic* rules [are|be] easy.', 'Temel kurallar kolay.'], simdi: ['I [am learning|learn] some *basic* Greek.', 'Temel düzeyde Yunanca öğreniyorum.'],
+      gecmis: ['The room [was|be] *basic* but clean.', 'Oda sade ama temizdi.'], gelecek: ['This course [will teach|teach] you *basic* cooking.', 'Bu kurs sana yemek yapmanın temelini öğretecek.'] } },
     { id: 'encourage', en: 'encourage', tr: 'yüreklendirmek, teşvik etmek', tur: 'fiil', sira: 912, bicim: 'encourage / encourages, encouraging, encouraged', not: 'İçinde {courage}, “cesaret” var: cesaret vermek. {encourage somebody to do}. Tersi {discourage}. İsmi {encouragement}.', cumle: {
       genis: ['My aunt [encourages|encourage] me to sing.', 'Teyzem beni şarkı söylemeye yüreklendirir.'], simdi: ['They [are encouraging|encourage] people to cycle.', 'İnsanları bisiklete binmeye teşvik ediyorlar.'],
       gecmis: ['His letter [encouraged|encourage] me.', 'Mektubu bana cesaret verdi.'], gelecek: ['We [will encourage|encourage] the shy ones.', 'Çekingen olanları yüreklendireceğiz.'] } },
@@ -64,7 +64,7 @@
       genis: ['The *male* bird [sings|sing] to the female.', 'Erkek kuş dişiye öter.'], simdi: ['The *male* lion [is sleeping|sleep].', 'Erkek aslan uyuyor.'],
       gecmis: ['The nest [had|have] one *male* and two females.', 'Yuvada bir erkek, iki dişi vardı.'], gelecek: ['The *male* penguin [will keep|keep] the egg warm.', 'Yumurtayı erkek penguen sıcak tutacak.'] } },
     { id: 'operate', en: 'operate', tr: 'çalıştırmak; ameliyat etmek', tur: 'fiil', sira: 915, bicim: 'operate / operates, operating, operated', not: 'Makine kullanmak {operate a machine}. Hastaya {operate on}: {They operated on his knee}. İsmi {operation}. İşletim sistemi {operating system}.', cumle: {
-      genis: ['She [operates|operate] the big crane.', 'Büyük vinci o kullanır.'], simdi: ['The doctors [are operating|operate] on his knee.', 'Doktorlar dizini ameliyat ediyor.'],
+      genis: ['She [operates|operate] the big crane.', 'Büyük vinci o kullanır.'], simdi: ['The doctors [are operating|operate] on his knee.', 'Doktorlar onu dizinden ameliyat ediyor.'],
       gecmis: ['The bus company [operated|operate] at night, too.', 'Otobüs şirketi gece de çalışıyordu.'], gelecek: ['A robot [will operate|operate] the lift.', 'Asansörü bir robot çalıştıracak.'] } },
     { id: 'reflect', en: 'reflect', tr: 'yansıtmak; düşünmek', tur: 'fiil', sira: 916, bicim: 'reflect / reflects, reflecting, reflected', not: 'Ayna, su, davranış yansıtır. Üzerinde uzun uzun düşünmek {reflect on}. İsmi {reflection}: hem yansıma hem derin düşünce.', cumle: {
       genis: ['The lake [reflects|reflect] the mountains.', 'Göl dağları yansıtır.'], simdi: ['He [is reflecting|reflect] on his mistakes.', 'Hataları üzerine düşünüyor.'],
@@ -77,6 +77,6 @@
       gecmis: ['The old map [was|be] surprisingly *useful*.', 'Eski harita şaşırtıcı biçimde işe yaradı.'], gelecek: ['This word [will be|be] *useful* one day.', 'Bu kelime bir gün işine yarayacak.'] } },
     { id: 'restaurant', en: 'restaurant', tr: 'lokanta', tur: 'isim', sira: 919, bicim: 'restaurant, restaurants', not: 'Yazılışı uzun, okunuşu kısa: “REST-ront”. Ortadaki {au} yutulur. {at a restaurant} ya da {in a restaurant}. Dışarıda yemek {eat out}.', cumle: {
       genis: ['This *restaurant* [opens|open] only at night.', 'Bu lokanta yalnızca gece açılır.'], simdi: ['They [are opening|open] a *restaurant* on a boat.', 'Teknede bir lokanta açıyorlar.'],
-      gecmis: ['The *restaurant* [forgot|forget] our soup.', 'Lokanta çorbamızı unuttu.'], gelecek: ['We [will book|book] the *restaurant* for ten.', 'Lokantada on kişilik yer ayırtacağız.'] } }
+      gecmis: ['The *restaurant* [forgot|forget] our soup.', 'Lokanta çorbamızı unuttu.'], gelecek: ['We [will meet|meet] outside the *restaurant* at eight.', 'Sekizde lokantanın önünde buluşacağız.'] } }
   ]);
 })();

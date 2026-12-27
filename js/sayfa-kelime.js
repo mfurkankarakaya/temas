@@ -26,7 +26,7 @@
   T.sayfa('kelimeler', {
     ciz: function () {
       var s = T.iz.surec(), liste = el('div'), hepsi = T.veri.kelimeler;
-      function duz(m) { return m.toLocaleLowerCase('tr'); }
+      function duz(m) { return m.toLocaleLowerCase('tr').replace(/â/g, 'a').replace(/î/g, 'i').replace(/û/g, 'u'); }
       function ciz(ara) {
         T.bosalt(liste);
         var bul = ara && hepsi.filter(function (w) { return w.en.indexOf(ara.toLowerCase().replace(/ı/g, 'i')) > -1 || duz(w.tr).indexOf(duz(ara)) > -1; });

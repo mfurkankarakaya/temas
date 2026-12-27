@@ -20,7 +20,7 @@
       genis: ['*Life* [moves|move] slowly in this village.', 'Bu köyde hayat yavaş akar.'], simdi: ['She [is writing|write] a book about her *life*.', 'Hayatı hakkında bir kitap yazıyor.'],
       gecmis: ['That doctor [saved|save] my *life*.', 'O doktor hayatımı kurtardı.'], gelecek: ['This invention [will change|change] our *life*.', 'Bu buluş hayatımızı değiştirecek.'] } },
     { id: 'man', en: 'man', tr: 'adam, erkek', tur: 'isim', sira: 112, bicim: 'man (tekil), men (çoğul)', not: 'Çoğulu {mans} değil {men}: {two men}.', cumle: {
-      genis: ['That *man* [works|work] in our office.', 'O adam bizim ofiste çalışır.'], simdi: ['An old *man* [is feeding|feed] the birds.', 'Yaşlı bir adam kuşları besliyor.'],
+      genis: ['That *man* [works|work] in our office.', 'O adam bizim ofiste çalışıyor.'], simdi: ['An old *man* [is feeding|feed] the birds.', 'Yaşlı bir adam kuşları besliyor.'],
       gecmis: ['The *man* [asked|ask] for a glass of water.', 'Adam bir bardak su istedi.'], gelecek: ['A young *man* [will meet|meet] you at the airport.', 'Seni havaalanında genç bir adam karşılayacak.'] } },
     { id: 'change', en: 'change', tr: 'değişmek, değiştirmek', tur: 'fiil', sira: 113, bicim: 'change / changes, changing, changed', not: 'Bir şeyi değiştirmek de kendiliğinden değişmek de {change}: {I changed my mind. The weather changed.} İsim olarak “bozuk para, para üstü”: {Keep the change.}', cumle: {
       genis: ['The weather [changes|change] quickly in spring.', 'İlkbaharda hava çabuk değişir.'], simdi: ['Our street [is changing|change] fast.', 'Sokağımız hızla değişiyor.'],
@@ -86,10 +86,10 @@
       genis: ['This *country* [has|have] many rivers.', 'Bu ülkenin çok nehri var.'], simdi: ['They [are driving|drive] across the *country*.', 'Arabayla ülkeyi boydan boya geçiyorlar.'],
       gecmis: ['She [left|leave] the *country* two years ago.', 'İki yıl önce ülkeden ayrıldı.'], gelecek: ['We [will visit|visit] another *country* next summer.', 'Gelecek yaz başka bir ülkeyi ziyaret edeceğiz.'] } },
     { id: 'old', en: 'old', tr: 'eski; yaşlı', tur: 'sıfat', sira: 144, bicim: 'old, older, oldest', not: 'Yaş söylerken {be} kullanılır: {I am thirty years old.}', cumle: {
-      genis: ['This *old* radio still [works|work].', 'Bu eski radyo hâlâ çalışır.'], simdi: ['We [are repairing|repair] an *old* house.', 'Eski bir evi onarıyoruz.'],
+      genis: ['This *old* radio still [works|work].', 'Bu eski radyo hâlâ çalışıyor.'], simdi: ['We [are repairing|repair] an *old* house.', 'Eski bir evi onarıyoruz.'],
       gecmis: ['I [sold|sell] my *old* phone.', 'Eski telefonumu sattım.'], gelecek: ['The *old* bridge [will close|close] in May.', 'Eski köprü mayısta kapanacak.'] } },
     { id: 'school', en: 'school', tr: 'okul', tur: 'isim', sira: 146, bicim: 'school, schools', not: 'Öğrenci olarak gidilen okulda {the} kullanılmaz: {go to school, at school}.', cumle: {
-      genis: ['The *school* [opens|open] at eight.', 'Okul sekizde açılır.'], simdi: ['The *school* [is getting|get] a new library.', 'Okula yeni bir kütüphane geliyor.'],
+      genis: ['The *school* [opens|open] at eight.', 'Okul sekizde açılır.'], simdi: ['The *school* [is getting|get] a new library.', 'Okula yeni bir kütüphane yapılıyor.'],
       gecmis: ['My brother [walked|walk] to *school* yesterday.', 'Kardeşim dün okula yürüyerek gitti.'], gelecek: ['The *school* [will organise|organise] a trip in spring.', 'Okul ilkbaharda bir gezi düzenleyecek.'] } },
     { id: 'late', en: 'late', tr: 'geç; geç kalmış', tur: 'sıfat', sira: 147, bicim: 'late, later, latest', not: 'Zarf olarak da {late} kalır: {I got up late.} {lately} “son zamanlarda” demektir.', cumle: {
       genis: ['The bus [is|be] often *late*.', 'Otobüs sık sık geç kalır.'], simdi: ['Hurry up! We [are running|run] *late*.', 'Acele et! Geç kalıyoruz.'],

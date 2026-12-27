@@ -56,13 +56,13 @@
       gecmis: ['The town [developed|develop] around the harbour.', 'Kasaba limanın çevresinde gelişti.'], gelecek: ['The course [will develop|develop] your speaking skills.', 'Kurs konuşma becerilerini geliştirecek.'] } },
     { id: 'remember', en: 'remember', tr: 'hatırlamak, unutmamak', tur: 'fiil', sira: 351, bicim: 'remember / remembers, remembered', not: '{remember} durum fiilidir, normalde {-ing} almaz: {I don’t remember.} Şimdiki zaman cümlesinde süren iş {start}. Hatırlatmak ayrı bir fiil: {remind}.', cumle: {
       genis: ['Grandma [remembers|remember] every birthday.', 'Büyükannem bütün doğum günlerini hatırlar.'], simdi: ['I [am starting|start] to *remember* the words of the song.', 'Şarkının sözlerini hatırlamaya başlıyorum.'],
-      gecmis: ['He [remembered|remember] my name after all those years.', 'Bunca yıl sonra adımı hatırladı.'], gelecek: ['We [will remember|remember] this day forever.', 'Bu günü hep hatırlayacağız.'] } },
+      gecmis: ['He [remembered|remember] my name after all those years.', 'Onca yıl sonra adımı hatırladı.'], gelecek: ['We [will remember|remember] this day forever.', 'Bu günü hep hatırlayacağız.'] } },
     { id: 'share', en: 'share', tr: 'paylaşmak', tur: 'fiil', sira: 353, bicim: 'share / shares, sharing, shared', not: 'Biriyle paylaşmak {share something with somebody}. İsim olarak “pay, hisse”: {my share of the bill}.', cumle: {
-      genis: ['The sisters [share|share] a room.', 'Kız kardeşler aynı odayı paylaşıyor.'], simdi: ['Deniz [is sharing|share] her lunch with a cat.', 'Deniz öğle yemeğini bir kediyle paylaşıyor.'],
-      gecmis: ['We [shared|share] a taxi to the airport.', 'Havaalanına taksiyi paylaştık.'], gelecek: ['I [will share|share] the photos with you tonight.', 'Fotoğrafları bu akşam seninle paylaşacağım.'] } },
+      genis: ['The sisters [share|share] a room.', 'Kız kardeşler aynı odayı paylaşıyor.'], simdi: ['Deniz [is sharing|share] his lunch with a cat.', 'Deniz öğle yemeğini bir kediyle paylaşıyor.'],
+      gecmis: ['We [shared|share] a taxi to the airport.', 'Havaalanına aynı taksiyle gittik.'], gelecek: ['I [will share|share] the photos with you tonight.', 'Fotoğrafları bu akşam seninle paylaşacağım.'] } },
     { id: 'real', en: 'real', tr: 'gerçek, sahici', tur: 'sıfat', sira: 354, bicim: 'real', not: 'Gerçek deri {real leather}. Zarfı {really}. {Is it real?} sahici mi, {Is it true?} doğru mu diye sorar.', cumle: {
       genis: ['Sam [is|be] his *real* name.', 'Sam onun gerçek adı.'], simdi: ['We [are using|use] *real* flowers for the wedding.', 'Düğün için gerçek çiçek kullanıyoruz.'],
-      gecmis: ['The film [told|tell] a *real* story.', 'Film gerçek bir hikâye anlattı.'], gelecek: ['The children [will meet|meet] a *real* astronaut.', 'Çocuklar gerçek bir astronotla tanışacak.'] } },
+      gecmis: ['The guide [showed|show] us a *real* dinosaur bone.', 'Rehber bize gerçek bir dinozor kemiği gösterdi.'], gelecek: ['The children [will meet|meet] a *real* astronaut.', 'Çocuklar gerçek bir astronotla tanışacak.'] } },
     { id: 'answer', en: 'answer', tr: 'cevap vermek; (telefonu) açmak', tur: 'fiil', sira: 355, bicim: 'answer / answers, answering, answered', not: 'Araya {to} girmez: {answer me, answer the question}. w okunmaz. İsimde {to} vardır: {the answer to the question}.', cumle: {
       genis: ['She never [answers|answer] her phone.', 'Telefonunu hiç açmaz.'], simdi: ['The singer [is answering|answer] questions from fans.', 'Şarkıcı hayranlarının sorularını cevaplıyor.'],
       gecmis: ['Nobody [answered|answer] the door.', 'Kapıya kimse bakmadı.'], gelecek: ['I [will answer|answer] your email tomorrow.', 'E-postana yarın cevap vereceğim.'] } },
@@ -77,6 +77,6 @@
       gecmis: ['I [found|find] an old *letter* in a book.', 'Bir kitabın içinde eski bir mektup buldum.'], gelecek: ['The bank [will send|send] you a *letter*.', 'Banka size bir mektup gönderecek.'] } },
     { id: 'decide', en: 'decide', tr: 'karar vermek', tur: 'fiil', sira: 359, bicim: 'decide / decides, deciding, decided', not: 'Yanında {to} + yalın fiil: {decide to go}. İsmi {decision}: {make a decision}. Bir şeye karar kılmak {decide on}.', cumle: {
       genis: ['In our house the cat [decides|decide] everything.', 'Bizim evde her şeye kedi karar verir.'], simdi: ['They [are deciding|decide] on a name for the baby.', 'Bebeğe bir ad seçiyorlar.'],
-      gecmis: ['She [decided|decide] to learn the drums.', 'Bateri öğrenmeye karar verdi.'], gelecek: ['The judges [will decide|decide] in ten minutes.', 'Jüri on dakika içinde karar verecek.'] } }
+      gecmis: ['She [decided|decide] to learn the drums.', 'Bateri öğrenmeye karar verdi.'], gelecek: ['The judges [will decide|decide] in ten minutes.', 'Jüri on dakika sonra karar verecek.'] } }
   ]);
 })();

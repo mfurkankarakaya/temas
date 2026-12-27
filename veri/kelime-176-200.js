@@ -7,7 +7,7 @@
       genis: ['We [buy|buy] our bread from the *local* bakery.', 'Ekmeğimizi mahallenin fırınından alırız.'], simdi: ['A *local* band [is playing|play] in the park.', 'Parkta yerel bir grup çalıyor.'],
       gecmis: ['A *local* guide [showed|show] us the caves.', 'Mağaraları bize yöreden bir rehber gösterdi.'], gelecek: ['The *local* news [will start|start] at seven.', 'Yerel haberler yedide başlayacak.'] } },
     { id: 'control', en: 'control', tr: 'kontrol etmek, yönetmek', tur: 'fiil', sira: 301, bicim: 'control / controls, controlling, controlled', not: 'Türkçedeki “kontrol etmek” çoğu kez {check} olur: {Check your answers.} {control} ise yönetmek, denetim altında tutmaktır.', cumle: {
-      genis: ['This button [controls|control] the lights.', 'Bu düğme ışıkları yönetir.'], simdi: ['The pilot [is controlling|control] the plane by hand.', 'Pilot uçağı elle yönetiyor.'],
+      genis: ['This button [controls|control] the lights.', 'Işıklara bu düğme kumanda eder.'], simdi: ['The pilot [is controlling|control] the plane by hand.', 'Pilot uçağa elle kumanda ediyor.'],
       gecmis: ['She [controlled|control] the drone with her phone.', 'Dronu telefonuyla yönetti.'], gelecek: ['One computer [will control|control] the whole system.', 'Bütün sistemi tek bir bilgisayar yönetecek.'] } },
     { id: 'concern', en: 'concern', tr: 'kaygı, endişe', tur: 'isim', sira: 303, bicim: 'concern, concerns', not: 'Biraz resmî. Konuşurken {worry} daha sık: {Don’t worry.} {as far as I’m concerned} “bana kalırsa”.', cumle: {
       genis: ['Safety [is|be] our main *concern*.', 'Asıl kaygımız güvenlik.'], simdi: ['Parents [are sharing|share] their *concerns* with the school.', 'Veliler kaygılarını okulla paylaşıyor.'],
@@ -49,7 +49,7 @@
       genis: ['Too much sun [causes|cause] headaches.', 'Fazla güneş baş ağrısına neden olur.'], simdi: ['The snow [is causing|cause] long delays.', 'Kar uzun gecikmelere neden oluyor.'],
       gecmis: ['A cat [caused|cause] the accident.', 'Kazaya bir kedi neden oldu.'], gelecek: ['This plan [will cause|cause] problems.', 'Bu plan sorun çıkaracak.'] } },
     { id: 'fall', en: 'fall', tr: 'düşmek', tur: 'fiil', sira: 320, bicim: 'fall / falls, falling, fell', not: 'Üçüncü biçim {fallen}. {fall asleep} uyuyakalmak, {fall in love} âşık olmak. Amerika’da {fall} “sonbahar” da demektir.', cumle: {
-      genis: ['A lot of snow [falls|fall] here in January.', 'Ocakta buraya çok kar düşer.'], simdi: ['The leaves [are falling|fall].', 'Yapraklar düşüyor.'],
+      genis: ['A lot of snow [falls|fall] here in January.', 'Ocakta buraya çok kar düşer.'], simdi: ['The leaves [are falling|fall].', 'Yapraklar dökülüyor.'],
       gecmis: ['The baby [fell|fall] asleep in the car.', 'Bebek arabada uyuyakaldı.'], gelecek: ['Hold my hand or you [will fall|fall].', 'Elimi tut, yoksa düşersin.'] } },
     { id: 'deal', en: 'deal', tr: 'anlaşma', tur: 'isim', sira: 321, bicim: 'deal, deals', not: 'Fiil olarak {deal with} “ilgilenmek, üstesinden gelmek”: {I’ll deal with it.} “Anlaştık!” {It’s a deal!}', cumle: {
       genis: ['The shop [has|have] a special *deal* on Fridays.', 'Dükkânın cuma günleri özel bir kampanyası var.'], simdi: ['The two companies [are discussing|discuss] a *deal*.', 'İki şirket bir anlaşmayı görüşüyor.'],
