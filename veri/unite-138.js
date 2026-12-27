@@ -34,6 +34,7 @@
     ogren: {
       sezdir: 'Oteldesin: {check in}. Üç gün sonra: {check out}. Arada dışarıda yedin: {eat out}. Havuzda oyun oynayanlara katıldın: {join in}. Hepsinde görünmez bir kapı var. O kapının hangi yanına geçtiğini görürsen küçük kelimeyi seçmiş olursun.',
       mantik: [
+        'Ayırt eden soru: **Kapının hangi yanına geçtin?** İçeri giren, dolan, katılan {in}: Formdaki boşluk da içeridir, {fill in}. Dışarı çıkan, ayrılan, atlanan {out}: Listeden düşen ad da artık dışarıdadır, {leave out}.',
         '{in}: {come in, get in, let somebody in, break in} (zorla girmek), {move in, check in, plug in, join in} (katılmak), {drop in} (şöyle bir uğramak), {fill in} (doldurmak), {take in} (kandırmak: {Don’t be taken in!}).',
         '{out}: {go out, get out, let somebody out, eat out, check out, move out, leave something out, cross something out, cut something out, drop out of} (yarıda bırakmak), {get out of} (kaytarmak). Yer söylenince {in} → {into}, {out} → {out of}: {break into a house, get out of the car}.'
       ],

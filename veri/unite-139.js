@@ -31,6 +31,7 @@
     ogren: {
       sezdir: 'Bir mum düşün: yanıyor, sonra {out}: söndü. Bir kutu süt: dolu, sonra {out}: bitti. Bir sır: gizli, sonra {out}: ortaya çıktı. Üçünde de bir şey görünmez bir kutunun dışına taşıyor. Bu resim aklında kalırsa yeni öbek fiilleri de tahmin edebilirsin.',
       mantik: [
+        'Ayırt eden soru: **Dışarı çıkınca ne oldu?** Kutu boşaldıysa bitti: {run out}. Işık gittiyse söndü: {go out}. Gizliyken göründüyse ortaya çıktı: {find out, turn out}. Elinden çıkıp başkalarına geçtiyse dağıldı: {give out}.',
         'Bitmek: {We’ve run out of bread. The tickets have sold out.} Sönmek: {The fire went out} (kendi kendine). Söndürmek: {They put out the fire. Blow out the candles.} Yerine göre {it} ortada: {put it out}.',
         'Öğrenmek {find out}, hesaplayıp çözmek {work out}, dikkat çekmek {point out}, sonuçta öyle çıkmak {turn out}: {It turned out to be true.} Dağıtmak {give out, hand out}. Halletmek {sort out}. Denemek {try out}. {work out} spor yapmak da demek.'
       ],

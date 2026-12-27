@@ -32,6 +32,7 @@
     ogren: {
       sezdir: 'Asansör düğmeleri gibi: yukarı ok, aşağı ok. Ses, hız, ısı, fiyat hepsi bu iki okla oynar. Bina da öyle: {put up} dikmek, {knock down} yıkmak. İnsan bile: {cheer up} yükselir, {calm down} iner. Oku görünce fiilin yarısı çözülmüş demektir.',
       mantik: [
+        'Ayırt eden soru: **Ok yukarı mı, aşağı mı?** Artan, dikilen, neşelenen {up}. Azalan, yıkılan, sakinleşen {down}. Mecazda da ok aynı kalır: {let somebody down} dediğinde birinin umudunu yere düşürürsün.',
         '{up}: {stand up, get up, pick something up} (yerden almak), {put up a shelf / a tent / a picture} (kurmak, asmak), {turn up the volume, speed up, grow up}. {down}: {sit down, lie down, put something down, take down a picture, turn down the heating, slow down, calm down}.',
         'Mecaz: {let somebody down} (yarı yolda bırakmak), {turn down an offer} (reddetmek), {write it down} (not etmek), {burn down} (yanıp kül olmak), {knock down} (yıkmak, çarpıp düşürmek), {cut down on sugar} (azaltmak), {close down} (kapanmak). Zamir ortada: {pick it up, let me down}.'
       ],

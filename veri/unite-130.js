@@ -32,6 +32,7 @@
     ogren: {
       sezdir: 'Kardeşin telefonunu suya düşürdü. Kime kızgınsın? Ona. Neye kızgınsın? Telefona olana. Türkçede ikisi de “-e”: {sana kızgınım, buna kızgınım}. İngilizce adresi ayırır: {angry with you about the phone}. Bir cümlede iki edat, iki adres.',
       mantik: [
+        'Ayırt eden soru: **Kişiyi mi söylüyorsun, olayı mı?** Kızdığın kişi {with}, kızdığın olay {about}. Övgüde de iki yön var: {It was nice of you} seni över, {You were nice to me} bana nasıl davrandığını anlatır.',
         'Kişinin davranışı: {nice / kind / good / stupid / rude of} + kişi: {It was kind of you to help.} Birine karşı davranış {to}: {She was very nice to me.} Kızgınlık {angry / annoyed with} + kişi, {about} + olay. {pleased / disappointed / happy with} + sonuç.',
         '{about}: {excited, worried, nervous, happy, sad, upset about}. {surprised / shocked by} ya da {at}. {impressed by / with}, {fed up with, bored with}. {sorry for / about} + {-ing}: yaptığın için özür. {sorry for somebody}: birine acımak.'
       ],

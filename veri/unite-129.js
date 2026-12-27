@@ -34,6 +34,7 @@
     ogren: {
       sezdir: '“Kapının anahtarı.” Bunu {the key of the door} diye kurmak çok doğal gelir, çünkü Türkçede her şey “-in”. İngilizcede anahtar kapıya yönelir: {the key to the door}. Çözüm soruna, cevap soruya, davet partiye. Yönü görürsen {to} kendiliğinden gelir.',
       mantik: [
+        'Ayırt eden soru: **İsim nereye bakıyor?** Karşısındaki şeye yöneliyorsa {to}: anahtar kapıya, cevap soruya. Bir gerekçe ya da istek taşıyorsa {for}. Kaynağını ya da kime, neye ait olduğunu söylüyorsa {of}. Artan ya da azalan şeyi söylüyorsa {in}.',
         '{for}: {a reason for, a need for, a demand for}. {of}: {the cause of, a photo of, a map of, an advantage of}. {to}: {the answer to, the solution to, the key to, an invitation to, damage to, a reaction to}. {in}: {an increase in, a rise in, a fall in}.',
         'İki kişi ya da iki şey varsa {between}: {the difference between tea and coffee, the relationship between them}. Birini öbürüne bağlıyorsan {with}: {my relationship with my brother, contact with aliens}. Yarar sayarken {the advantage of living here}, ama {There’s an advantage in doing it.}'
       ],

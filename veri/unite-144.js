@@ -31,6 +31,7 @@
     ogren: {
       sezdir: '“Çayını iç” başka, “çayını bitir” başka. İngilizce ikinciyi tek heceyle yapar: {Drink up!} {up} bardağın dibini gösterir. {use up} son damlaya kadar kullanmak, {end up} yolun dibinde bir yerde bulunmak. Dip, son, tamam: bu üç kelimeyi yanında taşı.',
       mantik: [
+        'Ayırt eden soru: **Dibe vardın mı?** {eat} yemek, {eat up} tabağı bitirmektir. {up} işi sonuna götürür: {use up, tidy up, end up}. {make up, break up, put up with} için bu resim yetmez; her birini bir sahneyle öğren.',
         'Sonuna kadar: {eat up, drink up, use up, save up (for)} (para biriktirmek), {clear up / clean up / tidy up} (toplamak), {wash up} (bulaşık yıkamak), {end up} + {-ing} ya da yer: {We ended up walking home. She ended up in Kars.}',
         'Fikir ve söz: {come up with an idea}, {make up a story}, {bring up a subject}, {look a word up}. İnsanlar: {break up (with)} ayrılmak, {make up} barışmak, {put up with} katlanmak. Üçlü takımlar ayrılmaz: {come up with it, put up with him}.'
       ],

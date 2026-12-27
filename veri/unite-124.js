@@ -34,6 +34,7 @@
     ogren: {
       sezdir: 'Sinemada yer tarif ediyorsun: arkada, solda, köşede, ortada. Türkçede dört kelime de aynı eki alıyor. İngilizcede arka bir **uç** ({at the back}), sol bir **yan** ({on the left}), orta bir **alan** ({in the middle}). Kalıbı kelimeyle birlikte duy, tek parça gibi.',
       mantik: [
+        'Ayırt eden soru: **Bir uç mu, bir yan mı, çevrili bir alan mı?** Uç {at}, yan ve çizgi {on}, çevrili alan {in}. Köşe bu yüzden ikiye ayrılır: Odanın köşesi seni içine alır, sokağın köşesinde ise yalnızca durursun.',
         '{in}: {in bed, in the sky, in the world, in the middle, in a row, in the newspaper, in the country}. {on}: {on the left / right, on the way (to), on a farm, on an island, on the coast, on the menu, on a list}. {at}: {at the top, at the bottom, at the end, at the front, at the back}.',
         'Köşe ikiye ayrılır: odanın köşesi {in the corner}, sokağın köşesi {at the corner} ya da {on the corner}. Araba da öyle: {in the back of the car}. Bina ve grup için {at the back}. Yazının içi {in the newspaper}, listesi {on the list}.'
       ],

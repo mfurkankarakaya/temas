@@ -34,6 +34,7 @@
     ogren: {
       sezdir: 'Bir kitap ödünç aldın. Okudun, sahibine götürdün: {gave it back}. Çok sevdiğin bir kitabı arkadaşına armağan ettin: {gave it away}. İkisinde de kitap elinden çıktı. Ama birinde ok geriye dönüyor, öbüründe uzaklaşıp gidiyor. Son ünite, son iki ok.',
       mantik: [
+        'Ayırt eden soru: **Ok gidiyor mu, dönüyor mu?** {away} uzaklaşır, dönmesi beklenmez. {back} çıktığı yere gelir; söz ve selam da öyle: {call back, wave back}. {put away} ise uzağa atmak değil, ortadan çekip yerine kaldırmaktır.',
         '{away}: {go away, run away (from), drive away, keep away (from)} (yaklaşmamak), {throw away} (çöpe atmak), {put away} (yerine kaldırmak), {give away} (bedava vermek ya da sırrı ele vermek), {get away} (kaçıp kurtulmak), {get away with} (yanına kâr kalmak).',
         '{back}: {come back, go back, get back} (dönmek), {give / take / put / pay something back}, {get something back} (geri almak), {call / write / text back} (karşılık vermek), {smile / wave back}. Zamir ortada: {give it back, throw them away, pay me back}.'
       ],

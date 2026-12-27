@@ -32,6 +32,7 @@
     ogren: {
       sezdir: 'Araba ağaca çarptı: ağacın içine girer gibi, {crash into}. Kitap Türkçeye çevrildi: bir dilden çıkıp öbürüne girdi, {translate into}. Pasta altı parçaya bölündü, artık altı şey: {cut into}. {into} hep bir eşikten geçişi anlatır. Eşiği gördüysen edatı da buldun.',
       mantik: [
+        'Ayırt eden soru: **Sonunda başka bir şeye mi dönüştü?** Dönüştüyse {into}: pasta dilim oldu, cümle başka dile geçti. İçini dolduruyor ya da eline veriyorsan {with}. Sahibine, hedefine bağlıyorsan {to}. Aklını ya da paranı üstüne koyuyorsan {on}.',
         '{into}: {crash into, bump into, run into, cut into, divide into, translate into, turn into}. {in}: {believe in, succeed in, specialise in}. {believe} + kişi “sözüne inanmak”, {believe in} + şey “varlığına ya da doğruluğuna inanmak”.',
         '{with}: {fill something with, provide somebody with, collide with}. {to}: {belong to, happen to, invite somebody to, prefer A to B}. {on}: {concentrate on, insist on, spend money on}. {prefer tea to coffee}: sevdiğin önde, {than} yok.'
       ],

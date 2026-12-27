@@ -30,8 +30,9 @@
       sonuc: 'Küçük kelime anlamı değiştirir: {turn on} aç, {turn off} kapat, {turn down} kıs. Uzun nesne iki yere de girer. {it, them, me, him} yalnızca **ortaya** girer: {turn it off}, {turn off it} olmaz.'
     },
     ogren: {
-      sezdir: '{look} bakmak. {look out} “dikkat et!” {look forward to} “dört gözle beklemek”. {get} almak, {get up} kalkmak, {get by} idare etmek. Lego gibi: aynı parça, başka bir ek, bambaşka bir şey. İngilizler günlük dilde uzun fiil yerine hep bu küçük ikilileri seçer.',
+      sezdir: '{look} bakmak. {look out} “dikkat et!” {look forward to} “dört gözle beklemek”. {get} almak, {get up} kalkmak, {get by} idare etmek. Lego gibi: aynı parça, başka bir ek, bambaşka bir şey. Günlük İngilizcede uzun bir fiil yerine çoğu zaman bu küçük ikililer seçilir.',
       mantik: [
+        'Ayırt eden soru: **Anlamı iki parçadan çıkarabiliyor musun?** {sit down} için evet: otur ve aşağı. Orada resmi izle. {give up} için hayır: Vermek ve yukarı, “vazgeçmek” etmez. Onu tek bir kelime gibi öğren.',
         'Öbek fiil: fiil + {in, out, on, off, up, down, away, back, over, by, through, along}. Bazen anlamı görünür ({sit down, come in}), bazen değildir ({give up}: bırakmak, vazgeçmek). Çoğu günlük dilin asıl fiili: {find out} öğrenmek, {put off} ertelemek.',
         'Nesne varsa: {fill in the form} ya da {fill the form in}. Zamir ortaya girer: {fill it in}. Bazen arkaya bir edat daha gelir: {run away from the dog, get on with my boss, look forward to the weekend}. O zaman üçü ayrılmaz: {look forward to it}.'
       ],

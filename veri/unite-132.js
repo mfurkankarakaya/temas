@@ -30,6 +30,7 @@
     ogren: {
       sezdir: '“Bana baktı”, “bana bağırdı”, “bana güldü”, “bana açıkladı”. Türkçede dördü de “-a”. İngilizce niyete bakar: gözü, sesi, kahkahayı bir hedefe çevirirsen {at}; bir şeyi karşıya ulaştırırsan {to}. Bir hedef tahtası mı, bir posta kutusu mu?',
       mantik: [
+        'Ayırt eden soru: **Karşındaki alıyor mu, yalnızca hedef mi?** {talk to me}: söz bana ulaşır. {shout at me}: ses üstüme gelir. {shout to me} de vardır: uzaktasın, duyayım diye seslenirsin. Biri öfke, öbürü seslenmek.',
         '{to}: {talk to, speak to, listen to, write to, apologise to, explain something to somebody, describe to, happen to}. {at}: {look at, stare at, smile at, laugh at, shout at, point at, aim at, throw at, shoot at}.',
         'Edatsız olanlar: {call / phone / text somebody, answer somebody, ask somebody, thank somebody, tell somebody}. {explain} ve {describe} iki nesneyi yan yana almaz: {Explain it to me}, {Explain me it} olmaz.'
       ],

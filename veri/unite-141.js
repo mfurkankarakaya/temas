@@ -29,8 +29,9 @@
       sonuc: '{on}: sürüyor ({go on, carry on, keep on, hold on}). {off}: birden olur ya da uzağa itilir ({go off} çalmak, {put off} ertelemek, {doze off} uyuyakalmak, {tell off} azarlamak, {show off} hava atmak).'
     },
     ogren: {
-      sezdir: 'Bir filmi izliyorsun. {Go on}: devam et, durma. {Hold on}: bir saniye, bekle. Telefonun alarmı {goes off}: birden patlar. Film sıkıcıysa {you doze off}. Sınavın var ama yarına {you put it off}. Bütün bir akşam, altı küçük ikiliyle anlatıldı.',
+      sezdir: 'Bir filmi izliyorsun. {Go on}: devam et, durma. {Hold on}: bir saniye, bekle. Telefonun alarmı {goes off}: birden patlar. Film sıkıcıysa {you doze off}. Sınavın var ama yarına {you put it off}. Bütün bir akşam, beş küçük ikiliyle anlatıldı.',
       mantik: [
+        'Ayırt eden soru: **Bağ sürüyor mu, koptu mu?** {on} açık kalan bir lamba gibidir: iş sürer, hat açık kalır. {off} bağı koparır: randevu bugünden kopar ({put off}), sen uykuya koparsın ({doze off}), süt iyi hâlinden kopar ({go off}). {tell off} ve {show off} bu resme zor sığar; onları sahnesiyle öğren.',
         '{go on}: devam etmek ya da olmak ({What’s going on?}). {carry on, go on, keep on} + {-ing}: sürdürmek. {hold on}: beklemek. {get on}: ilerlemek, gidişat ({How are you getting on?}) ve anlaşmak ({get on with}).',
         '{go off}: alarm çalmak, bomba patlamak, yiyecek bozulmak. {put off} + {-ing}: ertelemek. {drop somebody off}: bırakmak. {tell somebody off}: azarlamak. {show off}: hava atmak. {doze off}: uyuyakalmak. Zamir ortada: {tell him off, put it off}.'
       ],

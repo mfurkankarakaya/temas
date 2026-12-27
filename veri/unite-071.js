@@ -28,7 +28,7 @@
       sonuc: '“Ne?” sorusuna cevap verirken tekse {a / an}, çoksa **hiçbir şey**: {It’s an owl. They’re birds.} {some} ise “bazıları, birkaçı” demek: {Some birds have left.}'
     },
     ogren: {
-      sezdir: 'Taksici soruyor: “Ne iş yapıyorsun?” Türkçede “Mimarım” dersin, biter. İngilizcede {I’m architect} cümlesi eksik bir yapboz gibi duyulur. {I’m an architect.} Bir şeyin ne olduğunu söylerken o küçük {a}, etiketin ipidir.',
+      sezdir: 'Taksici soruyor: “Ne iş yapıyorsun?” Türkçede “Mimarım” dersin, biter. İngilizcede {I’m architect} cümlesi eksik bir yapboz gibi duyulur. {I’m an architect.} Mesleğin önüne {a} ya da {an} koyarsın; çünkü binlerce mimardan **biri** olduğunu söylüyorsun.',
       mantik: [
         'Bir şeyin ya da kişinin **ne olduğunu** söylerken: tekse {a/an} + isim ({It’s a lemon. She’s a dentist.}), çoksa çıplak çoğul ({They’re lemons. They’re dentists.}). Burada {some} gelmez. Dış görünüş de böyle: {He’s got a big nose. She’s got brown eyes.}',
         '{some} + çoğulun iki işi var. “Birkaç”: {I met some friends.} “Bazıları, hepsi değil”: {Some snakes are dangerous.} Genel olarak konuşurken {some} düşer: {I love snakes.} Tekil sayılan isim ise hiçbir zaman yalnız kalmaz: {I’ve got a snake.}'
@@ -55,7 +55,7 @@
         { yanlis: 'My father is driver.', dogru: 'My father is a driver.', neden: '“Şoför” Türkçede tek başına yeter. İngilizcede meslek {a / an} ister.' },
         { yanlis: 'They’re some doctors.', dogru: 'They’re doctors.', neden: 'Ne olduklarını söylerken sayı fikri yok. Çoğul çıplak kalır.' },
         { yanlis: 'She’s got a brown eyes.', dogru: 'She’s got brown eyes.', neden: '{a} yalnız tekil isimle gelir. {eyes} çoğul.' },
-        { yanlis: 'Some of birds can’t swim.', dogru: 'Some birds can’t swim.', neden: '“Kuşların bazıları”ndaki ek {of} çağırır. Genel konuşurken yalnız {some birds}.' },
+        { yanlis: 'Some of birds can’t swim.', dogru: 'Some birds can’t swim.', neden: '“Kuşların” sözündeki “-ın” eki seni {of} yazmaya iter. Genel konuşurken {of} kullanılmaz: {some birds}.' },
         { yanlis: 'Whales are animal, not fish.', dogru: 'Whales are animals, not fish.', neden: '“Balinalar hayvandır”da “hayvan” tekil durur. İngilizcede özne çoğulsa cevap da çoğul.' }
       ]
     },

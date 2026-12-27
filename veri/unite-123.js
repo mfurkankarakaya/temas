@@ -32,6 +32,7 @@
     ogren: {
       sezdir: '“Kapıda” dedin. Not mu yapıştırılmış, misafir mi bekliyor, anahtar mı unutulmuş? Türkçede hepsi “kapıda”. İngilizce üç ayrı resim çizer: {on the door} yapışık, {at the door} önünde, {in the door} kilidin içinde. Kelimeyi seçmeden önce resmi gör.',
       mantik: [
+        'Ayırt eden soru: **Çevrili bir alan mı, dokunduğun bir yüzey mi, haritada bir nokta mı?** Üç cevap, üç kelime: {in, on, at}. Aynı yer için cevap değişebilir; çünkü değişen yer değil, senin bakışın.',
         '{in}: sınırları olan yer: {in the box, in the garden, in Ankara, in the water}. {on}: yüzey, çizgi, kat: {on the table, on the wall, on the ceiling, on the second floor}. {at}: nokta, buluşma yeri, kenar: {at the bus stop, at the door, at the traffic lights}.',
         'Aynı yer bakışa göre değişir: {in the shop} dükkânın içinde, {at the shop} alışverişte. {There’s a dirty mark on the wall}, ama {a hole in the wall}. Sayfa, tişört ve burun yüzeydir: {on page 7, on your nose}.'
       ],

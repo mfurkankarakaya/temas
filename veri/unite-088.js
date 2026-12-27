@@ -36,7 +36,7 @@
       sonuc: '**Genel** konuşuyorsan {of} yok: {most students}. **Belli grup** ({my, the, these ...}) ya da **zamir** ({us, them, it}) gelirse {of}: {most of my students, most of us}.'
     },
     ogren: {
-      sezdir: '“Türklerin çoğu çay içer.” Kimden söz ediyorsun, herkesten. “Bu odadakilerin çoğu çay içiyor.” Şimdi parmağın odayı gösteriyor. Türkçede ikisi de “-lerin çoğu”. İngilizcede ikinci cümle bir parmak ister, o parmağın adı {of the}.',
+      sezdir: '“Türklerin çoğu çay içer.” Kimden söz ediyorsun, herkesten. “Bu odadakilerin çoğu çay içiyor.” Şimdi parmağın odayı gösteriyor. Türkçede ikisi de “-lerin çoğu”. İngilizcede belli bir grubu gösterdiğin anda araya {of the} girer: {most of the people in this room}.',
       mantik: [
         'Genel konuşurken {all, most, some, many, few} doğrudan isme yapışır: {Most people sleep at night.} Belli bir grup varsa {of} + {the / my / this / those}: {Most of the people in this hotel ...} {of} varsa arkasında bu belirleyicilerden biri de olur. İkisi birlikte gelir, birlikte gider.',
         '{all} ve {half} ardından {of} düşebilir: {all (of) my friends, half (of) the cake}. Ama zamir gelince {of} şart: {all of us, half of it}. Bu kelimeler tek başına da durur: {Some were late.} {any of, none of} ve sayılar da aynı: {two of my friends, one of these}.'
@@ -60,7 +60,7 @@
         ['half', 'l okunmaz: “haaf”.']
       ],
       tuzaklar: [
-        { yanlis: 'Most of people are kind.', dogru: 'Most people are kind.', neden: '“İnsanların çoğu”ndaki “-ların” {of} çağırır. Genel konuşurken {of} de {the} da düşer.' },
+        { yanlis: 'Most of people are kind.', dogru: 'Most people are kind.', neden: '“İnsanların” sözündeki “-ın” eki seni {of} yazmaya iter. Genel konuşurken {of} de {the} da kullanılmaz: {most people}.' },
         { yanlis: 'Most my friends are teachers.', dogru: 'Most of my friends are teachers.', neden: '{my} geldiyse belli bir grup var. Araya {of} girer.' },
         { yanlis: 'All us were late.', dogru: 'All of us were late.', neden: '“Hepimiz” tek kelime ama {us} bir zamir. Zamirden önce {of} atlanmaz.' },
         { yanlis: 'Some of students are here.', dogru: 'Some of the students are here.', neden: '{of} varsa arkasında {the, my, these} de olmalı.' },

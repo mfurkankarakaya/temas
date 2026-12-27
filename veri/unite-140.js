@@ -34,6 +34,7 @@
     ogren: {
       sezdir: 'Sabah: {turn on the light}, {put on your shoes}, {set off for work}. Akşam: {take off your shoes}, {turn off the light}. Bütün gün bağlayıp koparıyorsun. {on} parmağını düğmeye, giysiyi bedene bağlar. {off} hepsini çözer: düğmeyi, ayakkabıyı, seni evden.',
       mantik: [
+        'Ayırt eden soru: **Bağlıyor musun, koparıyor musun?** {on}: Akım geçiyor, giysi üstünde. {off}: Akım kesildi, giysi çıktı, uçak yerden, sen evden ayrıldın. Planı iptal etmek de onu takvimden koparmaktır: {call off}.',
         'Cihaz: {turn / switch / put on, turn / switch off, leave on} (açık bırakmak). Giysi: {put on} (giymek, o an), {have on / wear} (üstünde olmak), {try on} (denemek), {take off} (çıkarmak). Zamir ortada: {put it on, take them off}.',
         'Uzaklaşmak: {set off} (yola çıkmak), {take off} (havalanmak), {see somebody off} (uğurlamak), {walk off} (çekip gitmek), {be off} ({I’m off to bed}). Planı iptal etmek {call off}. Etkinlik sürüyor mu? {What’s on tonight?}'
       ],

@@ -30,6 +30,7 @@
     ogren: {
       sezdir: 'Film dokuzda başlıyor. Sen sekiz buçukta oradasın, patlamış mısır bile aldın: {in time}. Film de dokuzda başladı, bir dakika sapmadan: {on time}. Biri tarifeye uymak, öbürü geç kalmamak. Türkçede ikisine de “zamanında” deyip geçeriz.',
       mantik: [
+        'Ayırt eden soru: **Saate mi uyuyorsun, bir şeye mi yetişiyorsun?** Söylenen saat tuttuysa {on time}. Kaçırmadıysan {in time}. Tren on dakika geç kalktı, sen de o sayede bindin: Sen {in time} geldin, tren {on time} kalkmadı.',
         '{on time}: söylenen saatte, dakik. Tren, toplantı, maaş. {in time (for / to)}: yeterince erken, yetişecek kadar: {in time for dinner}, {in time to see her}. Son anda yetişmenin kalıbı {just in time}.',
         '{at the end of} + isim: filmin, ayın, sokağın sonunda. Tersi {at the beginning of}. {in the end}: uzun bir sürecin sonucu, “en sonunda, sonuçta”. Arkasına {of} almaz: {In the end we stayed at home.}'
       ],

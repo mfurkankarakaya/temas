@@ -30,6 +30,7 @@
     ogren: {
       sezdir: 'Biri uzaktan sana doğru yürüyor: {He came up to me}. Yaklaştıkça büyüyor, yükseliyor gibi. {up} burada “yanına kadar” demek. Aynı resimden {catch up} doğdu: arkadan gelip yanına varmak. Şirket kurarken, hobiye başlarken de bir şey ayağa kalkar: {set up, take up}.',
       mantik: [
+        'Ayırt eden soru: **Biri mi yaklaşıyor, bir şey mi ayağa kalkıyor?** Yaklaşan sana doğru büyür: {come up to, catch up}. Ayağa kalkan başlar: şirket {set up}, hobi {take up}. {give up} bu resme uymaz; onu tek kelime gibi öğren.',
         'Yanına varmak: {come / go / walk up to somebody}. {catch up with somebody}: arkadan yetişmek. {keep up with somebody}: geri kalmamak. {turn up / show up}: beklenmedik anda ya da geç gelmek. Üçlü takımlar ayrılmaz: {catch up with him}.',
         'Başlamak, kurmak: {set up a company}, {take up yoga} (hobiye başlamak), {give up smoking} (bırakmak). {bring somebody up}: büyütmek ({I was brought up in Kars}), kendiliğinden büyümek {grow up}. {take up space}: yer kaplamak. {be made up of}: -den oluşmak.'
       ],

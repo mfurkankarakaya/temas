@@ -34,6 +34,7 @@
     ogren: {
       sezdir: 'Bir arkadaşına buluşma tarif ediyorsun: mayısta, cuma günü, saat sekizde. Türkçede ekler birbirine benzer. İngilizcede her halkanın kendi kelimesi var: {in May, on Friday, at eight}. Kutu küçüldükçe kelime değişir: önce {in}, sonra {on}, en küçükte {at}.',
       mantik: [
+        'Ayırt eden soru: **Takvimde ne kadar yer kaplıyor?** Saatin üstünde bir nokta {at}, takvimde tek bir kutu {on}, birçok kutuya yayılan zaman {in}. {at night} ve {at the weekend} bu resme uymaz; onları kalıp olarak al.',
         '{at}: saat ve anlar ({at eight, at midnight, at lunchtime}), bir de kalıplar: {at night, at the weekend, at Christmas, at the moment}. {on}: gün ve tarih ({on Monday, on 5 June, on my birthday}). {in}: ay, yıl, mevsim ({in May, in 2020, in winter}) ve günün bölümleri ({in the morning}).',
         'Gün adı bölümü yener: {in the morning} ama {on Friday morning}. {in} + süre iki iş daha görür: “sonra” ({in ten minutes}) ve “sürede” ({I read it in a day}). {last, next, this, every} önünde hiçbiri yok: {next Friday, every summer}.'
       ],

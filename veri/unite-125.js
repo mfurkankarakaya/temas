@@ -31,6 +31,7 @@
     ogren: {
       sezdir: 'Annen arıyor: “Neredesin?” Duvarların rengini sormuyor, ne yaptığını soruyor. {I’m at work}, {I’m at a party}, {I’m on the bus}. Üçü de bir hayat parçası. {in the office} dersen annen duvarları görür, {at work} dersen seni çalışırken.',
       mantik: [
+        'Ayırt eden soru: **Duvarları mı anlatıyorsun, orada yaptığın işi mi?** İşse {at}: {at the cinema} film izliyorsun. Binanın içiyse {in}: {in the cinema} yağmurdan kaçmış da olabilirsin. Taşıtta soru değişir: İçinde ayakta yürüyebiliyorsan {on}.',
         '{at} + etkinlik ve kurum: {at a party, at a concert, at a meeting, at school, at university, at work, at home, at the station}. {in} + bina: {in the building, in the kitchen}. {the} olmadan kalıplar: {at school, at work, at home, in bed, in hospital, in prison}.',
         'Araçlar: içinde ayakta yürünenler {on}: {on the bus, on the train, on a plane, on a ship}. Oturup kapandıkların {in}: {in the car, in a taxi}. Üstüne binilenler {on}: {on a bike, on a horse}. Şehirler {in}, durak olarak {at}: {We stopped at Bolu for lunch.}'
       ],

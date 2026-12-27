@@ -31,6 +31,7 @@
     ogren: {
       sezdir: '“Bir şey düşündüm” dedin. Saatlerce mi düşündün, yoksa birden aklına mı geldi? Türkçe dinleyen ses tonundan anlar. İngilizcede tek kelime anlatır: {I thought about it} uzun bir yürüyüş, {I thought of it} bir kıvılcım. {about} dolaşır, {of} bulur.',
       mantik: [
+        'Ayırt eden soru: **Uzun uzun mu, bir anda mı?** {about} bir şeyin çevresinde dolaşır: düşünür, konuşur, ayrıntı öğrenirsin. {of} ona yalnızca dokunur: aklına gelir ya da adını duymuşsundur. {I’ve heard of her, but I don’t know much about her.}',
         '{think about}: düşünmek. {think of}: akla gelmek, fikir sahibi olmak ({What do you think of my hat?}). {dream about}: rüyada görmek. {dream of}: hayalini kurmak ({dream of being rich}). Karar düşünürken ikisi de olur: {thinking of / about moving}.',
         '{hear about}: olanı duymak. {hear of}: varlığını bilmek. {hear from}: arayıp yazması. {remind somebody about}: unutmasın diye. {remind somebody of}: benzerlikle. {complain (to somebody) about}, {warn somebody about}: konu {about} ile.'
       ],

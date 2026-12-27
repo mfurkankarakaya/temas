@@ -30,8 +30,9 @@
       sonuc: '{for}: istediğin, aradığın, beklediğin şey ({look for, ask for, wait for, apply for}). {about}: konu ve önemseme ({talk about, ask about, care about}). {after}: {look after}, birine bakmak. {of}: {take care of}. {discuss} edatsız.'
     },
     ogren: {
-      sezdir: 'Arkadaşın tatile gidiyor, kedisini sana bırakıyor: {look after the cat}. İkinci gün kedi ortada yok: {look for the cat}. Türkçede bile iki ayrı fiil: bakmak, aramak. İngilizcede fiil aynı kalır, işi küçük kelime değiştirir. Bir harf bile etkiler kedinin kaderini.',
+      sezdir: 'Arkadaşın tatile gidiyor, kedisini sana bırakıyor: {look after the cat}. İkinci gün kedi ortada yok: {look for the cat}. Türkçede bile iki ayrı fiil: bakmak, aramak. İngilizcede fiil aynı kalır, işi küçük kelime değiştirir. Kedinin kaderi o küçük kelimeye bağlı.',
       mantik: [
+        'Ayırt eden soru: **Elinde mi, değil mi?** Aradığın, beklediğin, istediğin şey henüz sende yok: {for}. Sende olan ve koruduğun şey: {look after}. Üzerine konuştuğun şey: {about}.',
         '{for}: elinde olmayan ama istediğin. {look for a job, search for the keys, wait for the bus, ask for help, apply for a job, leave for Paris}. {about}: konu. {talk about, read about, know about, do something about, care about}.',
         'Bakım: {look after somebody} = {take care of somebody}. Önemsemek {care about}. {I don’t care} tek başına “umurumda değil”. {discuss} konuyu doğrudan alır: {discuss the plan}, araya {about} girmez. İsmi ise alır: {a discussion about}.'
       ],

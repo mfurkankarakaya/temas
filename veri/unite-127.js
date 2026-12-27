@@ -31,8 +31,9 @@
     ogren: {
       sezdir: 'Yağmurda yürürken yağmur seni sarar: {in the rain}. Tatil bir ray gibidir, üstünde gidersin: {on holiday}. Hız göstergesinde ibre bir noktada durur: {at ninety}. Bunlar kural kadar kesin değil ama akılda tutmaya yeter. Gerisi kalıp: tekrar tekrar gördükçe yerleşir.',
       mantik: [
+        'Ayırt eden soru: **Sarıyor mu, sürüyor mu, ölçüyor mu?** Seni saran ortam {in}: yağmur, güneş, karanlık. İçinde ilerlediğin süreç ya da yayın {on}: tatil, grev, televizyon. Ölçekte okuduğun sayı {at}: yaş, hız, derece. {in cash, on purpose} gibi uymayanları cümlesiyle öğren.',
         '{in}: {in the rain / sun / dark / shade, in English, in love, in a hurry, in cash, in my opinion}. {on}: {on holiday, on a trip, on the phone, on TV, on the radio, on fire, on a diet, on strike, on purpose}.',
-        '{at}: ölçekteki yer. {at the age of ten, at 120 kilometres an hour, at 100 degrees, at a good price}. Türkçedeki “-de” her yerde aynı olduğu için bu kalıplar karışır. Önce sahneyi düşün: sarıyor mu, sürüyor mu, ölçüyor mu?'
+        '{at}: ölçekteki yer. {at the age of ten, at 120 kilometres an hour, at 100 degrees, at a good price}. Türkçedeki “-de” her yerde aynı olduğu için bu kalıplar kolay karışır.'
       ],
       kurulum: [
         ['Hava, ışık', 'in the rain, in the dark', 'in + the + hava'],

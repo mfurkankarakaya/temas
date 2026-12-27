@@ -34,6 +34,7 @@
     ogren: {
       sezdir: '“Pikniğe gidiyor muyuz?” “Hava durumuna bağlı.” Türkçede bağlı olmak “-e”. İngilizcede karar havanın üstüne yaslanır: {It depends on the weather}. Bir direğe dayanmak gibi. {rely on} da öyle: sırtını yaslarsın. Resmi görünce edat kendiliğinden gelir.',
       mantik: [
+        'Ayırt eden soru: **Yaslanıyor mu, karşılık mı, uzaklaşıyor mu?** Sırtını dayadığın şey {on}. Karşılığını ya da gerekçesini söylediğin şey {for}: ödeme, teşekkür, özür. Uzak durduğun, korunduğun şey {from}. Suçlamada ise {of} ve {for} fiile göre değişir.',
         '{for}: {pay for the meal, thank you for coming, apologise for the noise, forgive me for that, blame me for it}. {on}: {depend on, rely on, live on bread, congratulate somebody on}. {blame} iki yol bilir: {blame me for it} ya da {blame it on me}.',
         '{from}: {suffer from, protect somebody from, save somebody from, escape from}. {of}: {accuse somebody of, suspect somebody of, consist of, approve of}. {die of} hastalık için. {pay} ile dikkat: {pay the bill} (hesabı ödemek), {pay for the meal} (yemeğin parasını vermek).'
       ],

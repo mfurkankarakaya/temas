@@ -31,6 +31,7 @@
     ogren: {
       sezdir: 'Türkçede korktuğun şey “-den”, ilgilendiğin “-le”, evlendiğin “-le”, benzediğin “-e” alır. İngilizce bunların hiçbirine uymaz: {afraid of, interested in, married to, similar to}. Çeviriden gitmek seni her seferinde başka kapıya çıkarır. Sıfatı edatıyla tek kelime gibi duy: {afraidof}.',
       mantik: [
+        'Tek bir soru burada her şeyi çözmez, çünkü her sıfat edatını yanında getirir. Yine de üç küme işini kolaylaştırır: **beceri** {at}, **duygunun kaynağı** {of}, **bağ ve benzerlik** {to}. Kümeye girmeyeni bir örnek cümleyle birlikte öğren.',
         '{at}: beceri ({good at, bad at, brilliant at}). {of}: {afraid, scared, proud, jealous, tired, full, short, aware, capable, typical} + {of}. {to}: {married to, similar to}. {for}: {famous for, responsible for}. {in}: {interested in}. {on}: {keen on}. {from}: {different from}.',
         'Edatın arkasına fiil gelirse {-ing}: {good at cooking, tired of waiting, interested in learning}. {good for} başka: “-e iyi gelir” ({Carrots are good for you}). {sure of} ve {sure about} ikisi de olur.'
       ],

@@ -32,6 +32,7 @@
     ogren: {
       sezdir: 'Türkçede “otele gittim” de, “otele vardım” da aynı ekle biter. O yüzden dile ilk gelen {arrive to} olur. İngilizcede {arrive} varışı bir ok değil, ayağını bastığın yer gibi görür: {arrive at the hotel}, {arrive in Rome}. Ok çizen fiiller {go, come, get, travel}: {to}.',
       mantik: [
+        'Ayırt eden soru: **Yolu mu çiziyorsun, vardığın yeri mi söylüyorsun?** Yol çizen fiil {to} ister: {go to}. Varış ise bir yerdir; {arrive} bu yüzden yerin kelimesini alır: {at} ya da {in}. Bir eşikten geçiyorsan {into}.',
         '{to}: hedef. {go to work, come to the party, welcome to Bursa, a trip to Rome}. Deneyimde de {to}: {I’ve been to Rome} (gittim, döndüm). {arrive at the airport}, {arrive in Italy}. {get to} aynı işi konuşma dilinde görür: {How do I get to the station?}',
         '{into}: dışarıdan içeriye. {go into the room, get into the car, fall into the water}. Tersi {out of}: {get out of the car}. Otobüs, tren, uçak için {get on} ve {get off}. {home, here, there} yalın: {go home, come here, get there}.'
       ],

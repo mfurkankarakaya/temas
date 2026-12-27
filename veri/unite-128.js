@@ -32,6 +32,7 @@
     ogren: {
       sezdir: 'Kapıyı ne ile açtın? {With a key.} Kapı nasıl açılır? {By hand.} Kapıyı kim açtı? {It was opened by Ece.} Türkçede “-le” ve “tarafından” bu işi paylaşır. İngilizcede {by} yöntemi ve yapanı alır, elinde tuttuğun alet {with} ile kalır.',
       mantik: [
+        'Ayırt eden soru: **Elinde bir alet mi var, yolu mu anlatıyorsun?** Eline aldığın şey {with} ister: {with a knife}. Yolu ya da yapanı söylüyorsan {by}: {by car, by Ece}. İsmin önüne {a} ya da {my} koyduğun anda yöntem değil, belli bir araç olur ve {by} gider: {in my car, on a bike}.',
         'Yöntem: {by} + yalın isim. {by car, by train, by bike, by plane, by email, by phone, by card, by hand}. Yürüyerek ise {on foot}. Kaza ve rastlantı: {by mistake, by accident, by chance}. Bilerek {on purpose}.',
         'Yapan ve yaratan: {a song by Sezen Aksu, a painting by Van Gogh, bitten by a dog}. Alet: {with a knife}. Fark ve artış: {by ten per cent, taller by a centimetre}. Yer: {by the window}, “yanında, dibinde”.'
       ],
