@@ -73,10 +73,10 @@
     normal: [
       { id: 'n1', tur: 'sec', dinle: 'Would you mind moving your bag?', durum: 'Otobüste biri boş koltuğa bakıyor. Senden ne istiyor?', secenekTr: true,
         secenek: ['Çantanı çekmeni.', ['Çantasını taşımana izin vermeni.', '{your bag}: çanta senin. Onu oynatmanı rica ediyor.'], ['Çantanın hareket edip etmediğini söylemeni.', '{Would you mind ...-ing} bir rica kalıbı: “... sakıncası var mı?”']],
-        tr: 'Çantanızı çekmenizde sakınca var mı?', neden: '{Would you mind} + {-ing}: kibar rica.', ipucu: ['{mind} burada “sakıncası olmak”.', 'Yolcu oturmak istiyor.'] },
+        tr: 'Çantanızı çekmenizde sakınca var mı?', neden: '“Sakıncası var mı?” diye soruyor, aslında rica ediyor. {mind} arkasından yapılacak iş {-ing} ile gelir.', ipucu: ['{mind} burada “sakıncası olmak”.', 'Yolcu oturmak istiyor.'] },
       { id: 'n2', tur: 'sec', durum: 'Ece her sabah altıda, buz gibi denizde.', cumle: 'Ece enjoys ___ before breakfast.',
         secenek: ['swimming', ['to swim', '{enjoy} yanında {to} değil {-ing} gelir: {swimming}.'], ['swim', 'İki fiil yan yana yalın kalmaz: {enjoys swimming}.']],
-        tr: 'Ece kahvaltıdan önce yüzmekten keyif alır.', neden: '{enjoy} + {-ing}.', ipucu: ['{enjoy} arkasındaki işi bir isim gibi görür.', '“Yüzme”den keyif alıyor.'] },
+        tr: 'Ece kahvaltıdan önce yüzmekten keyif alır.', neden: '{enjoy} arkasından gelen işi hep {-ing} ile alır. “Yüzmekten” derken {to swim} akla gelir ama burada olmaz.', ipucu: ['{enjoy} arkasındaki işi bir isim gibi görür.', '“Yüzme”den keyif alıyor.'] },
       { id: 'n3', tur: 'yaz', zaman: 'kalip', kok: 'rain', fiil: 'stop / rain', durum: 'Pencereden bakıyorsun. Bulutlar açıldı, damla yok.', cumle: 'Great! It’s ___. Let’s go out!', cevap: ['stopped raining'],
         tani: { 'stopped to rain': '{stop} “bırakmak” anlamında {-ing} ister: {stopped raining}.', 'stopped rain': 'İkinci fiil {-ing} alır: {raining}.', 'stopping raining': '{It’s} burada {It has}: üçüncü biçim {stopped}.', 'stop raining': '{It’s} burada {It has}: {stopped raining}.' },
         tr: 'Harika! Yağmur durdu. Hadi çıkalım!', neden: '{It has stopped} + {raining}: süren iş kesildi.', ipucu: ['{It’s} burada {It is} mi, {It has} mı?', '{stop} + {-ing}.'] },
@@ -90,9 +90,9 @@
         tr: 'O kitabı okumayı bitirdin mi artık?', neden: '{finish} + {-ing}. İlk fiil zamanı taşır, ikincisi {-ing} kalır.', ipucu: ['{Have you} + üçüncü biçim.', 'Sonra {-ing}.'] },
       { id: 'n7', tur: 'sec', durum: 'Tatilin ilk günü. Alarm kapalı, perde kapalı.', cumle: 'I love ___ a plan!',
         secenek: ['not having', ['don’t having', '{-ing} biçimi {don’t} almaz: {not having}.'], ['no having', 'Olumsuzu {not} kurar: {not having}.']],
-        tr: 'Planımın olmamasına bayılıyorum!', neden: '{-ing} biçiminin olumsuzu: {not} + {-ing}.', ipucu: ['{having} nasıl olumsuz olur?', '{do} yardımcısı yalnızca çekimli fiile gelir.'] },
+        tr: 'Planımın olmamasına bayılıyorum!', neden: 'Plan yapmamayı seviyorsun, sevmediğin bir şey yok. Olumsuzluk işe ait olduğu için {not}, {-ing} önüne gelir.', ipucu: ['{having} nasıl olumsuz olur?', '{do} yardımcısı yalnızca çekimli fiile gelir.'] },
       { id: 'n8', tur: 'diz', durum: 'Kerem altı aydır dişini tutarak dolaşıyor.', tr: 'Kerem diş hekimine gitmeyi erteleyip duruyor.', parca: ['Kerem', 'keeps', 'putting off', 'going', 'to the dentist.'], sahte: ['to go', 'put off'],
-        neden: '{keep} + {putting off} + {going}: üç fiil, iki {-ing}.', ipucu: ['{put off} “ertelemek”. O da {-ing} ister.', '{keeps} + {-ing} + {-ing}.'] }
+        neden: 'Erteleme sürüp gidiyor: {keep}. {keep} de {put off} da arkasındaki işi {-ing} ile ister.', ipucu: ['{put off} “ertelemek”. O da {-ing} ister.', '{keeps} + {-ing} + {-ing}.'] }
     ],
 
     orta: [
@@ -104,12 +104,12 @@
         tr: 'Sam: Ece birlikte gitmeyi önerdi. Nora: Ece benim gitmemi önerdi.', neden: '{suggested going}: ortak iş. {suggested that I go}: işi yapacak kişi ayrıca söylenir.', ipucu: ['İkinci cümlede gidecek olan kim yazıyor?'] },
       { id: 'o3', tur: 'yaz', zaman: 'kalip', kok: 'eat', fiil: 'give up / eat', durum: 'Kerem’in dolabında yalnızca salatalık kalmış.', diyalog: [['Ece', 'Chocolate cake?'], ['Kerem', 'No, thanks. I’ve ___ sugar. Please take it away!']], cevap: ['given up eating'],
         tani: { 'gave up eating': '{I’ve} yanında üçüncü biçim: {given up}.', 'given up to eat': '{give up} yanında {-ing} gelir: {given up eating}.', 'given up eat': 'İkinci fiil {-ing} alır: {eating}.' },
-        tr: 'Yok, sağ ol. Şeker yemeyi bıraktım. Lütfen götür onu!', neden: '{give, gave, given} + {up} + {-ing}.', ipucu: ['{I’ve} + üçüncü biçim + {up} + ...'] },
+        tr: 'Yok, sağ ol. Şeker yemeyi bıraktım. Lütfen götür onu!', neden: 'Kerem şeker yemeyi bıraktı. {give up} iki parçalıdır, {have} yanında yalnızca {give} değişir: {given up}.', ipucu: ['{I’ve} + üçüncü biçim + {up} + ...'] },
       { id: 'o4', tur: 'uret', enAz: 5, durum: 'Nora sağlıklı yaşamaya karar verdi ve senden dürüst bir liste istiyor: nelerden keyif alırsın, neyi bıraktın, neyi hep ertelersin?', diyalog: [['Nora', 'I’ve given up drinking cola and I enjoy cycling to work. What about you?'], ['Sen', '...']],
         olcut: ['En az dört ayrı fiil + {-ing}.', 'Bir {keep} + {-ing} cümlesi.', 'Bir {not} + {-ing}.'], ornek: 'I’ve stopped taking the lift, but I live on the first floor. I enjoy walking by the sea. I keep putting off buying new trainers. I can’t imagine giving up bread. And at weekends I really enjoy not doing anything!' },
       { id: 'o5', tur: 'sec', durum: 'Fotoğrafçı düğünde herkesi çekiyor. Büyükannen saçını düzeltiyor.', diyalog: [['Fotoğrafçı', 'Is it OK if I take one more?'], ['Büyükannen', 'Of course! I don’t mind ___ at all.']],
         secenek: ['being photographed', ['photographing', 'Fotoğrafı çeken büyükanne değil. Çekiliyor: {being photographed}.'], ['be photographed', '{mind} yanında {-ing}: {being}.']],
-        tr: 'Tabii! Fotoğrafımın çekilmesi beni hiç rahatsız etmez.', neden: 'Edilgen {-ing}: {being} + üçüncü biçim.', ipucu: ['Büyükanne çeken mi, çekilen mi?'] },
+        tr: 'Tabii! Fotoğrafımın çekilmesi beni hiç rahatsız etmez.', neden: 'Büyükannen çekmiyor, çekiliyor. {mind} ise {-ing} ister; ikisi birleşince {being photographed} olur.', ipucu: ['Büyükanne çeken mi, çekilen mi?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'break', fiil: 'admit / break', durum: 'Vazo yerde. Üç kardeş sorguda, sonunda biri konuştu.', diyalog: [['Annen', 'So, who was it?'], ['Sen', 'Ali. He’s ___ it.']], cevap: ['admitted breaking', 'admitted having broken'],
         tani: { 'admitted to break': '{admit} yanında {-ing}: {admitted breaking}.', 'admitted break': 'İkinci fiil {-ing} alır: {breaking}.', 'admitting breaking': '{He’s} burada {He has}: {admitted}.', 'admitted to breaking': 'Bu da duyulur. Kısa biçimi {admitted breaking}.' },
         tr: 'Ali. Kırdığını itiraf etti.', neden: '{admit} + {-ing}: yaptığını kabul etmek.', ipucu: ['{He’s} = {He has}. Sonra {admit} + {-ing}.'] },

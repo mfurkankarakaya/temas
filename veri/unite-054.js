@@ -78,15 +78,15 @@
     normal: [
       { id: 'n1', tur: 'sec', dinle: 'Nora has decided not to sell her car.', durum: 'Kerem haberi duyunca omuz silkti. Araba kimde kalıyor?', secenekTr: true,
         secenek: ['Nora’da. Satmaktan vazgeçmiş.', ['Yeni sahibinde. Nora satmış.', '{not to sell}: satmamaya karar vermiş.'], ['Belli değil. Nora henüz karar vermemiş.', '{has decided}: karar verildi, “satmayacağım” dedi.']],
-        tr: 'Nora arabasını satmamaya karar verdi.', neden: '{decide} + {not to} + yalın fiil.', ipucu: ['{decided} ile {sell} arasında ne duydun?', '{not} satışı mı, kararı mı olumsuz yapıyor?'] },
+        tr: 'Nora arabasını satmamaya karar verdi.', neden: 'Kararın içinde bir “-memek” var. {not}, {to}’nun hemen önüne gelir: {decided not to sell}.', ipucu: ['{decided} ile {sell} arasında ne duydun?', '{not} satışı mı, kararı mı olumsuz yapıyor?'] },
       { id: 'n2', tur: 'sec', durum: 'Yağmur başladı, dağa çıkan yol çamur içinde.', cumle: 'We’ve decided ___ at home today.',
         secenek: ['to stay', ['staying', '{decide} ileriye bakar: {to stay}.'], ['stay', 'İki fiil arasına {to} girer: {decided to stay}.']],
-        tr: 'Bugün evde kalmaya karar verdik.', neden: '{decide} + {to} + yalın fiil.', ipucu: ['Karar önce, evde kalmak sonra.', 'İleriye bakan küçük ok hangisi?'] },
+        tr: 'Bugün evde kalmaya karar verdik.', neden: '{decide} ileriye bakar, karar verilen iş henüz yapılmadı. İleriye bakan fiiller {to} ister.', ipucu: ['Karar önce, evde kalmak sonra.', 'İleriye bakan küçük ok hangisi?'] },
       { id: 'n3', tur: 'yaz', zaman: 'kalip', kok: 'buy', fiil: 'forget / buy', durum: 'Eve geldin, torbaları boşalttın. Kahve yok, oysa listenin başındaydı.', cumle: 'Oh no! I ___ coffee!', cevap: ['forgot to buy', 'have forgotten to buy'],
         tani: { 'forgot buying': 'Kahve hâlâ yok, iş yapılmadı: {forgot to buy}.', 'forgot buy': 'Araya {to} girer: {forgot to buy}.', 'forget to buy': 'Alışveriş bitti: {forgot}.', 'forgot to bought': '{to} yanında yalın fiil: {buy}.' },
         tr: 'Olamaz! Kahve almayı unuttum!', neden: 'Yapılmayan iş: {forget to} + yalın fiil.', ipucu: ['Kahve alındı mı, alınmadı mı?', '{forgot} + {to} + ...'] },
       { id: 'n4', tur: 'diz', durum: 'Sam, Ece’ye sürprizi söylemeyecek. Parmağını dudağına götürüyor.', tr: 'Sam ona söylememeye söz verdi.', parca: ['Sam', 'promised', 'not', 'to tell', 'her.'], sahte: ['don’t', 'telling'],
-        neden: '{promise} + {not to} + yalın fiil.', ipucu: ['{not}, {to} kelimesinin önünde mi, arkasında mı?', '{promised} + {not} + ...'] },
+        neden: 'Sam söylememeye söz verdi. Olumsuzluk söze değil, yapılacak işe ait: {not}, {to}’nun önünde durur.', ipucu: ['{not}, {to} kelimesinin önünde mi, arkasında mı?', '{promised} + {not} + ...'] },
       { id: 'n5', tur: 'sec', durum: 'Bir yabancı metronun bilet makinesine umutsuzca bakıyor.', cumle: 'Excuse me, I don’t know ___ this machine.',
         secenek: ['how to use', ['how use', '{how} ile fiil arasına {to} girer: {how to use}.'], ['how using', 'Soru kelimesinden sonra {to} + yalın fiil: {how to use}.']],
         tr: 'Affedersiniz, bu makineyi nasıl kullanacağımı bilmiyorum.', neden: '“Nasıl ...-acağımı”: {how} + {to} + yalın fiil.', ipucu: ['“Kullanacağım” ileriye bakıyor.', '{how} + {to} + ...'] },
@@ -95,9 +95,9 @@
         tr: 'Mina kızgın görünüyor. Ne oldu?', neden: '{seem to be} + sıfat. Kısaca {seems angry} de olur.', ipucu: ['Emin değilsin, öyle görünüyor.', '{seems} + {to} + ...'] },
       { id: 'n7', tur: 'sec', durum: 'Bilet beş bin lira. Ece cüzdanına bakıp gülüyor.', cumle: 'I can’t afford ___ first class.',
         secenek: ['to fly', ['flying', '{afford} yanında {to} + yalın fiil: {to fly}.'], ['for flying', '{afford} araya {for} almaz: {to fly}.']],
-        tr: 'Birinci sınıfta uçmaya param yetmez.', neden: '{can’t afford} + {to} + yalın fiil.', ipucu: ['“-meye param yetmez”: iş yapılmadı, yapılmayacak.', '{afford} hangi ailede: {enjoy} mı, {decide} mı?'] },
+        tr: 'Birinci sınıfta uçmaya param yetmez.', neden: '“Param yetmiyor” derken henüz uçmadı. {afford} ileriye bakan bir iş ister, bu yüzden {to} gelir.', ipucu: ['“-meye param yetmez”: iş yapılmadı, yapılmayacak.', '{afford} hangi ailede: {enjoy} mı, {decide} mı?'] },
       { id: 'n8', tur: 'diz', durum: 'Küçük kuzenin üç aydır havuzda. Bugün kolluklarını çıkardı!', tr: 'Sonunda yüzmeyi öğrendi.', parca: ['She’s', 'finally', 'learned', 'to swim.'], sahte: ['swimming.', 'swim.'],
-        neden: '{learn} + {to} + yalın fiil. {learn how to swim} de olur.', ipucu: ['{learn}, {decide} ile aynı ailede.', '{learned} + {to} + ...'] }
+        neden: 'Üç ay uğraştı, sonunda bir beceri kazandı. {learn} arkasından {to} alır, {how to} da olur.', ipucu: ['{learn}, {decide} ile aynı ailede.', '{learned} + {to} + ...'] }
     ],
 
     orta: [

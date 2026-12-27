@@ -31,8 +31,8 @@
       genis: ['She never [listens|listen] to my advice.', 'Öğütlerimi hiç dinlemez.'], simdi: ['Shh! The baby [is listening|listen] to the rain.', 'Şşş! Bebek yağmuru dinliyor.'],
       gecmis: ['We [listened|listen] to the match on the radio.', 'Maçı radyodan dinledik.'], gelecek: ['I [will listen|listen] to it on the bus.', 'Onu otobüste dinlerim.'] } },
     { id: 'wrong', en: 'wrong', tr: 'yanlış; ters (giden)', tur: 'sıfat', sira: 575, bicim: 'wrong', not: '{w} okunmaz: “rong”. Neyin var? {What’s wrong?} Ters gitmek {go wrong}. Yanlış numara {wrong number}. Tersi {right}.', cumle: {
-      genis: ['This clock always [shows|show] the *wrong* time.', 'Bu saat hep başka bir zamanı gösterir.'], simdi: ['You [are wearing|wear] the *wrong* shoes for snow.', 'Kar için uygun ayakkabı giymemişsin.'],
-      gecmis: ['I [got|get] on the *wrong* bus.', 'Başka otobüse binmişim.'], gelecek: ['Nothing [will go|go] *wrong*, I promise.', 'Hiçbir şey ters gitmeyecek, söz.'] } },
+      genis: ['This clock always [shows|show] the *wrong* time.', 'Bu saat hep yanlış gösterir.'], simdi: ['You [are wearing|wear] the *wrong* shoes for snow.', 'Kar için yanlış ayakkabı giymişsin.'],
+      gecmis: ['I [got|get] on the *wrong* bus.', 'Yanlış otobüse binmişim.'], gelecek: ['Nothing [will go|go] *wrong*, I promise.', 'Hiçbir şey ters gitmeyecek, söz.'] } },
     { id: 'foot', en: 'foot', tr: 'ayak', tur: 'isim', sira: 576, bicim: 'foot, feet', not: 'Çoğulu {feet}. Bacak {leg}, ayak parmağı {toe}. Yürüyerek {on foot}. Uzunluk ölçüsü de {foot}: yaklaşık 30 santim.', cumle: {
       genis: ['My left *foot* [is|be] bigger than my right one.', 'Sol ayağım sağdan büyüktür.'], simdi: ['The cat [is sleeping|sleep] on my *foot*.', 'Kedi ayağımın üstünde uyuyor.'],
       gecmis: ['We [went|go] there on *foot*.', 'Oraya yürüyerek gittik.'], gelecek: ['That shoe [will hurt|hurt] your *foot*.', 'O ayakkabı ayağını acıtacak.'] } },

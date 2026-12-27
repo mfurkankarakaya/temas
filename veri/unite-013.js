@@ -105,10 +105,10 @@
         olcut: ['İlk cümlem {have/has} ile bir haber veriyor.', 'Ayrıntılar past simple.', 'Son cümlem şu anki durumu söylüyor.'], ornek: 'I’ve found a new job! A friend told me about it last week. I had an interview on Monday, and they called me this morning. I’m so happy!' },
       { id: 'o5', tur: 'sec', durum: 'Eski bir köprünün üstündesiniz.', diyalog: [['Sen', 'This bridge is four hundred years old.'], ['Nora', 'Wow! Who ___ it?']],
         secenek: ['built', ['has built', 'Köprü dört yüz yıllık. Yeni bir haber değil, tarihî bir bilgi.'], ['builds', 'Yalın biçim genel düzeni anlatır. Köprü bir kez yapıldı.']],
-        tr: 'Vay! Kim yapmış?', neden: 'Tarihte kalmış iş: {built}.', ipucu: ['Dört yüz yıl önce olan bir iş haber sayılır mı?'] },
+        tr: 'Vay! Kim yapmış?', neden: 'Köprü dört yüz yıl önce bitti, yeni bir haber değil. Tarihte kalmış iş past simple ister: {built}.', ipucu: ['Dört yüz yıl önce olan bir iş haber sayılır mı?'] },
       { id: 'o6', tur: 'yaz', zaman: 'gecmis', kok: 'go', durum: 'Mina az önce çıkmıştı, ama sesi yine odasından geliyor.', diyalog: [['Müdür', 'Is Mina in her office?'], ['Sen', 'Yes. She ___ out, but she’s back now.']], cevap: ['went'],
         tani: { 'has gone': '{has gone} dersen Mina hâlâ dışarıda demek olur. Döndüğüne göre: {went}.' },
-        tr: 'Evet. Çıkmıştı ama şimdi döndü.', neden: 'Sonuç değişti: {went}.', ipucu: ['Mina şu an nerede?'] },
+        tr: 'Evet. Çıkmıştı ama şimdi döndü.', neden: '{She has gone out} “şu an dışarıda” demek olurdu. Mina döndüğü için çıkış geçmişte kaldı: {went}.', ipucu: ['Mina şu an nerede?'] },
       { id: 'o7', tur: 'diz', durum: 'Bir saat aradın, sonunda koltuğun altından çıktı.', tr: 'Gözlüğümü kaybetmiştim ama buldum.', parca: ['I lost', 'my glasses,', 'but', 'I’ve', 'found', 'them.'], sahte: ['find'],
         neden: 'Kaybetme artık geçerli değil: {lost}. Bulma yeni ve sonucu elinde: {have found}.', ipucu: ['Şu an geçerli olan hangisi: kayıp olması mı, bulunmuş olması mı?'] }
     ],

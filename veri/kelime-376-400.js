@@ -59,7 +59,7 @@
       gecmis: ['He [ate|eat] the pizza in a *single* bite.', 'Pizzayı tek lokmada yedi.'], gelecek: ['We [will need|need] two *single* rooms.', 'Bize tek kişilik iki oda lazım olacak.'] } },
     { id: 'address', en: 'address', tr: 'adres', tur: 'isim', sira: 558, bicim: 'address, addresses', not: 'İki {d}, iki {s}. E-posta adresinde @ işareti {at}, nokta {dot} diye okunur: “ece at mail dot com”. Fiil olarak “hitap etmek, ele almak”.', cumle: {
       genis: ['The postman [knows|know] every *address* by heart.', 'Postacı her adresi ezbere bilir.'], simdi: ['The driver [is checking|check] the *address*.', 'Şoför adresi kontrol ediyor.'],
-      gecmis: ['I [wrote|write] the wrong *address* on the box.', 'Kutunun üstüne başka bir adres yazmışım.'], gelecek: ['She [will send|send] us her new *address*.', 'Bize yeni adresini gönderecek.'] } },
+      gecmis: ['I [wrote|write] the wrong *address* on the box.', 'Kutunun üstüne yanlış adres yazmışım.'], gelecek: ['She [will send|send] us her new *address*.', 'Bize yeni adresini gönderecek.'] } },
     { id: 'performance', en: 'performance', tr: 'gösteri; performans', tur: 'isim', sira: 559, bicim: 'performance, performances', not: 'Sahnedeki gösteri ya da birinin işi ne kadar iyi yaptığı. Fiili {perform}. İş yerindeki değerlendirme {performance review}.', cumle: {
       genis: ['The evening *performance* [begins|begin] at eight.', 'Akşam gösterisi sekizde başlar.'], simdi: ['The team’s *performance* [is getting|get] better.', 'Takımın performansı iyileşiyor.'],
       gecmis: ['The dog’s *performance* [surprised|surprise] everybody.', 'Köpeğin gösterisi herkesi şaşırttı.'], gelecek: ['The next *performance* [will be|be] on Friday.', 'Bir sonraki gösteri cuma günü olacak.'] } },

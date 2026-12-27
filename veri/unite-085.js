@@ -47,7 +47,7 @@
       kullanim: [
         { ad: 'some: biraz, birkaç', ac: 'Var ve az çok biliyorsun.', gunluk: [['There’s some soup in the pot.', 'Tencerede biraz çorba var.']], kariyer: [['I need some time to think.', 'Düşünmek için biraz zaman lazım.']] },
         { ad: 'any: hiç', ac: '{not, never, without, hardly} ile.', gunluk: [['I can’t find any clean socks.', 'Hiç temiz çorap bulamıyorum.'], ['He went out without saying anything.', 'Hiçbir şey demeden çıktı.']], kariyer: [['We’ve hardly had any problems.', 'Neredeyse hiç sorun yaşamadık.']] },
-        { ad: 'Soruda some', ac: 'İkram ve rica.', gunluk: [['Do you want some cake?', 'Pasta ister misin?']], kariyer: [['Could you give me some advice?', 'Bana biraz akıl verebilir misin?']] },
+        { ad: 'Soruda some', ac: 'İkram ederken ya da rica ederken “evet” beklersin; soru olsa da {some} kalır.', gunluk: [['Do you want some cake?', 'Pasta ister misin?']], kariyer: [['Could you give me some advice?', 'Bana biraz akıl verebilir misin?']] },
         { ad: 'any: hangisi olursa', ac: 'Seçim serbest, olumlu cümle.', gunluk: [['You can come any time.', 'Ne zaman istersen gel.']], kariyer: [['Any shop on this street sells it.', 'Bu sokaktaki hangi dükkâna gitsen satıyor.']] },
         { ad: 'somebody ... they', ac: 'Kişi belli değilse {they, their}.', gunluk: [['Somebody’s forgotten their umbrella.', 'Biri şemsiyesini unutmuş.']], kariyer: [['If anybody calls, tell them I’m out.', 'Arayan olursa dışarıda olduğumu söyle.']] }
       ],
@@ -81,7 +81,7 @@
         tr: 'Çay ister misin? Yeni demledim.', neden: 'İkramda soru bile olsa {some}: “evet” bekliyorsun.', ipucu: ['İkram ediyorsun, cevabı neredeyse biliyorsun.', 'Çay sayılır mı?'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'any', fiil: 'without / ? / help', durum: 'Beş yaşındaki kuzenin ayakkabı bağını kendi bağladı, yüzü ışıl ışıl.', cumle: 'Look! He’s done it ___!', cevap: ['without any help', 'without anybody’s help'],
         tani: { 'without some help': '{without} olumsuz bir anlam taşır: {without any help}.', 'without no help': 'Tek olumsuz yeter: {without any help}.', 'without help': 'Olur. “Hiç” vurgusuyla: {without any help}.', 'with any help': '“Yardımsız”: {without any help}.' },
-        tr: 'Bak! Hiç yardım almadan yaptı!', neden: '{without} yanında {any}: “hiç ... olmadan”.', ipucu: ['{without} cümleyi olumlu mu bırakır?', '“Hiç yardım olmadan”.'] },
+        tr: 'Bak! Hiç yardım almadan yaptı!', neden: '{without} zaten “-siz” diyor, olumsuzluk onda. Yanına {no} değil {any} gelir.', ipucu: ['{without} cümleyi olumlu mu bırakır?', '“Hiç yardım olmadan”.'] },
       { id: 'n7', tur: 'sec', durum: 'Sihirbaz desteyi yelpaze gibi açtı. Bütün salon sustu.', cumle: 'Take ___ card. It doesn’t matter which one.',
         secenek: ['any', ['some', 'Sihirbaz seçimi sana bırakıyor. Hangisi olursa: {any card}.'], ['many', '{card} tekil, {many} çoğul ister: {any card}.']],
         tr: 'Bir kart çek, hangisi olursa. Fark etmez.', neden: 'Olumlu cümlede {any} + tekil: “hangisi olursa”.', ipucu: ['{It doesn’t matter} sana ne söylüyor?', 'Belirli bir kart mı istiyor?'] },
@@ -92,7 +92,7 @@
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'kalip', kok: 'thing', fiil: 'say / ? + thing', durum: 'Annen kaşlarını çattı, vazo yerde. Sen kapıdasın, kardeşin koltuğun arkasında.', diyalog: [['Kardeşin', 'Did you tell her about the vase?'], ['Sen', 'No, I didn’t ___! She has eyes, you know.']], cevap: ['say anything'],
         tani: { 'say nothing': '{didn’t} zaten olumsuz: {say anything}.', 'say something': 'Olumsuz cümle: {say anything}.', 'said anything': '{didn’t} arkasında yalın fiil: {say anything}.', 'tell anything': '{tell} kime olduğunu ister: {tell her anything}. Burada {say anything}.' },
-        tr: 'Yok, hiçbir şey söylemedim! Kadının gözü var, biliyorsun.', neden: '{didn’t} + {anything}: tek olumsuz yeter.', ipucu: ['“Hiçbir şey”: cümlede olumsuz zaten var.'] },
+        tr: 'Yok, hiçbir şey söylemedim! Kadının gözü var, biliyorsun.', neden: 'Olumsuzluğu {didn’t} taşıdı. İkinci bir olumsuz kelime gerekmez, {nothing} yerine {anything} gelir.', ipucu: ['“Hiçbir şey”: cümlede olumsuz zaten var.'] },
       { id: 'o2', tur: 'sec', secenekTr: true, durum: 'İki arkadaş müzik zevkini konuşuyor.', diyalog: [['Nora', 'I like some music.'], ['Sam', 'I like any music.']],
         secenek: ['Sam ne çalsan dinler, Nora yalnızca bazılarını sever.', ['Nora ne çalsan dinler, Sam yalnızca bazılarını sever.', '{any}: hangisi olursa. Bunu söyleyen Sam.'], ['İkisi de müzik sevmez.', 'İki cümle de olumlu: {I like}.']],
         tr: 'Nora: Bazı müzikleri severim. Sam: Hangi müzik olursa severim.', neden: 'Olumlu cümlede {some} bazıları, {any} hangisi olursa.', ipucu: ['Hangisi seçiyor, hangisi her şeye razı?'] },

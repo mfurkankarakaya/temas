@@ -78,10 +78,10 @@
         tr: 'Resme başladı. Köpek artık mavi.', neden: '{take up} + uğraş: hobiye başlamak. Bırakmak {give up}.', ipucu: ['Yeni bir şey hayatında ayağa kalktı.', 'Ardından {-ing} de gelebilir.'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'set', fiil: 'set / up', durum: 'Ece ile Kerem mutfak masasında, önlerinde bir iş planı, bir tava.', cumle: 'They’re going to ___ a pancake shop.', cevap: ['set up'],
         tani: { 'set off': '{set off} yola çıkmak. Kurmak: {set up}.', 'set': 'Kurmak: {set up}.', 'setting up': '{going to} + yalın fiil: {set up}.', 'set on': 'Kurmak: {set up}.' },
-        tr: 'Bir pankek dükkânı kuracaklar.', neden: '{set up}: iş, şirket, sistem kurmak.', ipucu: ['Yoktan bir şey ayağa kaldırıyorlar.', '{set off} ile yola çıkılır, bununla dükkân açılır.'] },
+        tr: 'Bir pankek dükkânı kuracaklar.', neden: 'Ortada henüz dükkân yok, onu ayağa kaldıracaklar. Yeni bir iş ya da düzen kurmak {set up} ister.', ipucu: ['Yoktan bir şey ayağa kaldırıyorlar.', '{set off} ile yola çıkılır, bununla dükkân açılır.'] },
       { id: 'n7', tur: 'sec', durum: 'Küçük bir daire. Kapıyı açınca hemen piyanoya çarpıyorsun.', cumle: 'This piano takes ___ the whole room!',
         secenek: ['up', ['out', '{take out} dışarı çıkarmak. Yer kaplamak: {take up}.'], ['on', '{take on} üstlenmek. Yer kaplamak: {take up}.']],
-        tr: 'Bu piyano bütün odayı kaplıyor!', neden: '{take up}: yer ya da zaman kaplamak.', ipucu: ['Odanın tamamı dolu.', 'Hobiye başlarken de aynı ikili.'] },
+        tr: 'Bu piyano bütün odayı kaplıyor!', neden: 'Piyano odanın yerini alıyor, geriye boşluk bırakmıyor. Yer ya da zaman kaplamak {take up} ile söylenir.', ipucu: ['Odanın tamamı dolu.', 'Hobiye başlarken de aynı ikili.'] },
       { id: 'n8', tur: 'diz', durum: 'Mina çocukluk fotoğraflarını açtı. Hepsinde çay bahçeleri var.', tr: 'Beni Rize’de ninem büyüttü.', parca: ['I was', 'brought up', 'in Rize', 'by my grandmother.'], sahte: ['grown up', 'grew up'], alternatif: ['I was brought up by my grandmother in Rize.'],
         neden: '{bring up} büyütmek; edilgende {was brought up}. {grow up} nesne almaz.', ipucu: ['Onu büyüten biri var: edilgen.', '{was} üçüncü biçim ister.'] }
     ],
@@ -105,7 +105,7 @@
         tani: { 'gave up it': 'Zamir ortaya girer: {gave it up}.', 'give it up': '{last year}: {gave it up}.', 'gave it off': 'Bırakmak: {give up}.', 'gave it back': '{give back} geri vermek. Bırakmak: {give up}.' },
         tr: 'Hayır, geçen yıl bıraktım. Bu çorbadan.', neden: '{give up}: bir alışkanlığı bırakmak. {it} ortada.', ipucu: ['{take up} ifadesinin tersi. Zamirin yerini hatırla.'] },
       { id: 'o7', tur: 'diz', durum: 'Kerem yeni işinin ilk günü. Kravat, dosya, bir de büyük bir gülüş.', tr: 'Partiye yarım saat geç geldiler.', parca: ['They', 'turned up', 'half an hour', 'late.'], sahte: ['turned off', 'lately'],
-        neden: '{turn up late}: geç çıkagelmek.', ipucu: ['Geldiler: ikili fiil. {lately} “son zamanlarda” demek.'] }
+        neden: '“Çıkageldiler”: Beklenen kişi sonunda göründü. {turn up} varışı anlatır, {late} gecikmeyi ekler.', ipucu: ['Geldiler: ikili fiil. {lately} “son zamanlarda” demek.'] }
     ],
 
     zor: [

@@ -85,7 +85,7 @@
         tr: 'Eyvah! Mutfağın ışığını açık bırakmışım. Sen gider misin?', neden: '{leave something on}: açık bırakmak. Kapalı bırakmak {leave off}.', ipucu: ['Işık açık kalmış: {... on} cümlede hazır.', '{I’ve} üçüncü biçim ister.'] },
       { id: 'n7', tur: 'sec', durum: 'Gökyüzü simsiyah, saha göl gibi. Hakem düdüğünü cebine koydu.', cumle: 'They’ve called ___ the match because of the rain.',
         secenek: ['off', ['out', '{call out} seslenmek. İptal: {call off}.'], ['up', '{call up} telefon etmek. İptal: {call off}.']],
-        tr: 'Yağmur yüzünden maçı iptal ettiler.', neden: '{call off} = {cancel}: iptal etmek.', ipucu: ['Maç takvimden kopup düşüyor.', '{on} değil, onun tersi olan küçük kelime.'] },
+        tr: 'Yağmur yüzünden maçı iptal ettiler.', neden: 'Maç takvimden koparıldı, oynanmayacak. {put off} deseydi yalnızca ertelenmiş olurdu.', ipucu: ['Maç takvimden kopup düşüyor.', '{on} değil, onun tersi olan küçük kelime.'] },
       { id: 'n8', tur: 'diz', durum: 'Dedeni gara götürdünüz. Tren kalkmak üzere, mendil hazır.', tr: 'Onu uğurlamaya geldik.', parca: ['We’ve come', 'to see', 'him', 'off.'], sahte: ['out', 'to look'],
         neden: '{see somebody off}: uğurlamak. Kişi ortada.', ipucu: ['“Görmek” fiiliyle kurulan bir kalıp.', 'Tren uzaklaşacak: hangi küçük kelime?'] }
     ],

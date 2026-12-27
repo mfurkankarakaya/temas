@@ -105,9 +105,9 @@
         tr: 'Okula genelde kaçta varırsın?', neden: '{get to}: bir yere varmak. {arrive at} ile aynı iş.', ipucu: ['{get} hedefe ok çizer. {arrive} ise nokta koyar.'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'get', fiil: 'get / home', durum: 'Ece bütün gün gezdi, ayakkabılarını eline aldı. Kapıda babası var.', diyalog: [['Baba', 'When did you ___?'], ['Ece', 'Two minutes ago. Can I sleep now?']], cevap: ['get home'],
         tani: { 'get to home': '{home} önüne {to} almaz: {get home}.', 'get at home': 'Varış yalın: {get home}.', 'got home': '{did} geçmişi taşıyor, fiil yalın: {get home}.', 'arrive to home': '{home} önüne edat almaz: {arrive home}, burada {get home}.' },
-        tr: 'Eve ne zaman geldin?', neden: '{home} edatsız: {get home, arrive home, go home}.', ipucu: ['Eve varmak. Fiil {did} yüzünden yalın.'] },
+        tr: 'Eve ne zaman geldin?', neden: '“Eve vardın” derken “-e” eki {to} dedirtir. {home} yönü kendi içinde taşır, edat almaz.', ipucu: ['Eve varmak. Fiil {did} yüzünden yalın.'] },
       { id: 'o7', tur: 'diz', durum: 'Ali kahvesini gazeteye döktü. Kedi koşarak kaçıyor.', tr: 'Kedi kutudan atladı ve pencereye koştu.', parca: ['The cat jumped', 'out of', 'the box and ran', 'to the window.'], sahte: ['out from of', 'at'],
-        neden: 'Çıkış {out of}, hedef {to}.', ipucu: ['“-dan dışarı”: iki kelime. Hedef için ayrı bir edat.'] }
+        neden: 'Kedi önce kutudan çıktı, sonra pencereye yöneldi. Çıkışı {out of}, varılacak yeri {to} söyler.', ipucu: ['“-dan dışarı”: iki kelime. Hedef için ayrı bir edat.'] }
     ],
 
     zor: [

@@ -43,7 +43,7 @@
     { id: 'group', en: 'group', tr: 'grup', tur: 'isim', sira: 167, bicim: 'group, groups', not: '{a group of} + çoğul isim: {a group of tourists}.', cumle: {
       genis: ['Our walking *group* [meets|meet] on Sundays.', 'Yürüyüş grubumuz pazar günleri buluşur.'], simdi: ['A *group* of students [is waiting|wait] outside.', 'Dışarıda bir grup öğrenci bekliyor.'],
       gecmis: ['We [made|make] a *group* chat for the trip.', 'Gezi için bir grup sohbeti kurduk.'], gelecek: ['The guide [will take|take] the second *group* at ten.', 'Rehber ikinci grubu onda gezdirecek.'] } },
-    { id: 'case', en: 'case', tr: 'durum; dava; kılıf, kutu', tur: 'isim', sira: 168, bicim: 'case, cases', not: '{in case} “olur da” demektir: {Take an umbrella in case it rains.} Ünite 115’te açacağız.', cumle: {
+    { id: 'case', en: 'case', tr: 'durum; dava; kılıf, kutu', tur: 'isim', sira: 168, bicim: 'case, cases', not: '{in case} “olur da” demektir: {Take an umbrella in case it rains.} Ünite 114’te açacağız.', cumle: {
       genis: ['In most *cases*, the medicine [works|work] in an hour.', 'Çoğu durumda ilaç bir saatte etki eder.'], simdi: ['The police [are looking|look] at the *case* again.', 'Polis davaya yeniden bakıyor.'],
       gecmis: ['I [bought|buy] a new *case* for my phone.', 'Telefonuma yeni bir kılıf aldım.'], gelecek: ['In that *case*, I [will come|come] by train.', 'O durumda trenle gelirim.'] } },
     { id: 'woman', en: 'woman', tr: 'kadın', tur: 'isim', sira: 169, bicim: 'woman (tekil), women (çoğul)', not: 'Çoğulu {women}; yazıda yalnızca {a}, {e} olur, seste ilk hece değişir: /wimin/.', cumle: {

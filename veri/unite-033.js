@@ -42,7 +42,7 @@
         { ad: 'Tavsiye ve görüş', ac: '{I think} ile yumuşat. Olumsuzda {I don’t think you should ...}', gunluk: [['I think you should tell her the truth.', 'Bence ona gerçeği söylemelisin.'], ['I don’t think we should buy it.', 'Bence onu almamalıyız.']], kariyer: [['We should answer every email in one day.', 'Her e-postayı bir gün içinde cevaplamalıyız.']] },
         { ad: 'Bir şey ters', ac: 'Olması gereken ile olan uyuşmuyor.', gunluk: [['There should be two keys here. Where’s the other one?', 'Burada iki anahtar olmalı. Öteki nerede?']], kariyer: [['The total should be 90, not 900.', 'Toplam 900 değil, 90 olmalı.']] },
         { ad: 'Beklenti', ac: 'Büyük olasılıkla öyle olacak.', gunluk: [['We left early, so we should be there by noon.', 'Erken çıktık, öğleye orada oluruz.']], kariyer: [['It’s a simple form. It shouldn’t take long.', 'Basit bir form. Uzun sürmez.']] },
-        { ad: 'should have done: sitem ve pişmanlık', ac: 'Doğrusu buydu, olmadı.', gunluk: [['I should have listened to you.', 'Seni dinlemeliydim.'], ['You shouldn’t have told him.', 'Ona söylememeliydin.']], kariyer: [['We should have checked the date.', 'Tarihi kontrol etmeliydik.']] },
+        { ad: 'should have done: sitem ve pişmanlık', ac: 'Doğrusu buydu ama yapılmadı; iş işten geçti.', gunluk: [['I should have listened to you.', 'Seni dinlemeliydim.'], ['You shouldn’t have told him.', 'Ona söylememeliydin.']], kariyer: [['We should have checked the date.', 'Tarihi kontrol etmeliydik.']] },
         { ad: 'ought to', ac: '{should} ile aynı anlamda, ama daha seyrek. Duyunca tanı, kendin {should} de.', gunluk: [['You ought to see it. = You should see it.', 'Onu görmelisin.']], kariyer: [['We ought to tell the manager. = We should tell the manager.', 'Müdüre söylemeliyiz.']] }
       ],
       yazim: [
@@ -66,7 +66,7 @@
         neden: 'Tavsiye: {should} + yalın fiil, araya {to} girmez.', ipucu: ['{should} de {can} ve {must} gibi davranır. Yanına {to} alır mı?', '“Doktora görünmek” İngilizcede {see a doctor}.'] },
       { id: 'n3', tur: 'sec', durum: 'Deniz gözleri kapanarak direksiyona yürüyor.', cumle: 'You’re too tired. You ___ now.',
         secenek: ['shouldn’t drive', ['should drive', 'Çok yorgun. Tavsiyen araba kullanmaması.'], ['shouldn’t to drive', '{shouldn’t} yanında {to} olmaz.']],
-        tr: 'Çok yorgunsun. Şimdi araba kullanmamalısın.', neden: 'Olumsuz tavsiye: {shouldn’t} + yalın fiil.', ipucu: ['Yorgun biri araba kullanmalı mı?', '{shouldn’t} yanında fiil yalın.'] },
+        tr: 'Çok yorgunsun. Şimdi araba kullanmamalısın.', neden: 'Yasaklamıyor, onun iyiliği için uyarıyorsun. Tavsiyenin olumsuzu {shouldn’t}, yanındaki fiil yalın.', ipucu: ['Yorgun biri araba kullanmalı mı?', '{shouldn’t} yanında fiil yalın.'] },
       { id: 'n4', tur: 'yaz', zaman: 'kalip', kok: 'try', fiil: 'should / try', durum: 'Komşun yeni açılan pastanenin böreğini anlatıyorsun.', cumle: 'The pastries there are great. You ___ them.', cevap: ['should try', 'ought to try', 'must try', 'have to try'],
         tr: 'Oradaki börekler harika. Denemelisin.', neden: 'İçten bir tavsiye: {should try}. Coşkunu artırmak istersen {must try}.', ipucu: ['“Denemelisin” diyorsun, ama emir vermiyorsun.', 'Dostça tavsiye: {should} + yalın fiil.'] },
       { id: 'n5', tur: 'sec', durum: 'Kargo dün gelecekti, bugün de yok.', cumle: 'Where’s my parcel? It ___ here by now.',
@@ -101,7 +101,7 @@
         tani: { 'should not tell': 'Söylemiş bile. Geçmişteki sitem: {shouldn’t have told}.', 'should have told': 'Bu “söylemeliydin” olur. Mina tam tersini düşünüyor: {shouldn’t}.' },
         tr: 'Ona söylememeliydin!', neden: 'Oldu, olmamalıydı: {shouldn’t have} + üçüncü biçim.', ipucu: ['Olan oldu. {tell, told, ...}'] },
       { id: 'o7', tur: 'diz', durum: 'Arkadaşın pahalı bir kurs düşünüyor, sen pek emin değilsin.', tr: 'Bence bu kadar çok ödememelisin.', parca: ['I don’t', 'think', 'you', 'should', 'pay', 'so much.'], sahte: ['shouldn’t'],
-        neden: 'Olumsuzluk {think}’e geçer: {I don’t think you should}.', ipucu: ['Ünite 22’deki “sanmıyorum” düzeni burada da geçerli.'] }
+        neden: 'İngilizce olumsuzu öğüdün içine değil, düşüncenin başına koyar. Böyle söyleyince daha yumuşak duyulur.', ipucu: ['Ünite 22’deki “sanmıyorum” düzeni burada da geçerli.'] }
     ],
 
     zor: [

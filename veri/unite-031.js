@@ -44,7 +44,7 @@
         { ad: 'have to: durum böyle', ac: 'Yasa, iş düzeni, sağlık, saat. Senin görüşün değil.', gunluk: [['We have to change buses in the centre.', 'Merkezde otobüs değiştirmemiz gerekiyor.']], kariyer: [['Nurses have to work at night sometimes.', 'Hemşirelerin bazen gece çalışması gerekir.']] },
         { ad: 'must: bence şart', ac: 'Kendine söz verirken ya da içten önerirken.', gunluk: [['You must try this cake. It’s amazing!', 'Bu pastayı mutlaka denemelisin. Harika!'], ['I must call my aunt this weekend.', 'Bu hafta sonu teyzemi mutlaka aramalıyım.']], kariyer: [['We must talk about this before Friday.', 'Bunu cumadan önce mutlaka konuşmalıyız.']] },
         { ad: 'Yazılı kurallarda must', ac: 'Tabela, form ve yönergelerde.', gunluk: [['Dogs must be on a lead.', 'Köpekler tasmalı olmalıdır.']], kariyer: [['All visitors must sign in at the desk.', 'Bütün ziyaretçiler danışmada kayıt yaptırmalıdır.']] },
-        { ad: 'had to, will have to, might have to', ac: '{must}’ın giremediği yerler.', gunluk: [['The lift was broken, so we had to walk up.', 'Asansör bozuktu, yürüyerek çıkmamız gerekti.']], kariyer: [['We might have to hire more people.', 'Daha çok kişi işe almamız gerekebilir.']] },
+        { ad: 'had to, will have to, might have to', ac: '{must}’ın geçmişi ve geleceği yok; bu boşluğu {have to} doldurur.', gunluk: [['The lift was broken, so we had to walk up.', 'Asansör bozuktu, yürüyerek çıkmamız gerekti.']], kariyer: [['We might have to hire more people.', 'Daha çok kişi işe almamız gerekebilir.']] },
         { ad: 'don’t have to ile mustn’t', ac: 'Biri serbest bırakır, öteki yasaklar.', gunluk: [['You don’t have to eat it. There’s some soup, too.', 'Onu yemek zorunda değilsin. Çorba da var.'], ['You mustn’t eat it. It’s for the cat!', 'Onu sakın yeme. O kedinin!']], kariyer: [['You don’t have to wear a tie.', 'Kravat takmak zorunda değilsin.']] }
       ],
       yazim: [
@@ -73,7 +73,7 @@
         tr: 'Her gün altıda kalkmam gerekiyor.', neden: 'Koşulların dayattığı düzen: {have to} + yalın fiil.', ipucu: ['Kuralı sen mi koydun, otobüs saati mi?', '{have to} yanında fiil nasıl kalır?'] },
       { id: 'n5', tur: 'sec', durum: 'Yeni iş yerinde kıyafet kuralını soruyorsun.', cumle: '___ a uniform here?',
         secenek: ['Do we have to wear', ['Have we to wear', '{have to} sıradan bir fiil gibi davranır. Sorusunu {do} kurar.'], ['Do we must wear', '{must} yardımcı fiildir, {do} ile yan yana gelmez.']],
-        tr: 'Burada üniforma giymek zorunda mıyız?', neden: '{Do} + özne + {have to} + yalın fiil.', ipucu: ['{have to} soruda hangi yardımcıyı ister?', '{Do we ...} ile başla.'] },
+        tr: 'Burada üniforma giymek zorunda mıyız?', neden: 'Kuralı iş yeri koyuyor, sen soruyorsun. {have to} sıradan bir fiil gibidir, sorusunu {do} kurar.', ipucu: ['{have to} soruda hangi yardımcıyı ister?', '{Do we ...} ile başla.'] },
       { id: 'n6', tur: 'diz', durum: 'Arkadaşın taşınmana yardım etmek istiyor, ama işlerin bitti.', tr: 'Yarın gelmek zorunda değilsin.', parca: ['You', 'don’t', 'have to', 'come', 'tomorrow.'], sahte: ['mustn’t'],
         neden: 'Gerek kalmadı, ama yasak da değil: {don’t have to}.', ipucu: ['Gelmesi yasak mı, yalnızca gereksiz mi?', '{don’t} + {have to} + yalın fiil.'] },
       { id: 'n7', tur: 'yaz', zaman: 'kalip', kok: 'buy', fiil: 'will / have to / buy', durum: 'Telefonun suya düştü, tamirci başını salladı.', cumle: 'They can’t repair my phone. I ___ a new one.', cevap: ['will have to buy', 'am going to have to buy', 'have to buy'],
@@ -97,7 +97,7 @@
         olcut: ['{have to} ve {don’t have to} geçti.', 'Geçen hafta için {had to}.', 'Kendi görüşüm olan bir şeyi {must} ile söyledim.'], ornek: 'I’m a teacher, so I have to be at school at eight. I don’t have to wear a tie. Last week I had to stay until six for a meeting. I must drink less coffee!' },
       { id: 'o5', tur: 'sec', durum: 'Ece ile yeni müşteriyi ziyarete gideceksiniz.', diyalog: [['Ece', 'Is the meeting in their office?'], ['Sen', 'Yes, so we ___ to Ankara next week.']],
         secenek: ['will have to travel', ['will must travel', '{will} yanında {must} duramaz. Yerine {have to} gelir.'], ['had to travel', '{next week} gelecekte. {had to} geçmişi anlatır.']],
-        tr: 'Evet, bu yüzden gelecek hafta Ankara’ya gitmemiz gerekecek.', neden: '{next week} + zorunluluk: {will have to}.', ipucu: ['{next week} hangi yardımcıyı çağırıyor?'] },
+        tr: 'Evet, bu yüzden gelecek hafta Ankara’ya gitmemiz gerekecek.', neden: 'Zorunluluk haftaya geçerli. {must}’ın geleceği yoktur, bu yüzden {will have to} gelir.', ipucu: ['{next week} hangi yardımcıyı çağırıyor?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'pay', fiil: 'not / have to / pay', durum: 'Sam müze bileti için cüzdanını çıkarıyor. Bugün giriş ücretsiz.', diyalog: [['Sam', 'How much is it?'], ['Sen', 'It’s free today. We ___.']], cevap: ['don’t have to pay', 'don’t need to pay', 'needn’t pay', 'haven’t got to pay'],
         tani: { 'must not pay': 'Bu “sakın ödemeyelim, yasak” olurdu. Gerek yok: {don’t have to pay}.' },
         tr: 'Bugün ücretsiz. Ödememiz gerekmiyor.', neden: 'Gerek yok, yasak da değil: {don’t have to pay}.', ipucu: ['Ödemek yasak mı, gereksiz mi?'] },

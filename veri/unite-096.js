@@ -45,9 +45,9 @@
       ],
       kullanim: [
         { ad: 'of whom', ac: 'Kişilerin hepsi, çoğu, hiçbiri.', gunluk: [['He has five aunts, all of whom sing.', 'Beş teyzesi var, hepsi şarkı söyler.']], kariyer: [['We met ten people, two of whom got the job.', 'On kişiyle görüştük, ikisi işi aldı.']] },
-        { ad: 'of which', ac: 'Eşyalar, hayvanlar, fikirler.', gunluk: [['I’ve got six cups, none of which match.', 'Altı fincanım var, hiçbiri takım değil.']], kariyer: [['They made three offers, one of which was good.', 'Üç teklif yaptılar, biri iyiydi.']] },
+        { ad: 'of which', ac: 'İnsan değil de eşya, hayvan ya da fikirden bir kısmını ayırıyorsan {of which}; insanda {of whom}.', gunluk: [['I’ve got six cups, none of which match.', 'Altı fincanım var, hiçbiri takım değil.']], kariyer: [['They made three offers, one of which was good.', 'Üç teklif yaptılar, biri iyiydi.']] },
         { ad: 'which: ki bu', ac: 'Olayın bütününe bir yorum.', gunluk: [['She remembered my name, which was nice.', 'Adımı hatırladı, ki bu hoştu.'], ['The shop was shut, which was annoying.', 'Dükkân kapalıydı, bu da sinir bozucuydu.']], kariyer: [['He resigned, which surprised nobody.', 'İstifa etti, bu da kimseyi şaşırtmadı.']] },
-        { ad: 'which means', ac: 'Sonucunu söylerken.', gunluk: [['The bus has gone, which means we’re walking.', 'Otobüs gitti, yani yürüyoruz.']], kariyer: [['The client’s ill, which means no meeting.', 'Müşteri hasta, yani toplantı yok.']] },
+        { ad: 'which means', ac: '{which} burada tek bir ismi değil, söylediğin cümlenin tamamını işaret eder: “bu da demek ki”.', gunluk: [['The bus has gone, which means we’re walking.', 'Otobüs gitti, yani yürüyoruz.']], kariyer: [['The client’s ill, which means no meeting.', 'Müşteri hasta, yani toplantı yok.']] },
         { ad: 'Resmî yazı', ac: 'Dilekçede, sözleşmede. Sohbette değil.', gunluk: [['The letter to which you refer is lost.', 'Sözünü ettiğiniz mektup kayıp.']], kariyer: [['The room in which we met was cold.', 'Buluştuğumuz oda soğuktu.']] }
       ],
       yazim: [
@@ -80,7 +80,7 @@
         tr: 'Yine geç kaldın, ki bu beni şaşırtmıyor.', neden: '“Ki bu”: olayın tamamına yorum yapan {which}.', ipucu: ['Şaşırtmayan şey ne? Geç kalmasının kendisi.', '“Ki bu” için hangi köprü?'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'which', fiil: 'none / of / ?', durum: 'Mutfak dolabından altı fincan çıktı. Altı ayrı renk, altı ayrı boy.', cumle: 'I’ve got six cups, ___ match.', cevap: ['none of which'],
         tani: { 'none of them': 'Virgülle bağlarken köprü gerekir: {none of which}.', 'none of whom': 'Fincanlar kişi değil: {none of which}.', 'none of that': 'Edattan sonra {that} gelmez: {none of which}.', 'none which': 'Araya {of} girer: {none of which}.', 'no of which': '{of} önünde {none}: {none of which}.' },
-        tr: 'Altı fincanım var, hiçbiri takım değil.', neden: 'Eşya: {none of them} → {none of which}.', ipucu: ['{None of them match} cümlesini virgülle bağla.', 'Fincan eşya: {whom} mu, {which} mi?'] },
+        tr: 'Altı fincanım var, hiçbiri takım değil.', neden: 'Fincanların hiçbiri öbürüne uymuyor. İnsan değil eşya sayıyorsun, bu yüzden {them} yerini {which} alır.', ipucu: ['{None of them match} cümlesini virgülle bağla.', 'Fincan eşya: {whom} mu, {which} mi?'] },
       { id: 'n7', tur: 'sec', durum: 'Kapının önünde on çift ayakkabı, salonda tek boş sandalye yok.', cumle: 'I invited ten friends, ___ came.',
         secenek: ['all of whom', ['all of who', '{of} arkasında {whom} gelir: {all of whom}.'], ['all of them', 'Virgülle bağlarken köprü gerekir: {all of whom}.']],
         tr: 'On arkadaş çağırdım, hepsi geldi.', neden: 'Kişi + miktar + {of}: köprü hep {whom}.', ipucu: ['Arkadaşlar kişi. {of} arkasında hangi biçim?', 'İki cümleyi tek nefeste bağlıyorsun.'] },
@@ -102,7 +102,7 @@
         olcut: ['Bir {... of which}.', 'Bir {... of whom}.', 'En az iki kez bütün cümleye {which}.'], ornek: 'The hotel had ten rooms, two of which had doors. We got one without, which was interesting. The other guests, most of whom were dentists, sang every night. It rained for six days, which means I’ve read four books. On the last day the sun came out, which was very rude. I’d go again!' },
       { id: 'o5', tur: 'sec', durum: 'Düğün masası. Büyükannenin tabağı dolu, yüzü ekşi.', diyalog: [['Büyükanne', 'They have five sons.'], ['Sen', 'I know. Five sons, none of ___ can cook an egg.']],
         secenek: ['whom', ['who', '{of} arkasında {whom} gelir: {none of whom}.'], ['which', 'Kişiler için {whom}: {none of whom}.']],
-        tr: 'Biliyorum. Beş oğul, hiçbiri yumurta pişiremez.', neden: '{none of them} → {none of whom}: kişi + {of}.', ipucu: ['Oğullar kişi, önünde {of} var.'] },
+        tr: 'Biliyorum. Beş oğul, hiçbiri yumurta pişiremez.', neden: 'Söz oğullar, yani insanlar. {of} arkasında {who} değil {whom} gelir.', ipucu: ['Oğullar kişi, önünde {of} var.'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'mean', fiil: '? / mean', durum: 'Kapıcı elinde anahtar destesiyle geldi, bir tanesi kırılmış.', diyalog: [['Kapıcı', 'The key’s broken in the lock.'], ['Mina', 'So the door won’t open, ___ I can’t go to work. What a pity!']], cevap: ['which means', 'which means that'],
         tani: { 'what means': 'Bütün olayı gösteren köprü {which}: {which means}.', 'that means': 'Virgülden sonra köprü {which}: {which means}.', 'which mean': 'Bir olay, tekil: {which means}.', 'it means': 'Virgülle devam ederken köprü gerekir: {which means}.' },
         tr: 'Yani kapı açılmayacak, bu da işe gidemeyeceğim demek. Ne yazık!', neden: '{which means}: “bu da demek oluyor ki”.', ipucu: ['“Bu da demek ki”: köprü + tekil fiil.'] },

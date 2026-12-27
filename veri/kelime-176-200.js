@@ -27,7 +27,7 @@
     { id: 'stand', en: 'stand', tr: 'ayakta durmak; katlanmak', tur: 'fiil', sira: 309, bicim: 'stand / stands, standing, stood', not: '{stand up} ayağa kalkmak. {can’t stand} “katlanamamak”: {I can’t stand this noise.}', cumle: {
       genis: ['The statue [stands|stand] in front of the library.', 'Heykel kütüphanenin önünde durur.'], simdi: ['Someone [is standing|stand] at the door.', 'Kapıda biri duruyor.'],
       gecmis: ['We [stood|stand] in line for an hour.', 'Bir saat kuyrukta durduk.'], gelecek: ['I [will stand|stand] near the door.', 'Kapının yanında duracağım.'] } },
-    { id: 'whole', en: 'whole', tr: 'bütün, tüm', tur: 'sıfat', sira: 310, bicim: 'whole', not: 'Sırası sabit: {the whole day}. {all} ise başa gelir: {all the day, all day}. {w} okunmaz.', cumle: {
+    { id: 'whole', en: 'whole', tr: 'bütün, tüm', tur: 'sıfat', sira: 310, bicim: 'whole', not: 'Sırası sabit: {the whole day}. {all} ise başa gelir: {all day, all my life}. {w} okunmaz.', cumle: {
       genis: ['The *whole* town [comes|come] to this festival.', 'Bu festivale bütün kasaba gelir.'], simdi: ['He [is eating|eat] the *whole* cake!', 'Bütün pastayı yiyor!'],
       gecmis: ['I [spent|spend] the *whole* day in bed.', 'Bütün günü yatakta geçirdim.'], gelecek: ['The *whole* family [will be|be] there.', 'Bütün aile orada olacak.'] } },
     { id: 'rate', en: 'rate', tr: 'oran, hız; ücret', tur: 'isim', sira: 312, bicim: 'rate, rates', not: '{heart rate} nabız, {exchange rate} döviz kuru, {at this rate} “bu gidişle” demektir.', cumle: {

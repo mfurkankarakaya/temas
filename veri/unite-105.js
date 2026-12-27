@@ -44,8 +44,8 @@
         ['Zarf', 'Drive more slowly. Come earlier.', 'more + -ly / -er']
       ],
       kullanim: [
-        { ad: 'Seçim yaparken', ac: 'Alışveriş, menü, bilet.', gunluk: [['The red one’s nicer, but it’s more expensive.', 'Kırmızı daha hoş ama daha pahalı.']], kariyer: [['Flying is faster, but the train’s cheaper.', 'Uçak daha hızlı ama tren daha ucuz.']] },
-        { ad: 'Eskiyle şimdi', ac: 'Neler değişti?', gunluk: [['You look happier these days.', 'Bu günlerde daha mutlu görünüyorsun.']], kariyer: [['The new office is bigger than the old one.', 'Yeni ofis eskisinden büyük.']] },
+        { ad: 'Seçim yaparken', ac: 'İki seçeneği yan yana koyup tartarsın. Kısa sıfat {-er}, uzun sıfat {more} alır.', gunluk: [['The red one’s nicer, but it’s more expensive.', 'Kırmızı daha hoş ama daha pahalı.']], kariyer: [['Flying is faster, but the train’s cheaper.', 'Uçak daha hızlı ama tren daha ucuz.']] },
+        { ad: 'Eskiyle şimdi', ac: 'Karşılaştırdığın şey başka biri değil, aynı şeyin eski hâli.', gunluk: [['You look happier these days.', 'Bu günlerde daha mutlu görünüyorsun.']], kariyer: [['The new office is bigger than the old one.', 'Yeni ofis eskisinden büyük.']] },
         { ad: 'Umulandan farklı', ac: '{than I thought, than usual}.', gunluk: [['It was easier than I thought.', 'Sandığımdan kolaydı.']], kariyer: [['We’re busier than usual.', 'Her zamankinden yoğunuz.']] },
         { ad: 'Rica', ac: 'Biraz daha şöyle yapar mısın?', gunluk: [['Can you walk more slowly, please?', 'Daha yavaş yürüyebilir misin lütfen?']], kariyer: [['Could we meet earlier tomorrow?', 'Yarın daha erken buluşabilir miyiz?']] },
         { ad: 'İyi ve kötü', ac: '{better, worse}: {more} istemez.', gunluk: [['I feel better today, thanks.', 'Bugün daha iyiyim, sağ ol.']], kariyer: [['The traffic’s worse on Mondays.', 'Trafik pazartesileri daha kötü.']] }
@@ -97,7 +97,7 @@
         tr: 'Ali: İlk daire daha büyük ama daha gürültülü. Nora: İkincisi daha küçük ama daha hoş.', neden: '{bigger, noisier, smaller, nicer}: dördü de kısa, dördü de kuyruklu.', ipucu: ['{first} ve {second} kimin cümlesinde, hangi sıfatlarla?'] },
       { id: 'o3', tur: 'yaz', zaman: 'kalip', kok: 'far', fiil: 'far / than', durum: 'Bir saattir yürüyorsunuz. Harita “on dakika” demişti.', diyalog: [['Mina', 'Are you sure it’s near?'], ['Sen', 'It’s a bit ___ I thought.']], cevap: ['further than', 'farther than'],
         tani: { 'more far than': '{far} asi: {further than}.', 'farer than': '{far} asi: {further than}.', 'further then': 'Karşılaştırmanın kelimesi {than}: {further than}.', 'further from': '“Sandığım-dan” için {than}: {further than}.', further: '“Sandığımdan” için {than} de gerekir.' },
-        tr: 'Sandığımdan biraz uzakmış.', neden: '{far → further} (ya da {farther}) + {than}.', ipucu: ['{far} asi üçlüden biri. “-den” için {than}.'] },
+        tr: 'Sandığımdan biraz uzakmış.', neden: 'Sandığından daha uzak çıktı. {far} düzensizdir: {farer} olmaz, {further} ya da {farther} olur.', ipucu: ['{far} asi üçlüden biri. “-den” için {than}.'] },
       { id: 'o4', tur: 'uret', enAz: 5, durum: 'Nora köpek mi kedi mi alacak, karar veremiyor. İkisini karşılaştır ve bir taraf tut.', diyalog: [['Nora', 'I can’t decide. What do you think?'], ['Sen', '...']],
         olcut: ['En az iki {-er}, iki {more}.', 'Bir {better} ya da {worse}.', 'En az iki {than}.'], ornek: 'Cats are cheaper than dogs, and they’re quieter. But dogs are more friendly. A dog’s happier to see you than your own family. Cats are more independent. That’s a nicer word for rude. Dogs need more exercise, so you’ll get up earlier. If you like your bed, a cat’s better. If you like people, get a dog. If you like money, get a plant.' },
       { id: 'o5', tur: 'sec', durum: 'Kerem yeni telefonuyla övünüyor. Eskisi masanın öbür ucunda, sessiz.', diyalog: [['Kerem', 'It’s got a better camera.'], ['Ece', 'But your old one was ___. It lived through the washing machine.']],
@@ -105,7 +105,7 @@
         tr: 'Ama eskisi daha sağlamdı. Çamaşır makinesinden sağ çıktı.', neden: '{strong} tek hece, kuyruğunu kendi takar: {stronger}.', ipucu: ['{strong} kaç hece?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'early', fiil: 'leave / early', durum: 'Uçak dokuzda, trafik felç. Taksideki saat dokuza on var.', diyalog: [['Sam', 'We’re going to miss it.'], ['Sen', 'I told you! We should have ___!']], cevap: ['left earlier'],
         tani: { 'leave earlier': '{should have} + üçüncü biçim: {left earlier}.', 'left more early': '{-y} ile biten {-ier} olur: {left earlier}.', 'left more earlier': 'Bir işaret yeter: {left earlier}.', 'left early': 'Çıktığınızdan “daha” erken: {left earlier}.', 'left earlyer': '{y} → {i}: {left earlier}.' },
-        tr: 'Sana söyledim! Daha erken çıkmalıydık!', neden: '{early → earlier}. {should have} + {left}.', ipucu: ['“Çıkmalıydık”: üçüncü biçim. “Daha erken”: {y} harfine dikkat.'] },
+        tr: 'Sana söyledim! Daha erken çıkmalıydık!', neden: 'Pişmansınız: Daha erken çıkmalıydınız. {early} sonundaki {y}, {-er} gelince {i} olur.', ipucu: ['“Çıkmalıydık”: üçüncü biçim. “Daha erken”: {y} harfine dikkat.'] },
       { id: 'o7', tur: 'diz', durum: 'Nine torununa bakıp içini çekiyor.', tr: 'Bu, göründüğünden daha zor.', parca: ['This is', 'harder', 'than', 'it looks.'], sahte: ['more', 'then'],
         neden: '{hard → harder}. {than} arkasında cümle de gelir: {than it looks}.', ipucu: ['Tek hece: kuyruk. {than} mı, {then} mi?'] }
     ],

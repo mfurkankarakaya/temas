@@ -75,7 +75,7 @@
         tani: { despite: 'Arkada tam cümle var ({he’s got}): {although}.', 'in spite of': 'Arkada tam cümle var: {although}.', even: '{even} tek başına bağlamaz: {even though}.', because: 'Kendi yatağı seninkinde uyumasının nedeni değil. Zıtlık: {although}.', 'even if': 'Kesin olan bir şey: {even though}.' },
         tr: 'Kendi yatağı olduğu hâlde benim yatağımda uyuyor.', neden: 'Arkada özne ve fiil var: {although}, {though}, {even though}, üçü de olur.', ipucu: ['{he’s got} bir cümle: özne ve fiil var.', '“-dığı hâlde” için üç kelime de olur.'] },
       { id: 'n4', tur: 'diz', durum: 'Kapı çaldı. Ali eşikte, bisikleti yan yatmış, saçından sular akıyor.', tr: 'Fırtınaya rağmen geldi.', parca: ['He came', 'despite', 'the storm.'], sahte: ['of', 'although'],
-        neden: '{despite} + isim. Yanında {of} yok.', ipucu: ['Arkada yalnızca bir isim var.', '{of} bu kelimenin yanında durmaz.'] },
+        neden: 'Fırtına onu durdurmadı. {despite} arkasına isim alır, {of} almaz; {of} isteyen {in spite}.', ipucu: ['Arkada yalnızca bir isim var.', '{of} bu kelimenin yanında durmaz.'] },
       { id: 'n5', tur: 'sec', durum: 'Sam üç kere düştü, dizleri kanıyor, yüzü gülüyor.', cumle: '___ falling three times, he won the race!',
         secenek: ['Despite', ['Despite of', '{despite} tek başına yeter. {of} yalnızca {in spite of} içinde.'], ['In spite', '{of} düşmüş: {In spite of}. Tek kelimelik kardeşi {Despite}.']],
         tr: 'Üç kere düşmesine rağmen yarışı kazandı!', neden: '{despite} + {-ing}: “-mesine rağmen”.', ipucu: ['“Düş-mesine rağmen”: ardından {-ing} geliyor.', 'Hangisi {of} istemeden tek başına durur?'] },
@@ -106,7 +106,7 @@
         tr: 'Bitirdim, hiç antrenman yapmadığım hâlde!', neden: 'Gerçek ve inanılmaz: {even though} + tam cümle.', ipucu: ['{I hadn’t trained}: özne ve fiil var.'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'have', fiil: 'not / have / money', durum: 'Mina’nın cebinde yalnızca bir düğme var ama gülümsüyor.', diyalog: [['Sam', 'She looks happy!'], ['Sen', 'She always does, in spite of ___.']], cevap: ['not having any money', 'not having money', 'having no money'],
         tani: { 'not have money': 'Edat arkasında {-ing}: {not having any money}.', 'she has no money': '{in spite of} arkasında cümle duramaz: {having no money}.', 'does not have money': 'Özne yok, {-ing} ister: {not having any money}.', 'no having money': 'Olumsuzu {not} + {-ing}: {not having any money}.' },
-        tr: 'Parası olmamasına rağmen hep öyledir.', neden: 'Olumsuz {-ing}: {not having}. {having no money} da olur.', ipucu: ['“Olmama-sına rağmen”: {not} + {-ing}.'] },
+        tr: 'Parası olmamasına rağmen hep öyledir.', neden: 'Parası yok ama mutlu. {in spite of} arkasından iş {-ing} ile gelir, olumsuzu {not} ile başlar.', ipucu: ['“Olmama-sına rağmen”: {not} + {-ing}.'] },
       { id: 'o7', tur: 'diz', durum: 'Kitap kulübünde sıra sende. Beş yüz sayfalık romanı bitirdin.', tr: 'Uzun olduğu hâlde çok beğendim.', parca: ['Even though', 'it was long,', 'I liked it', 'a lot.'], sahte: ['Despite', 'but'], alternatif: ['I liked it a lot even though it was long.'],
         neden: '{it was long} bir cümle: {even though}. İkinci köprüye gerek yok.', ipucu: ['{it was}: özne ve fiil. Hangi takım?'] }
     ],

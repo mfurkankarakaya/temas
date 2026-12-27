@@ -40,7 +40,7 @@
       ],
       kullanim: [
         { ad: 'Öyle olsaydı', ac: 'Gerçeği tersine çevir: iki yarı da olmadı.', gunluk: [['If you’d told me, I’d have cooked more.', 'Söyleseydin daha çok pişirirdim.'], ['We’d have got lost if Ece hadn’t been with us.', 'Ece yanımızda olmasaydı kaybolurduk.']], kariyer: [['If we’d started earlier, we’d have finished on Friday.', 'Daha erken başlasaydık cuma günü bitirirdik.']] },
-        { ad: 'Keşke ...-seydim', ac: 'Geçmişe pişmanlık.', gunluk: [['I wish I’d brought my camera.', 'Keşke fotoğraf makinemi getirseydim.'], ['I wish I hadn’t eaten the last piece.', 'Keşke son dilimi yemeseydim.']], kariyer: [['I wish we’d asked more questions.', 'Keşke daha çok soru sorsaydık.']] },
+        { ad: 'Keşke ...-seydim', ac: 'Olmuş bitmiş bir şeye üzülüyorsun; artık değiştiremezsin.', gunluk: [['I wish I’d brought my camera.', 'Keşke fotoğraf makinemi getirseydim.'], ['I wish I hadn’t eaten the last piece.', 'Keşke son dilimi yemeseydim.']], kariyer: [['I wish we’d asked more questions.', 'Keşke daha çok soru sorsaydık.']] },
         { ad: 'could have, might have', ac: 'Yapabilirdik ya da belki yapardık.', gunluk: [['If it hadn’t been so late, we could have watched another film.', 'Bu kadar geç olmasaydı bir film daha izleyebilirdik.']], kariyer: [['If I’d applied, I might have got the job.', 'Başvursaydım belki işi alırdım.']] },
         { ad: 'Dünün sonucu bugün', ac: '{if} yarısı geçmişte, ana yarı şimdide.', gunluk: [['If I’d worn a hat, my face wouldn’t be red now.', 'Şapka taksaydım yüzüm şimdi kırmızı olmazdı.']], kariyer: [['If she hadn’t moved, she’d still be our manager.', 'Taşınmasaydı hâlâ müdürümüz olurdu.']] },
         { ad: 'glad ile wish', ac: '{I’m glad I saw it} (gördüm), {I wish I’d seen it} (görmedim).', gunluk: [['I’m glad I came. / I wish I’d come.', 'İyi ki geldim. / Keşke gelseydim.']], kariyer: [['I’m glad we met them. / I wish we’d met them.', 'İyi ki onlarla tanıştık. / Keşke onlarla tanışsaydık.']] }
@@ -69,7 +69,7 @@
         tr: 'Siteye baksaydık gitmezdik.', neden: 'Bakmadınız, gittiniz: {if we had checked}.', ipucu: ['Ana yarıda {wouldn’t have} var. {if} yarısı hangi adımda?', '{had} + üçüncü biçim.'] },
       { id: 'n4', tur: 'yaz', zaman: 'kalip', kok: 'bring', fiil: 'had / bring', durum: 'Akşam serinledi, ceketin evde.', cumle: 'It’s freezing! I wish I ___ my jacket.', cevap: ['had brought'],
         tani: { brought: '{wish} geçmişe bakarken {had} ister: {had brought}.', 'would have brought': '{wish} yanında {would have} değil {had brought} gelir.', 'have brought': '{have} değil {had}: gerçeğin tersini geçmişte kuruyorsun.' },
-        tr: 'Buz gibi! Keşke ceketimi getirseydim.', neden: 'Getirmedin: {I wish I had} + üçüncü biçim.', ipucu: ['“Getirseydim”: geçmişe pişmanlık.', '{had} + {bring} fiilinin üçüncü biçimi.'] },
+        tr: 'Buz gibi! Keşke ceketimi getirseydim.', neden: 'Ceket evde kaldı, dünü değiştiremezsin. Geçmişe pişmanlıkta {I wish} arkasına {had} + üçüncü biçim gelir.', ipucu: ['“Getirseydim”: geçmişe pişmanlık.', '{had} + {bring} fiilinin üçüncü biçimi.'] },
       { id: 'n5', tur: 'sec', durum: 'Navigasyon sizi kurtardı.', cumle: 'If we hadn’t had a phone, we ___ lost.',
         secenek: ['would have got', ['would get', '{if} yarısı geçmişte. Ana yarı da {would have} + üçüncü biçim ister.'], ['had got', '{had} {if} yarısının parçası. Ana yarıda {would have} gelir.']],
         tr: 'Telefonumuz olmasaydı kaybolurduk.', neden: 'Telefon vardı, kaybolmadınız: {would have got}.', ipucu: ['Ana yarı “olurdu” kısmı.', '{would} + {have} + üçüncü biçim.'] },
@@ -89,7 +89,7 @@
         tr: 'Eyvah! Bilseydim başka bir şey yapardım.', neden: 'Bilmiyordun, yaptın: {if I had known}.', ipucu: ['“Bilsem” değil, “bilseydim”.'] },
       { id: 'o2', tur: 'yaz', zaman: 'kalip', kok: 'do', fiil: 'you / would / have / do', durum: 'Kerem çantasını trende bulan kadını anlatıyor.', diyalog: [['Kerem', 'A woman found my bag and called me.'], ['Sen', 'How lucky! What ___ if she hadn’t called?']], cevap: ['would you have done'],
         tani: { 'would you do': 'Kadın aradı, olay kapandı. Geçmişteki hayal: {would you have done}.', 'had you done': 'Ana yarıda {would have} gerekir: {would you have done}.' },
-        tr: 'Ne şans! Aramasaydı ne yapardın?', neden: '{if she hadn’t called} + {would you have done}.', ipucu: ['Soruda {would} öne geçer, {have} yerinde kalır.'] },
+        tr: 'Ne şans! Aramasaydı ne yapardın?', neden: 'Kadın aradı, çanta bulundu; sen tersini hayal ediyorsun. Geçmişin hayalinde ana yarı {would have} ister.', ipucu: ['Soruda {would} öne geçer, {have} yerinde kalır.'] },
       { id: 'o3', tur: 'sec', secenekTr: true, durum: 'Konser dün akşamdı. İki arkadaş bu sabah konuşuyor.', diyalog: [['Kerem', 'I’m glad I went.'], ['Mina', 'I wish I’d gone.']],
         secenek: ['Kerem gitti, Mina gitmedi.', ['İkisi de gitti.', '{I wish I’d gone} gerçeğin tersini söyler: Mina gitmedi ve pişman.'], ['Mina gitti, Kerem gitmedi.', '{I’m glad I went} gerçeği olduğu gibi söyler: Kerem gitti.']],
         tr: 'Kerem: İyi ki gittim. Mina: Keşke gitseydim.', neden: '{glad} + olan, {wish} + {had} + olmayan.', ipucu: ['Hangisi pişman?'] },
@@ -100,7 +100,7 @@
         tr: 'Hayır. Onları geçen hafta kaydetseydik şimdi bu sorunumuz olmazdı.', neden: 'Neden geçmişte ({had saved}), sonuç şimdi ({wouldn’t have this problem}).', ipucu: ['{last week} hangi adımı çağırıyor?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'say', fiil: 'had / not / say', durum: 'Sam bir şakasıyla Mina’yı üzdü, pişman.', diyalog: [['Sam', 'Mina is still angry. I wish I ___ that.'], ['Sen', 'Call her and say sorry.']], cevap: ['hadn’t said'],
         tani: { 'did not say': 'Söyledi bile. Geçmişe pişmanlık {had} ister: {hadn’t said}.', 'would not have said': '{wish} yanında {would have} değil {had}: {hadn’t said}.', 'had said': 'Bu “keşke söyleseydim” olur. Sam söylemiş ve pişman: {hadn’t said}.' },
-        tr: 'Mina hâlâ kızgın. Keşke onu söylemeseydim.', neden: 'Söyledi: tersi {hadn’t said}.', ipucu: ['Söylemiş mi, söylememiş mi? Keşke tersi olurdu.'] },
+        tr: 'Mina hâlâ kızgın. Keşke onu söylemeseydim.', neden: 'Gerçekte söyledi ve pişman. {I wish} geçmişi tersine çevirir: söyledi → {hadn’t said}.', ipucu: ['Söylemiş mi, söylememiş mi? Keşke tersi olurdu.'] },
       { id: 'o7', tur: 'diz', durum: 'Kütüphaneci son kopyayı az önce vermiş.', tr: 'Beş dakika önce gelseydin onu alabilirdin.', parca: ['If', 'you’d come', 'five minutes earlier,', 'you', 'could', 'have', 'had it.'], sahte: ['can'],
         neden: '{could have} + üçüncü biçim: “alabilirdin”. {had it}: ona sahip olurdun.', ipucu: ['“Alabilirdin”: {can}’in geçmişteki hayali {could have}.'] }
     ],

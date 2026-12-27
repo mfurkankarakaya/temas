@@ -66,7 +66,7 @@
     normal: [
       { id: 'n1', tur: 'sec', secenekTr: true, durum: 'Ali’nin elinde senin telefonun var, yüzü kıpkırmızı. Ne diyor?', dinle: 'Sorry! I took it by mistake.',
         secenek: ['Yanlışlıkla aldım.', ['Bir hata bulduğum için aldım.', 'Hata bulmak {find a mistake} olurdu. {by mistake}: istemeden.'], ['Bilerek, şaka olsun diye aldım.', 'Bilerek {on purpose}. {by mistake} tam tersi.']],
-        tr: 'Kusura bakma, yanlışlıkla aldım.', neden: '{by mistake}: istemeden, karıştırarak.', ipucu: ['{Sorry} dedi: ne için özür diliyor?', 'Tersi {on purpose}.'] },
+        tr: 'Kusura bakma, yanlışlıkla aldım.', neden: '{by mistake} “istemeden, karıştırarak” demek. Ali telefonu çalmadı, kendisininki sandı.', ipucu: ['{Sorry} dedi: ne için özür diliyor?', 'Tersi {on purpose}.'] },
       { id: 'n2', tur: 'sec', durum: 'Nora yola çıkıyor, elinde bilet yok, sırtında çanta var.', cumle: 'It’s a long way. Are you going ___ train or bus?',
         secenek: ['by', ['with', '“Trenle”deki “-le” {with} değil. Ulaşım yöntemi {by}.'], ['in', 'Belli bir tren değil, yöntem: {by train}.']],
         tr: 'Yol uzun. Trenle mi gidiyorsun, otobüsle mi?', neden: 'Ulaşım yöntemi: {by} + yalın isim, {the} yok.', ipucu: ['İsmin önünde {a} ya da {the} var mı?', 'Yöntem kelimesi iki harfli.'] },
@@ -85,7 +85,7 @@
         secenek: ['with', ['by', '{by} dersen kapıyı toka kendi açmış olur! Alet: {with}.'], ['from', '{from} bir çıkış noktası söyler. Elindeki alet: {with}.']],
         tr: 'Kapıyı bir saç tokasıyla açtı!', neden: 'Elinde tuttuğun alet: {with a key, with a knife}.', ipucu: ['Tokayı kim tutuyor?', 'Yöntem değil, elindeki somut şey.'] },
       { id: 'n8', tur: 'diz', durum: 'Haber sunucusu grafiği gösteriyor. Ok yukarı bakıyor.', tr: 'Biletler yüzde yirmi pahalandı.', parca: ['Ticket prices', 'went up', 'by', 'twenty per cent.'], sahte: ['with', 'for'],
-        neden: 'Artışın miktarı: {by}.', ipucu: ['Ne kadar arttığını söyleyen kelime.', 'Oku çizen fiil önce, miktar sonra.'] }
+        neden: '{by} iki değer arasındaki farkı söyler: ne kadar arttı? {to} ise vardığı yeri söylerdi.', ipucu: ['Ne kadar arttığını söyleyen kelime.', 'Oku çizen fiil önce, miktar sonra.'] }
     ],
 
     orta: [

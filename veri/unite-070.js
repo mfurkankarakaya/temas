@@ -36,7 +36,7 @@
       sonuc: '{a} görünce gözüne **tek bir şey** gelsin: bir tel, bir gazete, bir oda, bir lamba. Yalınsa **malzeme ya da bütün**: saç, kâğıt, yer, ışık.'
     },
     ogren: {
-      sezdir: 'Garsonu çağırdın: {Excuse me, there’s hair in my soup!} Garson bembeyaz oldu. Sen bir tel demek istedin, o bir peruk hayal etti. Kurtaran iki harf vardı: {a hair}. İngilizcede bazı isimler {a} ile bambaşka bir şeye dönüşür.',
+      sezdir: 'Garsonu çağırdın: {Excuse me, there’s hair in my soup!} Garson bembeyaz oldu. Sen bir tel demek istedin, o bir peruk hayal etti. Seni kurtaracak tek bir harf vardı: {a hair}. İngilizcede bazı isimler {a} ile bambaşka bir şeye dönüşür.',
       mantik: [
         'Bir grup isim iki türlü kullanılır. {a paper} gazete, {paper} kâğıt; {a room} oda, {room} boş yer; {an experience} başından geçen olay, {experience} deneyim; {three times} üç kez, {time} vakit. Kafede {a coffee, two teas} da olur: bir fincanı kastediyorsun.',
         'Bir grup isim ise Türkçede sayılır, İngilizcede **hiç sayılmaz**: {advice, information, news, furniture, luggage, traffic, weather, work, progress, bread, luck}. {a} almaz, {-s} almaz, fiili tekildir: {The news is good.} Saymak istersen {a piece of advice}. {a job} sayılır, {work} sayılmaz.'
@@ -81,13 +81,13 @@
       { id: 'n4', tur: 'diz', durum: 'Telefon kapandı. Ali yüzünde kocaman bir gülümsemeyle döndü.', tr: 'Haberler çok iyi!', parca: ['The', 'news', 'is', 'very good!'], sahte: ['are', 'new'],
         neden: '{news} tekildir. Sondaki {s} çoğul eki değil.', ipucu: ['“Haberler” çoğul ama {news}?', 'Fiil tekil gelir.'] },
       { id: 'n5', tur: 'sec', durum: 'Havaalanı, valiz bandının önü. Deniz’in altı valizi var.', cumle: 'Is all this ___ yours?',
-        secenek: ['luggage', ['luggages', '{luggage} {-s} almaz.'], ['suitcase', '{all this} bir bütün ister. Sayılan olsaydı {all these suitcases} gelirdi.']],
+        secenek: ['luggage', ['luggages', '{luggage} İngilizcede sayılmaz, çoğul {-s} almaz. Parçaları {bags} ile sayarsın.'], ['suitcase', '{all this} bir bütün ister. Sayılan olsaydı {all these suitcases} gelirdi.']],
         tr: 'Bütün bu bagaj senin mi?', neden: '{luggage} valizlerin toplamı. {this} ve {is} ile, tekil gibi davranır.', ipucu: ['{this} ve {Is}: tekil bir şey bekliyor.', 'Bagaj bir takım olarak düşünülür.'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'work', fiil: 'a lot of / work', durum: 'Arkadaşın akşam için arıyor. Masan kâğıt içinde.', cumle: 'Sorry, I can’t. I’ve got ___ to do.', cevap: ['a lot of work', 'lots of work', 'too much work', 'so much work', 'some work'],
         tani: { 'a lot of works': '{work} {-s} almaz: {a lot of work}.', 'a work': '{work} sayılmaz: {a lot of work}.', 'many works': '{works} sanat eserleri demek! {a lot of work}.', 'much work': 'Olumlu cümlede {a lot of work} daha doğal.' },
         tr: 'Kusura bakma, gelemem. Yapacak çok işim var.', neden: '{work} “iş, uğraş” anlamında sayılmaz. {a lot of} ikisiyle de gelir.', ipucu: ['“İşlerim var” derken {-s} gelir mi?', '{a lot of} + yalın isim.'] },
       { id: 'n7', tur: 'sec', durum: 'Mina dağdan döndü, yanakları güneşten kızarmış, ama yağmurluğu ıslak.', cumle: 'We had ___, but it was fun.',
-        secenek: ['terrible weather', ['a terrible weather', '{weather} sıfat alsa da {a} almaz.'], ['terrible weathers', '{weather} {-s} almaz.']],
+        secenek: ['terrible weather', ['a terrible weather', '{weather} sıfat alsa da {a} almaz.'], ['terrible weathers', '{weather} sayılmaz. “Berbat havalar” Türkçede olur, İngilizcede tekil kalır.']],
         tr: 'Hava berbattı ama eğlenceliydi.', neden: 'Sıfat gelince {a} eklemek akla yatar ama {weather} hiç sayılmaz.', ipucu: ['{a terrible day} olur. Peki {weather}?', 'Sayılmayan isim sıfatla da değişmez.'] },
       { id: 'n8', tur: 'diz', durum: 'İş görüşmesinin ilk sorusu. Karşındaki gülümsüyor.', tr: 'Bu işte deneyiminiz var mı?', parca: ['Do you', 'have', 'any experience', 'in this job?'], sahte: ['an experience', 'experiences'],
         neden: 'Yılların bilgisi sayılmaz: {experience}. Tek bir olay {an experience} olurdu.', ipucu: ['Başından geçen bir olayı mı soruyor, bilgini mi?', '{any} + yalın isim.'] }

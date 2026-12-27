@@ -48,8 +48,8 @@
         ['Başına', 'three times a day', 'sayı + a / an + ölçü']
       ],
       kullanim: [
-        { ad: 'Önce a, sonra the', ac: 'Hikâyenin iki adımı.', gunluk: [['A boy gave me a ticket. The ticket was wet.', 'Bir çocuk bana bir bilet verdi. Bilet ıslaktı.']], kariyer: [['We had an idea. The idea was terrible.', 'Bir fikrimiz vardı. Fikir berbattı.']] },
-        { ad: 'Odadaki şeyler', ac: 'Hangisi olduğu ortada.', gunluk: [['The kitchen’s on the left.', 'Mutfak solda.'], ['Don’t put your feet on the table!', 'Ayaklarını masaya koyma!']], kariyer: [['Who’s got the key?', 'Anahtar kimde?']] },
+        { ad: 'Önce a, sonra the', ac: 'İlk kez duyulan şey {a} ile girer. Artık tanındığı için ikincide {the} alır.', gunluk: [['A boy gave me a ticket. The ticket was wet.', 'Bir çocuk bana bir bilet verdi. Bilet ıslaktı.']], kariyer: [['We had an idea. The idea was terrible.', 'Bir fikrimiz vardı. Fikir berbattı.']] },
+        { ad: 'Odadaki şeyler', ac: 'Evde tek mutfak, önünüzde tek masa var. Hangisi olduğu ortadaysa {the}.', gunluk: [['The kitchen’s on the left.', 'Mutfak solda.'], ['Don’t put your feet on the table!', 'Ayaklarını masaya koyma!']], kariyer: [['Who’s got the key?', 'Anahtar kimde?']] },
         { ad: 'Doktor, banka, postane', ac: 'Hangi şube olduğu önemli olmasa da {the}.', gunluk: [['I’m going to the doctor’s.', 'Doktora gidiyorum.']], kariyer: [['She’s at the bank.', 'Bankada.']] },
         { ad: 'Tarif eden söz', ac: 'Cümle onu tek bir şeye indiriyor.', gunluk: [['What’s the name of the film?', 'Filmin adı ne?']], kariyer: [['The cost of the repair was huge.', 'Tamirin maliyeti çok yüksekti.']] },
         { ad: 'Haftada, saatte, kiloda', ac: 'Türkçedeki “-de” yerine {a / an}.', gunluk: [['I see my grandmother once a week.', 'Büyükannemi haftada bir görürüm.']], kariyer: [['We work eight hours a day.', 'Günde sekiz saat çalışırız.']] }

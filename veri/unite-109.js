@@ -44,7 +44,7 @@
       ],
       kullanim: [
         { ad: 'Sevdiğini söylemek', ac: '{very much} en sonda.', gunluk: [['I like your new hair very much.', 'Yeni saçını çok beğendim.']], kariyer: [['We enjoyed the meeting very much.', 'Toplantıdan çok keyif aldık.'], ['Thank you very much for your help.', 'Yardımınız için çok teşekkürler.']] },
-        { ad: 'Nasıl yapıyor?', ac: 'Zarf nesneden sonra.', gunluk: [['He plays chess badly.', 'Kötü satranç oynar.']], kariyer: [['Please check the numbers carefully.', 'Lütfen sayıları dikkatle kontrol edin.']] },
+        { ad: 'Nasıl yapıyor?', ac: 'Fiil ile nesnesi ayrılmaz; “nasıl” bilgisi ikisinden sonra gelir.', gunluk: [['He plays chess badly.', 'Kötü satranç oynar.']], kariyer: [['Please check the numbers carefully.', 'Lütfen sayıları dikkatle kontrol edin.']] },
         { ad: 'Nerede, ne zaman?', ac: 'Önce yer, sonra zaman.', gunluk: [['I’ll be at home all weekend.', 'Bütün hafta sonu evde olacağım.']], kariyer: [['She was in Izmir last week.', 'Geçen hafta İzmir’deydi.']] },
         { ad: 'Nereye, ne zaman?', ac: '{go, come, walk, drive} ile önce yön.', gunluk: [['Let’s go to the cinema tonight.', 'Bu akşam sinemaya gidelim.']], kariyer: [['I drive to work every day.', 'Her gün işe arabayla giderim.']] },
         { ad: 'Zaman başta', ac: 'Vurgu ya da karşıtlık için.', gunluk: [['On Fridays we eat fish.', 'Cumaları balık yeriz.']], kariyer: [['Tomorrow we’re starting at nine.', 'Yarın dokuzda başlıyoruz.']] }
@@ -70,7 +70,7 @@
         secenek: ['like this song very much', ['like very much this song', 'Fiil ile nesnesi yapışık: {like this song}. {very much} arkada bekler.'], ['this song like very much', 'Nesne fiilin arkasında durur: {like this song}.']],
         tr: 'Bu şarkıyı çok seviyorum!', neden: '{like} + ne + {very much}. Nesne fiilin elini bırakmaz.', ipucu: ['Fiilin hemen arkasında kim durmalı?', '“Çok”u en sona bırak.'] },
       { id: 'n3', tur: 'diz', durum: 'Sınıfta yeni öğrenci Fransız. Üç ayda herkesi geçti.', tr: 'İngilizceyi çok iyi konuşuyor.', parca: ['She', 'speaks', 'English', 'very well.'], sahte: ['very good.', 'speak'],
-        neden: 'Fiil + ne + nasıl: {speaks English very well}.', ipucu: ['{English} fiilin hemen arkasında.', '“İyi konuşmak”: fiili {well} anlatır.'] },
+        neden: '“Çok iyi” bilgisi {speaks} ile {English} arasına giremez. Fiil nesnesinden ayrılmaz, “nasıl” sona kalır.', ipucu: ['{English} fiilin hemen arkasında.', '“İyi konuşmak”: fiili {well} anlatır.'] },
       { id: 'n4', tur: 'yaz', zaman: 'kalip', kok: 'home', fiil: 'go / home / late', durum: 'Kerem gözleri kapanarak kahvaltıya indi.', cumle: 'I ___ last night. The buses stopped at one.', cevap: ['went home late', 'went home very late'],
         tani: { 'went late home': 'Önce nereye, sonra ne zaman: {went home late}.', 'went to home late': '{home} yönü kendi taşır, {to} istemez.', 'go home late': 'Dün gece: {went home late}.', 'late went home': 'Zaman fiilin arkasında: {went home late}.', 'came home late': 'Bu da olur. Burada {go} ile: {went home late}.' },
         tr: 'Dün gece eve geç gittim. Otobüsler birde durmuş.', neden: 'Nereye + ne zaman: {home late}. {go home} yanında {to} yok.', ipucu: ['Üç parça: fiil, nereye, ne zaman.', '{home} tek başına yön söyler.'] },
@@ -84,7 +84,7 @@
         tr: 'Sonunda gözlüğünü buldun mu?', neden: 'Soruda da sıra bozulmaz: fiil + nesne + zaman.', ipucu: ['{Did you} dedikten sonra ne gelir: fiil, sonra?', '{in the end} bir zaman parçası.'] },
       { id: 'n8', tur: 'yaz', zaman: 'kalip', kok: 'much', fiil: 'enjoy / your party / very much', durum: 'Ertesi gün teşekkür mesajı yazıyorsun. Hâlâ saçında konfeti var.', cumle: 'We ___!', cevap: ['enjoyed your party very much', 'very much enjoyed your party'],
         tani: { 'enjoyed very much your party': 'Fiil ile nesnesi yapışık: {enjoyed your party very much}.', 'enjoy your party very much': 'Parti bitti: {enjoyed}.', 'enjoyed your party much': '{very much} birlikte gezer: {enjoyed your party very much}.' },
-        tr: 'Partini çok sevdik!', neden: 'Fiil + ne + {very much}: {enjoyed your party very much}.', ipucu: ['Neyi sevdiniz? O parça fiilin hemen arkasında.', '{very much} en sona.'] }
+        tr: 'Partini çok sevdik!', neden: '“Partini çok beğendik” derken “çok” fiilden öncedir. İngilizcede {very much} nesneden sonra, en sonda durur.', ipucu: ['Neyi sevdiniz? O parça fiilin hemen arkasında.', '{very much} en sona.'] }
     ],
 
     orta: [
@@ -95,7 +95,7 @@
         tr: 'Ali: Köpek çocuğu kovaladı. Nora: Çocuk köpeği kovaladı.', neden: 'Ek yok, yer var: fiilin önündeki yapar, arkasındaki yapılır.', ipucu: ['Fiilin önünde kim duruyor? Kovalayan o.'] },
       { id: 'o3', tur: 'yaz', zaman: 'kalip', kok: 'home', fiil: 'be / at home / all day', durum: 'Kapıcı kargo için iki kere çaldığını söylüyor. Kulaklığın takılıydı.', diyalog: [['Kapıcı', 'Where were you? I rang twice!'], ['Sen', 'I ___! I had my headphones on.']], cevap: ['was at home all day', 'was home all day'],
         tani: { 'was all day at home': 'Önce nerede, sonra ne kadar: {was at home all day}.', 'all day was at home': '{was} hemen {I} arkasında: {was at home all day}.', 'was in home all day': 'Kalıp {at home}: {was at home all day}.', 'was at the home all day': '{at home} kalıbında {the} yok.' },
-        tr: 'Bütün gün evdeydim! Kulaklığım takılıydı.', neden: 'Yer + zaman: {at home all day}.', ipucu: ['Üç parça: {was}, nerede, ne kadar süre.'] },
+        tr: 'Bütün gün evdeydim! Kulaklığım takılıydı.', neden: 'Türkçede “bütün gün evdeydim”, zaman önce gelir. İngilizcede sıra terstir: önce yer, sonra zaman.', ipucu: ['Üç parça: {was}, nerede, ne kadar süre.'] },
       { id: 'o4', tur: 'uret', enAz: 5, durum: 'Nora saat saat dünkü gününü merak ediyor, çünkü telefonun kapalıydı. Anlat, o da sana bir şey sorsun.', diyalog: [['Nora', 'I called you five times! What did you do yesterday?'], ['Sen', '...']],
         olcut: ['En az üç cümlede fiil + ne + nerede + ne zaman.', 'Bir cümle zamanla başlıyor.', 'Fiil ile nesnenin arasında kimse yok.'], ornek: 'I left my phone in the fridge in the morning. I bought bread at the market at nine. Then I met Ece at the park after lunch. At three we lost her dog. We found him in a wedding photo an hour later. I drank tea with the bride’s family all evening. They liked the dog very much. I found my phone in the fridge at midnight. It was very cold with me.' },
       { id: 'o5', tur: 'sec', durum: 'Ofiste yeni biri var. İlk hafta herkesten uzak oturuyordu.', diyalog: [['Deniz', 'Does he like it here?'], ['Kerem', 'I think so. He ___.']],

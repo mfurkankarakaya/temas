@@ -78,10 +78,10 @@
         tani: { 'supposed to be': 'Başına {be} gerekir: {is supposed to be}.', 'is suppose to be': 'Yazıda {-d} kalır: {supposed}.', 'was supposed to be': 'Bu “olacaktı ama olmadı” gibi durur. Söylenti şimdi: {is supposed to be}.' },
         tr: 'Orada yiyelim. Çorbası harikaymış.', neden: 'Duydun, denemedin: {is supposed to be}.', ipucu: ['“Harikaymış”: duyduğun bir şey.', '{is} + {supposed} + {to be}'] },
       { id: 'n4', tur: 'diz', durum: 'Hastanede telefonu çalan birine kibarca söylüyorsun.', tr: 'Burada telefon kullanmamanız gerekiyor.', parca: ['You’re', 'not', 'supposed', 'to use', 'phones', 'in here.'], sahte: ['suppose', 'using'],
-        neden: 'Kural: {be not supposed to} + yalın fiil.', ipucu: ['{not} hangi parçanın arkasına gelir?', '{supposed} + {to} + yalın fiil.'] },
+        neden: 'Bu senin fikrin değil, hastanenin kuralı. “Beklenen bu değil” demek emir vermekten daha kibardır.', ipucu: ['{not} hangi parçanın arkasına gelir?', '{supposed} + {to} + yalın fiil.'] },
       { id: 'n5', tur: 'sec', durum: 'Kasabanın en yaşlısından söz ediyorsunuz.', cumle: 'She is said ___ a hundred and four.',
         secenek: ['to be', ['that she is', 'Kişiyle başladın: arkasına {to} + yalın fiil. {that} için {It is said that she is ...}'], ['being', '{said} yanında {to} + yalın fiil gelir: {to be}.']],
-        tr: 'Yüz dört yaşında olduğu söyleniyor.', neden: 'Kişi başta: {is said to} + yalın fiil.', ipucu: ['Cümle {She} ile mi, {It} ile mi başlıyor?', '{is said} + {to} + ...'] },
+        tr: 'Yüz dört yaşında olduğu söyleniyor.', neden: '“Yüz dört yaşında olduğu söyleniyor” derken söyleyen belli değil. Kişi başa geçince fiil {to} ile gelir.', ipucu: ['Cümle {She} ile mi, {It} ile mi başlıyor?', '{is said} + {to} + ...'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'call', fiil: 'suppose / call', durum: 'Annene dün söz vermiştin. Aklından çıkmış.', cumle: 'Oh no! I ___ Mum last night!', cevap: ['was supposed to call'],
         tani: { 'supposed to call': '{be} eksik ve olay dün: {was supposed to call}.', 'am supposed to call': '{last night}: {was supposed to call}.', 'was suppose to call': 'Yazıda {-d} kalır: {supposed}.' },
         tr: 'Eyvah! Dün akşam annemi arayacaktım!', neden: '“Arayacaktım” ve aramadın: {was supposed to call}.', ipucu: ['Plan dün içindi: hangi {be}?', '{was} + {supposed to} + yalın fiil.'] },
@@ -89,7 +89,7 @@
         secenek: ['is expected', ['expects', 'Kar bir şey beklemiyor, bekleniyor: {is expected}.'], ['is expecting', 'Bekleyen kar değil, uzmanlar: {is expected}.']],
         tr: 'Bu gece doğuda yoğun kar yağması bekleniyor.', neden: '{is expected to}: haber dilinin “-mesi bekleniyor”u.', ipucu: ['Bekleyen kim? Kar mı, uzmanlar mı?', '{is} + üçüncü biçim + {to}.'] },
       { id: 'n8', tur: 'diz', durum: 'Kuzenin saat onda, pijamayla karşında. Okul var.', tr: 'Senin okulda olman gerekmiyor mu?', parca: ['Aren’t', 'you', 'supposed', 'to be', 'at school?'], sahte: ['Don’t', 'being'],
-        neden: 'Soruda {be} öne geçer: {Aren’t you supposed to}.', ipucu: ['Bu yapının yardımcı fiili {do} mu, {be} mi?', '{Aren’t} + özne + {supposed to} ...'] }
+        neden: 'Olması gereken yer okul, ama o karşında. Şaşkın soruda {aren’t} öne geçer.', ipucu: ['Bu yapının yardımcı fiili {do} mu, {be} mi?', '{Aren’t} + özne + {supposed to} ...'] }
     ],
 
     orta: [
@@ -109,9 +109,9 @@
         tr: 'Mina: Bu şampuan güya saç uzatıyormuş. Sam: Bu şampuan saç uzatıyor.', neden: '{supposed to} sorumluluğu söyleyenden alır: ben değil, onlar diyor.', ipucu: ['“Güya” hangi cümleye yakışır?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'wear', fiil: 'suppose / wear', durum: 'Yeni işinde ilk günün. Laboratuvarın kapısındasın.', diyalog: [['Sen', 'Can I go in like this?'], ['Deniz', 'No, everyone ___ gloves in there. It’s a safety rule.']], cevap: ['is supposed to wear'],
         tani: { 'are supposed to wear': '{everyone} tekil sayılır: {is supposed to wear}.', 'supposed to wear': '{be} eksik: {is supposed to wear}.', 'was supposed to wear': 'Kural bugün de geçerli: {is supposed to wear}.' },
-        tr: 'Hayır, orada herkesin eldiven takması gerekiyor. Güvenlik kuralı.', neden: 'Kural: {is supposed to} + yalın fiil.', ipucu: ['{everyone} hangi {be} ile gelir?'] },
+        tr: 'Hayır, orada herkesin eldiven takması gerekiyor. Güvenlik kuralı.', neden: 'Eldiveni kural istiyor, sen değil. Herkesten beklenen şey {is supposed to} ile söylenir.', ipucu: ['{everyone} hangi {be} ile gelir?'] },
       { id: 'o7', tur: 'diz', durum: 'Haberlerde kayıp bir tablo var. Polis umutlu.', tr: 'Tablonun hâlâ ülkede olduğu sanılıyor.', parca: ['The painting', 'is', 'thought', 'to be', 'still', 'in the country.'], sahte: ['thinks', 'that'], alternatif: ['The painting is still thought to be in the country.'],
-        neden: '{is thought to} + yalın fiil: “sanılıyor”.', ipucu: ['Tablo düşünen mi, hakkında düşünülen mi?'] }
+        neden: 'Polis emin değil, öyle sanıyor. Tablo başa geçer, düşünülen şey {to be} ile sürer.', ipucu: ['Tablo düşünen mi, hakkında düşünülen mi?'] }
     ],
 
     zor: [

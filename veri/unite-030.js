@@ -106,7 +106,7 @@
         tani: { 'might can help': '{might} yanında {can} duramaz: {might be able to help}.' },
         tr: 'Dayımla konuş. Belki sana yardım edebilir.', neden: '“Belki” + “-ebilir”: {might be able to help}.', ipucu: ['Ünite 26: {can} başka bir kipin yanında neye dönüşüyordu?'] },
       { id: 'o7', tur: 'diz', durum: 'Etkinliğe beklenenden çok kişi yazılmış.', tr: 'Herkes için yeterli yer olmayabilir.', parca: ['There', 'might', 'not', 'be', 'enough room', 'for everyone.'], sahte: ['isn’t'],
-        neden: '{There is} + {might not} = {There might not be}.', ipucu: ['{There} + {might not} + ...: {is} neye dönüşür?'] }
+        neden: '“Yer olmayabilir” var olma cümlesidir, {There} ile başlar. {might} yanında {is} yalın hâline döner: {be}.', ipucu: ['{There} + {might not} + ...: {is} neye dönüşür?'] }
     ],
 
     zor: [

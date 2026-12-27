@@ -73,10 +73,10 @@
       { id: 'n6', tur: 'diz', durum: 'Arkadaşın rapordan söz etti, merak ettin.', tr: 'Raporu gönderdin mi?', parca: ['Have', 'you', 'sent', 'the report', 'yet?'], sahte: ['Are'],
         neden: 'Soruda {have} öznenin önüne geçer. {yet} sona gelir.', ipucu: ['Soruyu kuran yardımcı fiil başta.', '{have} yanında üçüncü biçim: {send, sent, sent}.'] },
       { id: 'n7', tur: 'yaz', zaman: 'perfect', kok: 'buy', fiil: 'buy', durum: 'Markete girmek üzere olan arkadaşını durduruyorsun.', cumle: 'Don’t buy any bread. Kerem has already ___ some.', cevap: ['bought'],
-        tr: 'Ekmek alma. Kerem çoktan aldı.', neden: '{has already} + üçüncü biçim: {buy, bought, bought}.', ipucu: ['{has} zaten cümlede. Yalnızca fiilin üçüncü biçimi eksik.', '{buy} fiilinde ikinci ve üçüncü biçim aynı.'] },
+        tr: 'Ekmek alma. Kerem çoktan aldı.', neden: 'Ekmek alındı, sonucu evde duruyor. {has} yanında fiil üçüncü biçime geçer: {buy, bought, bought}.', ipucu: ['{has} zaten cümlede. Yalnızca fiilin üçüncü biçimi eksik.', '{buy} fiilinde ikinci ve üçüncü biçim aynı.'] },
       { id: 'n8', tur: 'sec', durum: 'Nora döndü, çantasından makarna ve hediyeler çıkarıyor.', cumle: 'Nora is back! She ___ to Italy.',
         secenek: ['has been', ['has gone', '{has gone} dersen Nora hâlâ İtalya’da ya da yolda demek olur. Oysa karşında.'], ['have been', '{She} ile {have} değil {has} gelir.']],
-        tr: 'Nora döndü! İtalya’ya gidip geldi.', neden: '{has been to}: gitti ve döndü.', ipucu: ['Nora şu an nerede?', 'Gidip dönen için {gone} mu, {been} mi?'] }
+        tr: 'Nora döndü! İtalya’ya gidip geldi.', neden: 'Nora artık burada, yani gitti ve döndü. Hâlâ İtalya’da olsaydı {has gone} derdin.', ipucu: ['Nora şu an nerede?', 'Gidip dönen için {gone} mu, {been} mi?'] }
     ],
 
     orta: [
@@ -91,7 +91,7 @@
         olcut: ['Haberlerimde {have/has} + üçüncü biçim var.', 'Bitmiş bir zaman söylediğim yerde past simple kullandım.', 'Nora’nın haberine tepki verdim.'], ornek: 'That’s great! We’ve found a house by the sea. But I’ve broken my favourite cup. It fell off the table this morning.' },
       { id: 'o5', tur: 'sec', durum: 'Toplantıdan önce müdürün raporu istiyor.', diyalog: [['Müdür', 'Can I see the report?'], ['Sen', 'I ___ it, but I haven’t printed it yet.']],
         secenek: ['have written', ['have wrote', '{wrote} ikinci biçim. {have} yanında {written} gelir.'], ['am written', 'Bu yapının yardımcı fiili {have}. {am} burada kullanılmaz.']],
-        tr: 'Yazdım ama henüz çıktısını almadım.', neden: '{write, wrote, written}: {have} üçüncü biçimi ister.', ipucu: ['İkinci yarıdaki {haven’t printed} hangi yapıda?'] },
+        tr: 'Yazdım ama henüz çıktısını almadım.', neden: 'Rapor hazır, sonucu elinde. {have} üçüncü biçim ister: {write, wrote, written}.', ipucu: ['İkinci yarıdaki {haven’t printed} hangi yapıda?'] },
       { id: 'o6', tur: 'yaz', zaman: 'perfect', kok: 'go', fiil: 'have / go', durum: 'Ece Kerem’i soruyor. Kerem az önce montunu alıp çıktı.', diyalog: [['Ece', 'Is Kerem at his desk?'], ['Sen', 'No, he ___ home.'], ['Ece', 'OK, I’ll call him.']], cevap: ['has gone', 'has just gone', 'has already gone'],
         tr: 'Hayır, eve gitti.', neden: 'Gitti ve şu an burada değil: {has gone}.', ipucu: ['{he} ile {have} mi, {has} mi? {go} fiilinin üçüncü biçimi {went} değil.'] },
       { id: 'o7', tur: 'diz', durum: 'Arkadaşın telefonda önemli bir haber verdi, eve koşup anlatıyorsun.', tr: 'Haberi az önce duydum!', parca: ['I', 'have', 'just', 'heard', 'the news!'], sahte: ['hear'],

@@ -49,7 +49,7 @@
         { ad: 'Yapılmış şeyler', ac: 'Kim yaptı, ne zaman, nerede?', gunluk: [['This is a photo taken by my grandfather.', 'Bu, dedemin çektiği bir fotoğraf.']], kariyer: [['The goods sent on Monday haven’t arrived.', 'Pazartesi gönderilen mallar gelmedi.']] },
         { ad: 'there + -ing', ac: '“... -en biri var.”', gunluk: [['There’s somebody knocking at the door.', 'Kapıyı çalan biri var.']], kariyer: [['There were ten people waiting outside.', 'Dışarıda bekleyen on kişi vardı.']] },
         { ad: 'left', ac: '“Kalan, kalmış.” Çok sık geçer.', gunluk: [['There’s one slice left.', 'Bir dilim kaldı.'], ['Is there any tea left?', 'Çay kaldı mı?']], kariyer: [['We’ve only got two days left.', 'Yalnızca iki günümüz kaldı.']] },
-        { ad: 'called', ac: 'Adını söylerken.', gunluk: [['I’ve got a cat called Thursday.', 'Perşembe adında bir kedim var.']], kariyer: [['Do you know a company called Moonbox?', 'Moonbox adında bir şirket biliyor musun?']] }
+        { ad: 'called', ac: '“Adı ... olan” demenin en kısa yolu. {who is} ya da {which is} atılmıştır.', gunluk: [['I’ve got a cat called Thursday.', 'Perşembe adında bir kedim var.']], kariyer: [['Do you know a company called Moonbox?', 'Moonbox adında bir şirket biliyor musun?']] }
       ],
       yazim: [
         ['written, taken, built', 'Düzensizlerde üçüncü biçimi kullan, geçmiş biçimi değil: written, wrote değil.'],
@@ -84,7 +84,7 @@
         tr: 'Profesör adında bir köpeğim var.', neden: '{called} + ad: “adında”. Kısacık ve çok sık.', ipucu: ['“Adında”: ona ne deniyor?', 'Köpek yapan mı, ona yapılan mı?'] },
       { id: 'n7', tur: 'sec', durum: 'Tencereye baktın, dibi görünüyor. Kapıda iki aç misafir var.', cumle: 'Oh no! There’s no soup ___!',
         secenek: ['left', ['leaving', 'Çorba bir yere gitmiyor, kalmamış: {left}.'], ['stayed', '“Kalmak” burada artmak anlamında: {left}.']],
-        tr: 'Eyvah! Hiç çorba kalmamış!', neden: '{There’s no ... left}: “hiç ... kalmadı”.', ipucu: ['“Kalan, artan” için kısacık bir kelime.', '{Is there any tea left?} nasıl kuruluyor?'] },
+        tr: 'Eyvah! Hiç çorba kalmamış!', neden: 'Tencerede bir şey kalmadı. {left} “geriye kalan” demek ve cümlenin sonunda durur.', ipucu: ['“Kalan, artan” için kısacık bir kelime.', '{Is there any tea left?} nasıl kuruluyor?'] },
       { id: 'n8', tur: 'diz', durum: 'Kalabalık bir fuar. Müdürün kim olduğunu soruyorlar.', tr: 'Kapının yanında duran kadın müdür.', parca: ['The woman', 'standing', 'by the door', 'is', 'the manager.'], sahte: ['stands', 'who'],
         neden: 'Tarif ortada: {standing by the door}. Asıl fiil {is}.', ipucu: ['Tarif kadının hemen arkasına gelir.', '“Dur-an kadın”: {-ing}.'] }
     ],
@@ -92,7 +92,7 @@
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'kalip', kok: 'sit', fiil: 'sit', durum: 'Trende yer arıyorsun. Pencerenin yanındaki adamın kucağında kocaman bir kaktüs var.', diyalog: [['Nora', 'Which man?'], ['Sen', 'The one ___ next to the window. Don’t hug him.']], cevap: ['sitting', 'who’s sitting', 'that’s sitting'],
         tani: { sits: 'Köprü yok, ikinci fiil {-ing} olur: {the one sitting}.', 'is sitting': 'Köprü yoksa {is} de düşer: {the one sitting}.', sat: 'Şu an orada oturuyor: {sitting}.', siting: '{t} ikizleşir: {sitting}.' },
-        tr: 'Pencerenin yanında oturan. Ona sarılma.', neden: '{the one (who’s) sitting}: “oturan”.', ipucu: ['“Otur-an”: köprüyü atıyorsun, geriye hangi biçim kalır?'] },
+        tr: 'Pencerenin yanında oturan. Ona sarılma.', neden: '“Oturan adam” derken “-an” ekini {-ing} taşır. {who’s} düşse de anlam aynı kalır.', ipucu: ['“Otur-an”: köprüyü atıyorsun, geriye hangi biçim kalır?'] },
       { id: 'o2', tur: 'sec', secenekTr: true, durum: 'İki komşu balkondan sokağa bakıyor. Aşağıda koşan adamlar ve köpekler var.', diyalog: [['Ali', 'The man following the dog is my cousin.'], ['Mina', 'The man followed by the dog is my cousin.']],
         secenek: ['Ali’nin kuzeni köpeğin peşinde, Mina’nın kuzeninin peşinde köpek var.', ['Mina’nın kuzeni köpeğin peşinde, Ali’nin kuzeninin peşinde köpek var.', '{following}: takip eden adam. Bunu söyleyen Ali.'], ['İkisinin kuzeni de köpekten kaçıyor.', 'Ali’nin kuzeni takip ediyor: {following the dog}.']],
         tr: 'Ali: Köpeği takip eden adam kuzenim. Mina: Köpeğin takip ettiği adam kuzenim.', neden: '{following}: işi yapan. {followed by}: iş başına gelen.', ipucu: ['Kim önde koşuyor, kim arkada?'] },
@@ -106,7 +106,7 @@
         tr: 'Bu, altı yaşında bir çocuğun yaptığı bir resim.', neden: '{by} yapanı söylüyor, resim yapılan: üçüncü biçim.', ipucu: ['{by a six-year-old}: yapan kim? Resim ne oluyor?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'try', fiil: 'there / be / somebody / try', durum: 'Gece yarısı. Kapı kolu yavaşça iniyor, kalkıyor, iniyor.', diyalog: [['Sam', 'What’s that noise?'], ['Sen', 'Shh! ___ to open the door!']], cevap: ['There’s somebody trying', 'There’s someone trying'],
         tani: { 'there is somebody tries': 'İkinci fiil {-ing} olur: {There’s somebody trying}.', 'there is somebody is trying': 'İkinci {is} fazla: {There’s somebody trying}.', 'somebody is trying': 'Bu da olur. Burada {There’s} ile kuruyoruz: {There’s somebody trying}.', 'there is somebody try': 'İkinci fiil {-ing} olur: {trying}.' },
-        tr: 'Şşş! Kapıyı açmaya çalışan biri var!', neden: '{There’s somebody} + {-ing}: “... -en biri var”.', ipucu: ['{There’s} bir {is} taşıyor. İkinci fiil hangi kılıkta?'] },
+        tr: 'Şşş! Kapıyı açmaya çalışan biri var!', neden: '“Kapıyı açmaya çalışan biri var” diyorsun. Var olanı {there’s} söyler, ne yaptığını {-ing}.', ipucu: ['{There’s} bir {is} taşıyor. İkinci fiil hangi kılıkta?'] },
       { id: 'o7', tur: 'diz', durum: 'Kerem dükkân vitrininin önünde durdu, etiketleri okuyor.', tr: 'Burada satılan her şey elde yapılmış.', parca: ['Everything', 'sold here', 'is made', 'by hand.'], sahte: ['selling here', 'is sold here'],
         neden: '“Satılan her şey”: {everything (that is) sold here}. Asıl fiil {is made}.', ipucu: ['Eşya satar mı, satılır mı?'] }
     ],

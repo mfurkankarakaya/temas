@@ -42,7 +42,7 @@
       kullanim: [
         { ad: 'Bayağı', ac: '{quite, pretty}: “very” değil ama az da değil.', gunluk: [['I’m pretty tired. Let’s go home.', 'Bayağı yorgunum. Eve gidelim.']], kariyer: [['Business is quite good this month.', 'Bu ay işler epey iyi.']] },
         { ad: 'İdare eder', ac: '{fairly}: olumlu ama ölçülü.', gunluk: [['My room’s fairly big, but I’d like a balcony.', 'Odam büyük sayılır ama balkon isterdim.']], kariyer: [['The report’s fairly clear.', 'Rapor yeterince açık sayılır.']] },
-        { ad: 'Biraz fazla', ac: '{rather}: nazik şikâyet.', gunluk: [['It’s rather dark in here.', 'Burası biraz fazla karanlık.']], kariyer: [['The price is rather high.', 'Fiyat biraz yüksek.']] },
+        { ad: 'Biraz fazla', ac: 'Beğenmediğini kırmadan söylersin; “biraz fazla karanlık” gibi.', gunluk: [['It’s rather dark in here.', 'Burası biraz fazla karanlık.']], kariyer: [['The price is rather high.', 'Fiyat biraz yüksek.']] },
         { ad: 'Tamamen', ac: '{quite sure, quite right, quite different}.', gunluk: [['I’m quite sure I locked the door.', 'Kapıyı kilitlediğimden tamamen eminim.']], kariyer: [['You’re quite right. It’s my mistake.', 'Tamamen haklısınız. Benim hatam.']] },
         { ad: 'Epey çok', ac: '{quite a lot, quite a few}.', gunluk: [['We’ve got quite a lot of food.', 'Epey yiyeceğimiz var.']], kariyer: [['Quite a few people came.', 'Epey insan geldi.']] }
       ],
@@ -65,23 +65,23 @@
         tr: 'Yemek tam hazır değil.', neden: '{not quite} + sıfat: “tam ... değil, neredeyse”.', ipucu: ['{not quite} ne kadar uzak bir “değil”?', 'Çatalı bırak ama uzağa gitme.'] },
       { id: 'n2', tur: 'sec', durum: 'Otelden çıkıyorsunuz. Yorum yazacaksın, üç buçuk yıldız kıvamında.', cumle: 'It’s ___ hotel.',
         secenek: ['quite a nice', ['a quite nice', '{quite} {a} kelimesinin önüne geçer: {quite a nice}.'], ['quite nice', 'Sonda tekil isim var, {a} da gerekir: {quite a nice hotel}.']],
-        tr: 'Epey güzel bir otel.', neden: '{quite} + {a} + sıfat + isim.', ipucu: ['{such a} ile aynı dizilir.', '{a} hangi kelimenin arkasında durur?'] },
+        tr: 'Epey güzel bir otel.', neden: 'Otel fena değil, ama harika da değil. {quite} övgüyü yarıda tutar ve {a}’nın önüne gelir.', ipucu: ['{such a} ile aynı dizilir.', '{a} hangi kelimenin arkasında durur?'] },
       { id: 'n3', tur: 'yaz', zaman: 'kalip', kok: 'pretty', fiil: 'pretty / good', durum: 'Ali ilk kez yemek yaptı. Tattın, kaşların kalktı, şaşırdın.', cumle: 'Hey, this is ___!', cevap: ['pretty good'],
         tani: { 'good pretty': '{pretty} sıfatın önünde durur: {pretty good}.', 'a pretty good': 'İsim yok, {a} neye tutunsun: {pretty good}.', 'prety good': 'İki {t}: {pretty}.', 'pretty well': '{is} arkasında sıfat: {pretty good}.' },
         tr: 'Hey, bu bayağı iyi!', neden: '{pretty} + sıfat: “bayağı”. Konuşma dilinin gözdesi.', ipucu: ['“Bayağı iyi”: “güzel” demek olan kelimenin ikinci işi.', 'Dereceyi söyleyen kelime önde.'] },
       { id: 'n4', tur: 'diz', durum: 'Radyoda bir şarkı başladı, ayağın kendiliğinden tempo tutuyor.', tr: 'Bu şarkıyı epey severim.', parca: ['I', 'quite', 'like', 'this song.'], sahte: ['quiet', 'am'],
-        neden: '{quite} fiilin önünde: {quite like}.', ipucu: ['{quite} mi, {quiet} mi? Son harflere bak.', 'Dereceyi söyleyen kelime fiilin önünde.'] },
+        neden: '“Epey seviyorum” derken {quite} fiili ayarlar. Bu yüzden sona değil, fiilin hemen önüne gelir.', ipucu: ['{quite} mi, {quiet} mi? Son harflere bak.', 'Dereceyi söyleyen kelime fiilin önünde.'] },
       { id: 'n5', tur: 'sec', durum: 'Bebek nihayet uyudu. Kapıda beş neşeli misafir belirdi.', cumle: 'Shh! Please be ___!',
         secenek: ['quiet', ['quite', '{quite} “oldukça” demek. Sessiz: {quiet}.'], ['quietly', '{be} arkasında sıfat: {quiet}.']],
         tr: 'Şşş! Lütfen sessiz olun!', neden: '{quiet}: sessiz. {quite}: oldukça. Harfler aynı, sıra başka.', ipucu: ['İki heceli olan: “kuayıt”.', 'Son iki harf {-et}.'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'quite', fiil: 'quite / lot', durum: 'Kuzenin on yaşında, odasında yüz kırk oyuncak araba saydın.', cumle: 'You’ve got ___ of cars, haven’t you?', cevap: ['quite a lot'],
         tani: { 'a quite lot': '{quite} {a} kelimesinin önüne geçer: {quite a lot}.', 'quite lot': '{a lot} bölünmez: {quite a lot}.', 'quite lots': 'Kalıbı {quite a lot}.', 'quiet a lot': '{quiet} sessiz demek. Oldukça: {quite}.' },
-        tr: 'Epey çok araban var, değil mi?', neden: '{quite a lot of} + isim: “epey çok”.', ipucu: ['{a lot of} kalıbının önüne bir kelime.', '{a} yerinde kalıyor, derece onun önünde.'] },
+        tr: 'Epey çok araban var, değil mi?', neden: 'Yüz kırk araba çok, ama “aşırı” demek istemiyorsun. {quite} {a lot} önüne gelir: “epey çok”.', ipucu: ['{a lot of} kalıbının önüne bir kelime.', '{a} yerinde kalıyor, derece onun önünde.'] },
       { id: 'n7', tur: 'sec', durum: 'Lokantada hesap geldi. Yüksek ama kavga çıkaracak kadar da değil.', cumle: 'Hmm. It’s ___ expensive.',
         secenek: ['rather', ['rather a', 'İsim yok, {a} neye tutunsun: {rather expensive}.'], ['rather than', '{rather than} “yerine” demek. Dereceyi {rather} söyler.']],
         tr: 'Hım. Biraz pahalı.', neden: '{rather} + sıfat: “biraz fazla”. Nazik bir şikâyet.', ipucu: ['Cümle sıfatla bitiyor.', 'Tek kelimelik nazik bir şikâyet lazım.'] },
       { id: 'n8', tur: 'diz', durum: 'Mahalledeki yeni fırını anlatıyorsun.', tr: 'Oldukça iyi bir fırın.', parca: ['It’s', 'a', 'pretty', 'good', 'bakery.'], sahte: ['prettily', 'well'],
-        neden: '{a} + {pretty} + sıfat + isim. {quite} olsaydı {quite a good bakery}.', ipucu: ['Bu kelimeyle {a} önde kalır.', '{bakery} isim, onu anlatan sıfat.'] }
+        neden: '“Oldukça iyi” derken {pretty} sıradan yerinde, {a} arkasında durur. {quite} olsaydı {a} önüne geçerdi.', ipucu: ['Bu kelimeyle {a} önde kalır.', '{bakery} isim, onu anlatan sıfat.'] }
     ],
 
     orta: [
@@ -98,7 +98,7 @@
         olcut: ['{pretty, quite, fairly, rather}: en az üçü.', 'Bir {quite a} + isim.', 'Bir {not quite} ya da {quite like}.'], ornek: 'It was quite a good day, actually. The people are pretty friendly, and the coffee’s fairly good. My desk is rather small, though. I share it with a printer. I quite like my boss. I didn’t quite understand her jokes, but I laughed. There were quite a lot of forms. I’m pretty tired now, but I’m going back tomorrow.' },
       { id: 'o5', tur: 'sec', durum: 'Haritaya göre müze bu sokakta. Bu sokakta yalnızca bir balıkçı var.', diyalog: [['Ece', 'You were right. It’s the next street.'], ['Kerem', 'No problem. It’s ___ confusing map.']],
         secenek: ['quite a', ['a quite', '{quite} {a} kelimesinin önüne geçer: {quite a}.'], ['quite', 'Sonda tekil isim var, {a} da gerekir: {quite a confusing map}.']],
-        tr: 'Sorun değil. Epey kafa karıştırıcı bir harita.', neden: '{quite a} + sıfat + isim.', ipucu: ['{map} tekil bir isim.'] },
+        tr: 'Sorun değil. Epey kafa karıştırıcı bir harita.', neden: '“Epey karışık bir harita” derken {a} beklenen yerde durmaz. {quite} onun önüne geçer: {quite a}.', ipucu: ['{map} tekil bir isim.'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'quite', fiil: 'quite / right', durum: 'Satranç bilen sekiz yaşındaki kuzenin taşı senin yerine geri koydu.', diyalog: [['Deniz', 'The horse can’t go there.'], ['Sen', 'You’re ___. Sorry. Where can it go?']], cevap: ['quite right'],
         tani: { 'right quite': '{quite} önde durur: {quite right}.', 'quiet right': '{quiet} sessiz demek: {quite right}.', 'quite rightly': '{are} arkasında sıfat: {quite right}.', 'quite a right': 'İsim yok, {a} neye tutunsun: {quite right}.' },
         tr: 'Tamamen haklısın. Özür dilerim. Nereye gidebilir?', neden: '{right} yanında {quite} “tamamen” demek.', ipucu: ['“Tamamen haklısın”: {right} yanındaki derece kelimesi önde.'] },

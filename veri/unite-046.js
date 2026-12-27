@@ -79,7 +79,7 @@
         neden: 'Şu anda süren iş: {be having} + şey + üçüncü biçim.', ipucu: ['Çatı tamir ediyor mu, ediliyor mu?', '{having} + şey + üçüncü biçim.'] },
       { id: 'n5', tur: 'sec', durum: 'Mina’nın duvarındaki rafları çok beğendin.', cumle: 'Those shelves are lovely. Where did you ___?',
         secenek: ['have them made', ['have made them', 'Sıra değişti. Raflar araya girer: {have them made}.'], ['had them made', '{did} geçmişi zaten taşıyor, {have} yalın kalır.']],
-        tr: 'Bu raflar çok güzel. Nerede yaptırdın?', neden: '{did} + {have} + şey + üçüncü biçim.', ipucu: ['{did} varken fiil hangi biçimde kalır?', '{have} + {them} + ...'] },
+        tr: 'Bu raflar çok güzel. Nerede yaptırdın?', neden: 'Mina rafları kendisi yapmadı, yaptırdı. İşi başkası yaptığı için fiil üçüncü biçimde sona gelir: {made}.', ipucu: ['{did} varken fiil hangi biçimde kalır?', '{have} + {them} + ...'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'steal', fiil: 'have / his wallet / steal', durum: 'Kerem pazardan suratı asık döndü.', cumle: 'Poor Kerem! He ___ at the market.', cevap: ['had his wallet stolen', 'got his wallet stolen'],
         tani: { 'had stolen his wallet': 'Bu “cüzdanını çalmıştı” olur. Cüzdan araya girer: {had his wallet stolen}.', 'had his wallet stole': '{steal, stole, stolen}: üçüncü biçim gerekir.', 'stole his wallet': 'Çalan Kerem değil. Başına geldi: {had his wallet stolen}.' },
         tr: 'Zavallı Kerem! Pazarda cüzdanını çaldırdı.', neden: 'Başa gelen tatsız iş: {had} + şey + üçüncü biçim.', ipucu: ['Bunu Kerem mi ayarladı, başına mı geldi?', '{steal, stole, ...}'] },
@@ -87,19 +87,19 @@
         secenek: ['fixed', ['fix', 'Musluk onaran değil, onarılan: {fixed}.'], ['to fix', '{get} + şey yanında üçüncü biçim gelir: {fixed}.']],
         tr: 'Bu musluğu tamir ettirmemiz şart.', neden: 'Konuşma dili: {get} + şey + üçüncü biçim.', ipucu: ['Musluk işi yapan mı, işin yapıldığı şey mi?', '{get} + {this tap} + üçüncü biçim.'] },
       { id: 'n8', tur: 'diz', durum: 'Pasaport için fotoğraf gerekiyor. Turist Nora yolu soruyor.', tr: 'Fotoğrafımı nerede çektirebilirim?', parca: ['Where', 'can I', 'have', 'my photo', 'taken?'], sahte: ['take?', 'taking'],
-        neden: '{can} + {have} + şey + üçüncü biçim.', ipucu: ['Nora fotoğraf çekmek mi istiyor, çektirmek mi?', '{have} + {my photo} + ...'] }
+        neden: 'Nora kendini çekmeyecek, çektirecek. Fotoğraf araya girer, yapılan iş üçüncü biçimde sona gelir: {taken}.', ipucu: ['Nora fotoğraf çekmek mi istiyor, çektirmek mi?', '{have} + {my photo} + ...'] }
     ],
 
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'kalip', kok: 'deliver', fiil: 'have / it / deliver', durum: 'Koca dolabı arabaya sığdırmanın yolu yok.', diyalog: [['Deniz', 'How will you carry that home?'], ['Sen', 'I won’t! I’ll ___ on Saturday.']], cevap: ['have it delivered', 'get it delivered'],
         tani: { 'deliver it': 'Taşıyan sen olmayacaksın: {have it delivered}.', 'have delivered it': 'Dolap araya girer: {have it delivered}.', 'have it deliver': 'Dolap getirilecek: {delivered}.' },
-        tr: 'Taşımayacağım! Cumartesi eve getirteceğim.', neden: '{will} + {have} + şey + üçüncü biçim.', ipucu: ['“Getirteceğim”: dolabı kim getiriyor?'] },
+        tr: 'Taşımayacağım! Cumartesi eve getirteceğim.', neden: 'Dolabı sen taşımayacaksın, getirteceksin. {have} ile üçüncü biçim arasına getirilen şey girer: {it}.', ipucu: ['“Getirteceğim”: dolabı kim getiriyor?'] },
       { id: 'o2', tur: 'sec', secenekTr: true, durum: 'İki arkadaş hafta sonunu anlatıyor.', diyalog: [['Ece', 'I had my bedroom painted at the weekend.'], ['Sam', 'I painted my bedroom at the weekend.']],
         secenek: ['Sam boyaya bulandı, Ece ustaları izledi.', ['Ece boyaya bulandı, Sam ustaları izledi.', '{had it painted} boyatmak demek. Fırçayı tutan Sam.'], ['İkisi de odasını kendi elleriyle boyadı.', 'Ece’nin cümlesinde araya giren oda, işi başkasına verir.']],
         tr: 'Ece: Hafta sonu yatak odamı boyattım. Sam: Hafta sonu yatak odamı boyadım.', neden: '{had} + şey + üçüncü biçim: boyattı. Yalnız {painted}: boyadı.', ipucu: ['“Boyadım” ile “boyattım” hangi cümlelerde?'] },
       { id: 'o3', tur: 'yaz', zaman: 'kalip', kok: 'cut', fiil: 'you / have / your hair / cut', durum: 'Kuzenin bir yanı uzun, bir yanı kısa saçla geldi.', diyalog: [['Sen', 'Where ___?'], ['Kuzenin', 'Nowhere. I did it myself. Does it look bad?']], cevap: ['did you have your hair cut', 'did you get your hair cut'],
         tani: { 'had you your hair cut': '{have} burada asıl fiil, soruyu {did} kurar: {did you have your hair cut}.', 'did you cut your hair': '“Nerede kestirdin?” diye soruyorsun: {did you have your hair cut}.', 'did you had your hair cut': '{did} varken {have} yalın kalır.' },
-        tr: 'Saçını nerede kestirdin?', neden: 'Soru {did} ile, sonra {have} + şey + üçüncü biçim.', ipucu: ['{did} + özne + {have} + saç + ...'] },
+        tr: 'Saçını nerede kestirdin?', neden: '“Nerede kestirdin?” derken makas kuaförde. Buradaki {have} sıradan bir fiil, sorusunu {did} kurar.', ipucu: ['{did} + özne + {have} + saç + ...'] },
       { id: 'o4', tur: 'uret', enAz: 4, durum: 'Nora eski bir ev almış. Sana evin hâlini anlatıyor. Neyi kendisi yapsın, neyi ustaya bıraksın? Ona yol göster.', diyalog: [['Nora', 'The windows don’t close, the garden is a jungle and the kitchen is green. Help!'], ['Sen', '...']],
         olcut: ['En az iki {have/get} + şey + üçüncü biçim cümlem var.', 'Kendisinin yapabileceği bir iş söyledim.', 'Şeyi fiilden önce koydum.'], ornek: 'Don’t worry! First, have the windows changed. You can’t do that yourself. Then get the kitchen painted. White would be nice. But don’t pay for the garden. We can cut the grass together on Sunday. You make the lemonade!' },
       { id: 'o5', tur: 'sec', durum: 'Havaalanı. Deniz’in yüzünden düşen bin parça.', diyalog: [['Sam', 'What’s wrong?'], ['Deniz', 'I’ve just ___ by the airline.']],
@@ -107,7 +107,7 @@
         tr: 'Havayolu az önce gitarımı kırdı.', neden: 'Başına geldi: {have had} + şey + üçüncü biçim.', ipucu: ['{by the airline}: gitarı kıran kim?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'clean', fiil: 'have / it / clean', durum: 'Ofiste bembeyaz bir kanepe var ve herkes orada kahve içiyor.', diyalog: [['Ece', 'How does it stay so white?'], ['Sen', 'We ___ every month.']], cevap: ['have it cleaned', 'get it cleaned'],
         tani: { 'clean it': 'Temizleyen siz değilsiniz: {have it cleaned}.', 'have cleaned it': 'Kanepe araya girer: {have it cleaned}.', 'had it cleaned': '{every month}: düzen hâlâ sürüyor, {have}.', 'have it clean': 'Üçüncü biçim gerekir: {cleaned}.' },
-        tr: 'Her ay temizletiyoruz.', neden: 'Düzenli iş: present simple {have} + şey + üçüncü biçim.', ipucu: ['{every month} hangi zamanı ister?'] },
+        tr: 'Her ay temizletiyoruz.', neden: 'Kanepeyi siz temizlemiyorsunuz, temizletiyorsunuz. Her ay yinelenen bir iş olduğu için {have} geniş zamanda.', ipucu: ['{every month} hangi zamanı ister?'] },
       { id: 'o7', tur: 'diz', durum: 'Saatin durmuş. Dedenden kalma, değerli bir saat.', tr: 'Bunu bir uzmana baktırmalısın.', parca: ['You', 'should', 'have', 'it', 'looked at', 'by an expert.'], sahte: ['look at', 'to have'],
         neden: '{should} + {have} + şey + üçüncü biçim. {at} fiile yapışık kalır.', ipucu: ['{should} yanında {have} nasıl kalır?'] }
     ],

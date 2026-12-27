@@ -50,13 +50,13 @@
         secenek: ['Bir süreliğine teyzesinde kalıyor.', ['Teyzesiyle yaşar, evi orası.', 'Kalıcı durum yalın fiille anlatılırdı: {She lives with her aunt.}'], ['Teyzesini sık sık ziyaret eder.', 'Tekrarlanan ziyaret {She often visits her aunt} olurdu.']],
         tr: 'Mina teyzesinde kalıyor.', neden: '{is staying}: geçici, süren bir durum.', ipucu: ['{-ing} duydun. Fotoğraf mı, kimlik mi?', 'Bu ev Mina’nın sürekli evi mi?'] },
       { id: 'n3', tur: 'sec', durum: 'Deniz’i evde bulamıyorsun.', diyalog: [['Sen', 'Where’s Deniz?'], ['Ece', 'In the garden. He ___ the flowers.']],
-        secenek: ['is watering', ['waters', '{waters} genelde yaptığı işi anlatır. Sen şu anı sordun.'], ['is water', 'Fiil {-ing} almamış.']],
+        secenek: ['is watering', ['waters', '{waters} genelde yaptığı işi anlatır. Sen şu anı sordun.'], ['is water', '{is} var ama fiil {-ing} almamış. İkisi birlikte olmadan “sürüyor” anlamı çıkmaz.']],
         tr: 'Bahçede. Çiçekleri suluyor.', neden: 'Soru şu anı soruyor. Cevap bir fotoğraf.', ipucu: ['Deniz şu an nerede ve ne yapıyor?', 'Fotoğrafsa {is} + {-ing}.'] },
       { id: 'n4', tur: 'sec', durum: 'Bu kez Deniz’in alışkanlığından söz ediliyor.', cumle: 'Deniz ___ the flowers every evening.',
         secenek: ['waters', ['is watering', '{every evening} bir düzen gösteriyor. Tek bir fotoğraf değil.'], ['water', '{Deniz} = {he}. Fiil {-s} ister.']],
         tr: 'Deniz çiçekleri her akşam sular.', neden: '{every evening}: tekrar eden düzen.', ipucu: ['{every evening} bir an mı, düzen mi?', 'Özne {he}: fiilin sonuna bak.'] },
       { id: 'n5', tur: 'yaz', zaman: 'simdi', kok: 'eat', durum: 'Piknikte arkadaşın arkasını döndü. Köpek masada.', cumle: 'Careful! The dog ___ your sandwich!', cevap: ['is eating'],
-        tr: 'Dikkat! Köpek sandviçini yiyor!', neden: 'Gözünün önünde sürüyor: fotoğraf.', ipucu: ['{Careful!} hangi zamanı gösteriyor?', '{The dog} = {it}: {is} + {-ing}.'] },
+        tr: 'Dikkat! Köpek sandviçini yiyor!', neden: '{Careful!} şu anı gösteriyor, köpek sandviçi o sırada yiyor. Gözünün önündeki iş {is} + {-ing} ile söylenir.', ipucu: ['{Careful!} hangi zamanı gösteriyor?', '{The dog} = {it}: {is} + {-ing}.'] },
       { id: 'n6', tur: 'yaz', zaman: 'genis', kok: 'sleep', durum: 'Kedilerden genel olarak söz ediyorsun.', cumle: 'Cats ___ a lot.', cevap: ['sleep'],
         tr: 'Kediler çok uyur.', neden: 'Bütün kediler için geçerli, genel bir bilgi. {Cats} = {they}: fiil yalın.', ipucu: ['Belirli bir kedi mi, bütün kediler mi?', '{they} ile fiil ek almaz.'] },
       { id: 'n7', tur: 'diz', durum: 'Komşun seni yürürken gördü, şaşırdı.', tr: 'Genelde otobüse binerim ama bugün yürüyorum.', parca: ['I usually', 'take', 'the bus,', 'but today', 'I’m walking.'], sahte: ['I walk.', 'taking'],
@@ -68,7 +68,7 @@
 
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'genis', kok: 'finish', durum: 'Nora seni öğle saatinde evde buldu.', diyalog: [['Nora', 'You’re home early!'], ['Sen', 'I usually ___ at six, but the office is closed today.']], cevap: ['finish', 'finish work', 'stop'],
-        tr: 'Genelde altıda çıkarım ama bugün ofis kapalı.', neden: '{usually} düzeni anlatır.', ipucu: ['{usually} yanındaki fiil hangi biçimde?'] },
+        tr: 'Genelde altıda çıkarım ama bugün ofis kapalı.', neden: '{usually} her günkü düzeni anlatır, bugünkü tatil ise bir istisna. Düzen yalın fiil ister.', ipucu: ['{usually} yanındaki fiil hangi biçimde?'] },
       { id: 'o2', tur: 'yaz', zaman: 'simdi', kok: 'do', fiil: 'he / do', durum: 'Pencereden Kerem’i merdivenle görüyorsunuz.', diyalog: [['Sen', 'Look at Kerem! What ___ with that ladder?'], ['Mina', 'I think he’s saving the cat.']], cevap: ['is he doing'],
         tr: 'Kerem’e bak! O merdivenle ne yapıyor?', neden: '{Look!} şu anı gösterir. Soruda {is} öne geçer.', ipucu: ['Mina’nın cevabındaki {he’s saving} hangi yapıda?'] },
       { id: 'o3', tur: 'sec', secenekTr: true, durum: 'Altı aylık bir proje için İzmir’desin, sonra döneceksin. İki arkadaşın hangi cümlenin sana uyduğunu tartışıyor.',
@@ -99,7 +99,7 @@
     ],
 
     havuz: [
-      { id: 'h1', tur: 'sec', cumle: 'Let’s stay in. It ___ hard outside.', secenek: ['is snowing', ['snows', '{snows} genel iklimi anlatır. Burada şu anki hava yüzünden evde kalıyorsunuz.'], ['snowing', '{is} eksik.'], ['is snow', 'Fiil {-ing} almamış.']], tr: 'Evde kalalım. Dışarıda yoğun kar yağıyor.', neden: 'Kararın nedeni şu anki hava: fotoğraf.' },
+      { id: 'h1', tur: 'sec', cumle: 'Let’s stay in. It ___ hard outside.', secenek: ['is snowing', ['snows', '{snows} genel iklimi anlatır. Burada şu anki hava yüzünden evde kalıyorsunuz.'], ['snowing', '{is} eksik.'], ['is snow', '{is} var ama fiil {-ing} almamış. İkisi birlikte olmadan “sürüyor” anlamı çıkmaz.']], tr: 'Evde kalalım. Dışarıda yoğun kar yağıyor.', neden: 'Kararın nedeni şu anki hava: fotoğraf.' },
       { id: 'h2', tur: 'yaz', zaman: 'genis', kok: 'rise', cumle: 'The sun ___ later in winter.', cevap: ['rises'], tr: 'Kışın güneş daha geç doğar.', neden: 'Her kış tekrar eden genel bir doğru.' },
       { id: 'h3', tur: 'sec', cumle: 'I ___ my grandmother’s old bike until mine is fixed.', secenek: ['am using', ['use', 'Kalıcı bir düzen gibi duyulurdu. {until} geçici olduğunu söylüyor.'], ['using', '{am} eksik.'], ['uses', '{I} ile fiil {-s} almaz.']], tr: 'Benimki tamir edilene kadar anneannemin eski bisikletini kullanıyorum.', neden: '{until mine is fixed}: geçici durum.' },
       { id: 'h4', tur: 'yaz', zaman: 'simdi', kok: 'wait', fiil: 'they / wait', cumle: 'Look at that queue! What ___ for?', cevap: ['are they waiting'], tr: 'Şu kuyruğa bak! Ne bekliyorlar?', neden: '{Look!} şu anı gösterir, soruda {are} öne geçer.' },

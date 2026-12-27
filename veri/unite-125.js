@@ -82,7 +82,7 @@
         tr: 'Kaya Bey hastanede yatıyor. Çiçeklerini sulayalım mı?', neden: 'Yatan hasta: {in hospital}. ABD’de {in the hospital}. {in bed, in prison} de {the} almaz.', ipucu: ['Yatıyor, tıpkı {in bed} gibi.', 'İngiltere’de {the} yok.'] },
       { id: 'n7', tur: 'sec', durum: 'Ece terfi aldı. Bütün aile evde, pasta masada.', cumle: 'Let’s have the party ___ my aunt’s. She’s got a garden.',
         secenek: ['at', ['on', 'Birinin evi: {at my aunt’s}.'], ['to', '{to} gidiş söyler: {go to my aunt’s}. Orada: {at}.']],
-        tr: 'Partiyi teyzemlerde yapalım. Bahçesi var.', neden: '{at} + kişi + {’s}: “-lerde”.', ipucu: ['{aunt’s} arkasında ev kelimesi saklı.', 'Türkçedeki “teyzemlerde”.'] },
+        tr: 'Partiyi teyzemlerde yapalım. Bahçesi var.', neden: '“Teyzemlerde” derken ev kelimesi söylenmez. İngilizcede {at} ile {’s} aynı işi görür, {house} düşer.', ipucu: ['{aunt’s} arkasında ev kelimesi saklı.', 'Türkçedeki “teyzemlerde”.'] },
       { id: 'n8', tur: 'diz', durum: 'Sam ilk kez at binmiş. Oturamıyor, ayakta anlatıyor.', tr: 'Bir atın üstünde uyuyakaldım!', parca: ['I fell', 'asleep', 'on', 'a horse!'], sahte: ['in', 'at'],
         neden: 'Üstüne binilenler {on}: {on a horse, on a bike}.', ipucu: ['Atın içine binilmez!', '{fall asleep}: uyuyakalmak.'] }
     ],
@@ -90,7 +90,7 @@
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'kalip', kok: 'concert', fiil: 'a / concert', durum: 'Annen dokuzuncu kez arıyor. Arkadan davul sesi geliyor.', diyalog: [['Anne', 'What’s that noise? Where are you?'], ['Sen', 'I’m ___! I told you this morning.']], cevap: ['at a concert'],
         tani: { 'in a concert': '{in a concert} sahnedeysen olur! Dinleyici {at a concert}.', 'on a concert': 'Olay: {at a concert}.', 'at concert': '{a} gerekir: {at a concert}.' },
-        tr: 'Konserdeyim! Sabah söyledim ya.', neden: 'Etkinlik: {at a concert}.', ipucu: ['Sahnede değilsin, izliyorsun.'] },
+        tr: 'Konserdeyim! Sabah söyledim ya.', neden: 'Binanın içini değil, orada katıldığın etkinliği söylüyorsun. Etkinlik {at} ister: {at a concert}.', ipucu: ['Sahnede değilsin, izliyorsun.'] },
       { id: 'o2', tur: 'sec', secenekTr: true, durum: 'Aynı okuldan iki kişi seni arıyor. Biri veli, biri öğretmen.', diyalog: [['Sam', 'My son’s at school.'], ['Mina', 'I’m in the school, but there’s nobody here!']],
         secenek: ['Sam oğlunun derste olduğunu, Mina binanın içinde olduğunu söylüyor.', ['Mina oğlunun derste olduğunu, Sam binanın içinde olduğunu söylüyor.', '{at school}: okula gidiyor, derste. Bunu söyleyen Sam.'], ['İkisi de okulun kapalı olduğunu söylüyor.', '{at school} tam tersi: çocuk derste.']],
         tr: 'Sam: Oğlum okulda. Mina: Okulun içindeyim, ama burada kimse yok!', neden: '{the} olmadan kurum, {the} ile bina.', ipucu: ['Hangisi boş koridora bakıyor?'] },

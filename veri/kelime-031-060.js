@@ -22,10 +22,10 @@
     { id: 'man', en: 'man', tr: 'adam, erkek', tur: 'isim', sira: 112, bicim: 'man (tekil), men (çoğul)', not: 'Çoğulu {mans} değil {men}: {two men}.', cumle: {
       genis: ['That *man* [works|work] in our office.', 'O adam bizim ofiste çalışır.'], simdi: ['An old *man* [is feeding|feed] the birds.', 'Yaşlı bir adam kuşları besliyor.'],
       gecmis: ['The *man* [asked|ask] for a glass of water.', 'Adam bir bardak su istedi.'], gelecek: ['A young *man* [will meet|meet] you at the airport.', 'Seni havaalanında genç bir adam karşılayacak.'] } },
-    { id: 'change', en: 'change', tr: 'değişmek, değiştirmek', tur: 'fiil', sira: 113, bicim: 'change / changes, changing, changed', cumle: {
+    { id: 'change', en: 'change', tr: 'değişmek, değiştirmek', tur: 'fiil', sira: 113, bicim: 'change / changes, changing, changed', not: 'Bir şeyi değiştirmek de kendiliğinden değişmek de {change}: {I changed my mind. The weather changed.} İsim olarak “bozuk para, para üstü”: {Keep the change.}', cumle: {
       genis: ['The weather [changes|change] quickly in spring.', 'İlkbaharda hava çabuk değişir.'], simdi: ['Our street [is changing|change] fast.', 'Sokağımız hızla değişiyor.'],
       gecmis: ['They [changed|change] the lock last week.', 'Geçen hafta kilidi değiştirdiler.'], gelecek: ['I [will change|change] the light bulb.', 'Ampulü değiştireceğim.'] } },
-    { id: 'place', en: 'place', tr: 'yer', tur: 'isim', sira: 114, bicim: 'place, places', cumle: {
+    { id: 'place', en: 'place', tr: 'yer', tur: 'isim', sira: 114, bicim: 'place, places', not: 'Gidilen, bulunulan yer {place}; içeride kalan boşluk {space} ya da {room}. Bir şeyin yerine {in place of}, “olmak, yapılmak” {take place}.', cumle: {
       genis: ['This *place* [gets|get] very busy at lunchtime.', 'Burası öğle vakti çok kalabalık olur.'], simdi: ['We [are looking|look] for a quiet *place*.', 'Sakin bir yer arıyoruz.'],
       gecmis: ['They [found|find] a nice *place* near the river.', 'Nehrin yakınında güzel bir yer buldular.'], gelecek: ['I [will save|save] you a *place* at our table.', 'Masamızda sana bir yer ayıracağım.'] } },
     { id: 'long', en: 'long', tr: 'uzun', tur: 'sıfat', sira: 115, bicim: 'long, longer, longest', not: 'Uzunluk ve süre için kullanılır. İnsan boyu için {tall}: {She is tall.}', cumle: {
@@ -34,13 +34,13 @@
     { id: 'feel', en: 'feel', tr: 'hissetmek', tur: 'fiil', sira: 117, bicim: 'feel / feels, feeling, felt', not: 'Şu anki hâl için iki biçim de olur: {I feel fine, I’m feeling fine.} “Bence” anlamında ise yalındır: {I feel this is wrong.}', cumle: {
       genis: ['I [feel|feel] tired in the mornings.', 'Sabahları kendimi yorgun hissederim.'], simdi: ['She [is feeling|feel] better today.', 'Bugün kendini daha iyi hissediyor.'],
       gecmis: ['We [felt|feel] cold on the boat.', 'Teknede üşüdük.'], gelecek: ['You [will feel|feel] better after a good sleep.', 'İyi bir uykudan sonra kendini daha iyi hissedeceksin.'] } },
-    { id: 'problem', en: 'problem', tr: 'sorun', tur: 'isim', sira: 120, bicim: 'problem, problems', cumle: {
+    { id: 'problem', en: 'problem', tr: 'sorun', tur: 'isim', sira: 120, bicim: 'problem, problems', not: 'Çözmek {solve}: {solve a problem}. Yapmakta zorlanmak {have a problem with}. Teşekküre ya da ricaya cevap olarak {No problem!} “Sorun değil.”', cumle: {
       genis: ['This *problem* [comes|come] back every winter.', 'Bu sorun her kış geri gelir.'], simdi: ['The engineers [are solving|solve] the *problem*.', 'Mühendisler sorunu çözüyor.'],
       gecmis: ['Nobody [noticed|notice] the *problem*.', 'Sorunu kimse fark etmedi.'], gelecek: ['We [will talk|talk] about the *problem* tomorrow.', 'Sorunu yarın konuşacağız.'] } },
     { id: 'write', en: 'write', tr: 'yazmak', tur: 'fiil', sira: 121, bicim: 'write / writes, writing, wrote', not: '{writing} tek {t}, üçüncü biçim {written} çift {t} ile yazılır.', cumle: {
       genis: ['He [writes|write] short stories.', 'Kısa öyküler yazar.'], simdi: ['I [am writing|write] a message to my teacher.', 'Öğretmenime mesaj yazıyorum.'],
       gecmis: ['She [wrote|write] her name on the box.', 'Kutunun üstüne adını yazdı.'], gelecek: ['We [will write|write] the rules on the board.', 'Kuralları tahtaya yazacağız.'] } },
-    { id: 'great', en: 'great', tr: 'harika; büyük', tur: 'sıfat', sira: 124, bicim: 'great, greater, greatest', cumle: {
+    { id: 'great', en: 'great', tr: 'harika; büyük', tur: 'sıfat', sira: 124, bicim: 'great, greater, greatest', not: '{very great} denmez, {great} zaten çok güçlü bir “iyi”dir; güçlendirmek için {really great}. Akrabalarda bir kuşak geriye gider: {great-grandmother} büyük büyükanne.', cumle: {
       genis: ['Your idea [sounds|sound] *great*.', 'Fikrin kulağa harika geliyor.'], simdi: ['The children [are having|have] a *great* time.', 'Çocuklar harika vakit geçiriyor.'],
       gecmis: ['You [did|do] a *great* job.', 'Harika bir iş çıkardın.'], gelecek: ['It [will be|be] a *great* concert.', 'Harika bir konser olacak.'] } },
     { id: 'try', en: 'try', tr: 'denemek, çalışmak', tur: 'fiil', sira: 125, bicim: 'try / tries, trying, tried', not: 'Ünsüz + {y}: {tries, tried}. {-ing} önünde {y} kalır: {trying}.', cumle: {
@@ -55,7 +55,7 @@
     { id: 'part', en: 'part', tr: 'parça, bölüm', tur: 'isim', sira: 130, bicim: 'part, parts', not: '{take part in} “-e katılmak” demektir.', cumle: {
       genis: ['This *part* [connects|connect] the two pipes.', 'Bu parça iki boruyu birbirine bağlar.'], simdi: ['We [are reading|read] the last *part* of the story.', 'Hikâyenin son bölümünü okuyoruz.'],
       gecmis: ['The best *part* [came|come] at the end.', 'En güzel bölüm sonda geldi.'], gelecek: ['You [will need|need] a new *part* for this machine.', 'Bu makine için yeni bir parçaya ihtiyacın olacak.'] } },
-    { id: 'point', en: 'point', tr: 'nokta; asıl mesele', tur: 'isim', sira: 131, bicim: 'point, points', cumle: {
+    { id: 'point', en: 'point', tr: 'nokta; asıl mesele', tur: 'isim', sira: 131, bicim: 'point, points', not: 'Söylenen sözün özü de {point}: {That’s a good point.} Boşuna olan iş için {There’s no point in} + {-ing}. Ondalık sayıda virgül yerine nokta okunur: 2.5 {two point five}.', cumle: {
       genis: ['Both roads [meet|meet] at this *point*.', 'İki yol da bu noktada birleşir.'], simdi: ['You [are missing|miss] the *point*.', 'Asıl meseleyi kaçırıyorsun.'],
       gecmis: ['She [made|make] a good *point* in the meeting.', 'Toplantıda iyi bir noktaya değindi.'], gelecek: ['We [will start|start] from this *point* next week.', 'Haftaya bu noktadan başlayacağız.'] } },
     { id: 'help', en: 'help', tr: 'yardım etmek', tur: 'fiil', sira: 133, bicim: 'help / helps, helping, helped', not: 'Kişi doğrudan gelir, {to} gerekmez: {Help me.} Konu {with} ile bağlanır: {Help me with this box.}', cumle: {
@@ -64,10 +64,10 @@
     { id: 'ask', en: 'ask', tr: 'sormak; istemek', tur: 'fiil', sira: 134, bicim: 'ask / asks, asking, asked', not: '{ask me} “bana sor”, {ask for help} “yardım iste”. {ask to me} denmez.', cumle: {
       genis: ['My son [asks|ask] a lot of questions.', 'Oğlum çok soru sorar.'], simdi: ['The teacher [is asking|ask] for your name.', 'Öğretmen adını soruyor.'],
       gecmis: ['I [asked|ask] the driver for help.', 'Şoförden yardım istedim.'], gelecek: ['We [will ask|ask] for a bigger room.', 'Daha büyük bir oda isteyeceğiz.'] } },
-    { id: 'meet', en: 'meet', tr: 'buluşmak, tanışmak', tur: 'fiil', sira: 135, bicim: 'meet / meets, meeting, met', cumle: {
+    { id: 'meet', en: 'meet', tr: 'buluşmak, tanışmak', tur: 'fiil', sira: 135, bicim: 'meet / meets, meeting, met', not: 'İlk kez tanışmak da sözleşip buluşmak da {meet}. Araya edat girmez: {I met Ece at the station.} Geçmişi {met}. İsmi {meeting}, toplantı.', cumle: {
       genis: ['We [meet|meet] at the cafe every Friday.', 'Her cuma kafede buluşuruz.'], simdi: ['I [am meeting|meet] a lot of new people these days.', 'Bu aralar birçok yeni insanla tanışıyorum.'],
       gecmis: ['They [met|meet] at university.', 'Üniversitede tanıştılar.'], gelecek: ['I [will meet|meet] you outside the cinema.', 'Seninle sinemanın önünde buluşacağım.'] } },
-    { id: 'start', en: 'start', tr: 'başlamak, başlatmak', tur: 'fiil', sira: 136, bicim: 'start / starts, starting, started', cumle: {
+    { id: 'start', en: 'start', tr: 'başlamak, başlatmak', tur: 'fiil', sira: 136, bicim: 'start / starts, starting, started', not: 'Arkasına {to} da {-ing} de gelir, anlam değişmez: {It started raining. It started to rain.} {begin} aynı işi görür, biraz daha resmîdir.', cumle: {
       genis: ['The lesson [starts|start] at nine.', 'Ders dokuzda başlar.'], simdi: ['Be quiet, the show [is starting|start].', 'Sessiz ol, gösteri başlıyor.'],
       gecmis: ['It [started|start] to rain.', 'Yağmur yağmaya başladı.'], gelecek: ['The new season [will start|start] in March.', 'Yeni sezon martta başlayacak.'] } },
     { id: 'talk', en: 'talk', tr: 'konuşmak', tur: 'fiil', sira: 137, bicim: 'talk / talks, talking, talked', not: '{talk to} biriyle, {talk about} bir şey hakkında konuşmak.', cumle: {

@@ -51,7 +51,7 @@
       kullanim: [
         { ad: 'Adres verirken', ac: 'Sokak ve meydan yalın.', gunluk: [['The bakery’s in Park Street, next to the bank.', 'Fırın Park Sokak’ta, bankanın yanında.']], kariyer: [['Our office is on Victory Square.', 'Ofisimiz Zafer Meydanı’nda.']] },
         { ad: 'Havaalanı, istasyon', ac: 'Yer adıyla yalın, adı yoksa {the}.', gunluk: [['Does this bus go to the airport?', 'Bu otobüs havaalanına gider mi?']], kariyer: [['I’ll meet you at Ankara Station.', 'Seni Ankara Garı’nda karşılarım.']] },
-        { ad: 'Otel, müze, sinema', ac: 'Genelde {the}.', gunluk: [['Let’s go to the Science Museum.', 'Bilim Müzesi’ne gidelim.']], kariyer: [['The party’s at the Palace Hotel.', 'Parti Palace Otel’de.']] },
+        { ad: 'Otel, müze, sinema', ac: 'Adın sonunda {hotel, museum} gibi türünü söyleyen bir kelime varsa genelde {the} gelir.', gunluk: [['Let’s go to the Science Museum.', 'Bilim Müzesi’ne gidelim.']], kariyer: [['The party’s at the Palace Hotel.', 'Parti Palace Otel’de.']] },
         { ad: 'Dükkân ve lokanta', ac: 'Kişi adı + {’s} yalın.', gunluk: [['We had soup at Mina’s.', 'Mina’nın yerinde çorba içtik.']], kariyer: [['The team’s having lunch at Ali’s.', 'Ekip Ali’nin Yeri’nde yemekte.']] },
         { ad: 'Kurumlar', ac: 'Harf harf okunan birçoğu {the} ile.', gunluk: [['I heard it on the BBC.', 'BBC’de duydum.']], kariyer: [['She used to work for the UN.', 'Eskiden Birleşmiş Milletler’de çalışırdı.']] }
       ],
@@ -82,7 +82,7 @@
         neden: 'Sokak adları yalın gelir: {Park Street}.', ipucu: ['Sokak ve meydan adlarının önü boş kalır.', 'Fırın ise adsız: {the new bakery}.'] },
       { id: 'n5', tur: 'sec', durum: 'Turist grubu kapıda. Rehber fiyatları anlatıyor, elinde tarçın var.', cumle: 'You can find any spice you want in ___.',
         secenek: ['the Grand Bazaar', ['Grand Bazaar', 'Sıfatla kurulan yer adı {the} ister: {the Grand Bazaar}.'], ['a Grand Bazaar', 'Belli tek bir yer: {the Grand Bazaar}.']],
-        tr: 'İstediğiniz her baharatı Kapalıçarşı’da bulabilirsiniz.', neden: '{Grand} bir sıfat. {the White House, the Blue Mosque} da böyle.', ipucu: ['İlk kelime yer adı mı, sıfat mı?', '{the White House} gibi kurulmuş.'] },
+        tr: 'İstediğiniz her baharatı Kapalıçarşı’da bulabilirsiniz.', neden: '{Grand} bir sıfat, {Bazaar} ise sıradan bir isim. Böyle kurulan yer adları {the} alır: {the Blue Mosque}.', ipucu: ['İlk kelime yer adı mı, sıfat mı?', '{the White House} gibi kurulmuş.'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'tower', fiil: 'Tower / of / London', durum: 'Kerem’in elinde fotoğraf makinesi, arkanızda kuzgunlu, taş bir kale.', cumle: 'Take a photo of me in front of ___!', cevap: ['the Tower of London'],
         tani: { 'tower of london': 'İçinde {of} var, {the} ister: {the Tower of London}.', 'the london tower': 'Bu yerin adı {of} ile kurulu: {the Tower of London}.', 'london tower': 'Bu yerin adı {of} ile kurulu: {the Tower of London}.', 'the tower london': 'Araya {of} girer: {the Tower of London}.', 'the tower of the london': 'Şehir adı yalın: {the Tower of London}.' },
         tr: 'Londra Kulesi’nin önünde bir fotoğrafımı çek!', neden: '{of} ile kurulan adlar hep {the} ile başlar.', ipucu: ['İçinde {of} geçen adlar nasıl başlar?', '? + {Tower} + {of} + şehir.'] },

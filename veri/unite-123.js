@@ -47,7 +47,7 @@
         { ad: 'İçinde ne var?', ac: 'Oda, kutu, çanta, su, ülke.', gunluk: [['There’s a spider in the bath!', 'Küvette örümcek var!']], kariyer: [['Your report’s in my bag.', 'Raporun çantamda.']] },
         { ad: 'Yüzeyde ne var?', ac: 'Masa, duvar, tavan, sayfa, vücut.', gunluk: [['You’ve got chocolate on your nose.', 'Burnunda çikolata var.']], kariyer: [['Sign on the last page, please.', 'Lütfen son sayfayı imzalayın.']] },
         { ad: 'Nerede bekliyorsun?', ac: 'Durak, kapı, köşe, ışıklar: {at}.', gunluk: [['I’m waiting at the bus stop.', 'Otobüs durağında bekliyorum.']], kariyer: [['There’s somebody at reception for you.', 'Resepsiyonda seni bekleyen biri var.']] },
-        { ad: 'Kaçıncı kat?', ac: 'Kat bir yüzeydir.', gunluk: [['We live on the third floor.', 'Üçüncü katta oturuyoruz.']], kariyer: [['The kitchen’s on the top floor.', 'Mutfak en üst katta.']] },
+        { ad: 'Kaçıncı kat?', ac: 'Katı üstünde durduğun bir yüzey gibi düşün; bu yüzden {in} değil {on}.', gunluk: [['We live on the third floor.', 'Üçüncü katta oturuyoruz.']], kariyer: [['The kitchen’s on the top floor.', 'Mutfak en üst katta.']] },
         { ad: 'Aynı yer, iki bakış', ac: 'İçeride mi, orada mı?', gunluk: [['It’s raining. Wait in the shop.', 'Yağmur yağıyor. Dükkânın içinde bekle.']], kariyer: [['He’s at the shop. He’ll be back soon.', 'Dükkâna gitti. Birazdan döner.']] }
       ],
       yazim: [
@@ -69,7 +69,7 @@
         tr: 'Kapıda biri var!', neden: '{at the door}: kapının önünde, bir noktada.', ipucu: ['Kapı çaldı mı, yoksa kâğıt mı yapıştırıldı?', '{at} bir noktayı gösterir.'] },
       { id: 'n2', tur: 'sec', durum: 'Duş alacaksın ama havlu yerinde yok. Aynaya bakıyorsun.', cumle: 'There’s a message for you ___ the mirror.',
         secenek: ['on', ['in', '{in the mirror} yansımanı görürsün. Yazı yüzeyde: {on the mirror}.'], ['at', '{at} bir nokta söyler. Yazı yüzeyin üstünde: {on}.']],
-        tr: 'Aynada sana bir mesaj var.', neden: 'Aynanın yüzeyine yazılmış: {on}.', ipucu: ['Rujla yazılmış olabilir.', 'Aynanın içinde sen varsın, üstünde yazı.'] },
+        tr: 'Aynada sana bir mesaj var.', neden: 'Yazı aynanın içinde değil, dokunduğun yüzeyinde. Yüzey {on} ister; {in the mirror} yansımadır.', ipucu: ['Rujla yazılmış olabilir.', 'Aynanın içinde sen varsın, üstünde yazı.'] },
       { id: 'n3', tur: 'yaz', zaman: 'kalip', kok: 'stop', fiil: 'the bus stop', durum: 'Sam telefonda, rüzgâr uğulduyor. Yarım saattir aynı yerdesiniz.', cumle: 'We’re ___. Where’s the bus?', cevap: ['at the bus stop'],
         tani: { 'in the bus stop': 'Durak bir nokta: {at the bus stop}.', 'on the bus stop': 'Durağın üstüne çıkmadınız: {at the bus stop}.', 'at bus stop': '{the} gerekir: {at the bus stop}.' },
         tr: 'Otobüs durağındayız. Otobüs nerede?', neden: 'Durak haritada bir nokta: {at}. {at the corner, at the station} de öyle.', ipucu: ['İçine girilen bir oda değil.', 'Buluşma yerlerinin kelimesi.'] },
@@ -107,7 +107,7 @@
         tani: { 'in the wall': 'Resim duvarın içine girmez, yüzeyine asılır: {on the wall}.', 'at the wall': 'Yüzeye asılır: {on the wall}.', 'on wall': '{the} gerekir: {on the wall}.' },
         tr: 'Duvara birkaç resim asalım!', neden: 'Duvar bir yüzey: {on the wall}.', ipucu: ['Çivi {in}, resim ...'] },
       { id: 'o7', tur: 'diz', durum: 'Kaptan elini gözüne siper etti. Sam balığa çıkmış, pişman.', tr: 'Gölün ortasında bir ada var.', parca: ['There’s an island', 'in', 'the middle', 'of the lake.'], sahte: ['on', 'at'],
-        neden: '{in the middle of}: “ortasında”.', ipucu: ['“Ortasında”: içeride sayılır, {of} ile bağlanır.'] }
+        neden: 'Ada gölün içinde, tam ortasında. Çevrili bir yer olduğu için {in} ile başlar: {in the middle of}.', ipucu: ['“Ortasında”: içeride sayılır, {of} ile bağlanır.'] }
     ],
 
     zor: [

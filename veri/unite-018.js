@@ -58,7 +58,7 @@
         secenek: ['Eskiden öğretmenmiş, şimdi başka bir iş yapıyor.', ['Şu anda öğretmen.', 'O zaman {Nora is a teacher} denirdi. {used to} “artık değil” der.'], ['Öğretmen olmaya alışkın.', 'O zaman {is used to being} denirdi. Burada {is} yok.']],
         tr: 'Nora eskiden öğretmendi.', neden: '{used to be}: eskiden doğruydu, artık değil.', ipucu: ['{used to} yanında gizli bir bilgi var: bugün?', 'Eski durum, artık geçerli değil.'] },
       { id: 'n2', tur: 'diz', durum: 'Misafirine mahalleyi gezdiriyorsun. Önünüzde bir otopark var.', tr: 'Eskiden burada bir pazar vardı.', parca: ['There', 'used to', 'be', 'a market', 'here.'], sahte: ['was'],
-        neden: '“Eskiden ... vardı” = {There used to be}.', ipucu: ['“Vardı” cümlesi {There} ile başlar.', '{used to} yanında yalın fiil: {be}.'] },
+        neden: '“Eskiden vardı, artık yok” iki bilgiyi birden taşır. Bir şeyin varlığı için kalıp {There used to be}.', ipucu: ['“Vardı” cümlesi {There} ile başlar.', '{used to} yanında yalın fiil: {be}.'] },
       { id: 'n3', tur: 'sec', durum: 'Kahveyi bırakıp çaya geçtin.', cumle: 'I ___ a lot of coffee, but now I prefer tea.',
         secenek: ['used to drink', ['use to drink', 'Olumlu cümlede sonundaki {-d} yazılır: {used to}.'], ['used to drinking', '{used to} yanında fiil yalın kalır: {drink}.']],
         tr: 'Eskiden çok kahve içerdim ama artık çayı tercih ediyorum.', neden: 'Eski alışkanlık + {but now}: {used to drink}.', ipucu: ['{but now} bir değişimi haber veriyor.', '{used to} + yalın fiil.'] },
@@ -70,17 +70,17 @@
       { id: 'n6', tur: 'diz', durum: 'Tanıdık bir yüz. Eski iş yerinizden olabilir.', tr: 'Eskiden burada mı çalışırdın?', parca: ['Did', 'you', 'use to', 'work', 'here?'], sahte: ['working'],
         neden: 'Soruda geçmişi {Did} taşır, {used} yalın hâline döner: {use to}.', ipucu: ['Soruyu {Did} açar.', '{use to} yanında yalın fiil.'] },
       { id: 'n7', tur: 'yaz', zaman: 'usedTo', kok: 'have', fiil: 'used to / have', durum: 'Eski bir fotoğrafta Kerem’in saçları omuzlarında.', cumle: 'Kerem ___ long hair. Look at this photo!', cevap: ['used to have'],
-        tr: 'Kerem’in eskiden uzun saçları vardı. Şu fotoğrafa bak!', neden: 'Eski görünüş: {used to have}.', ipucu: ['“Vardı” burada sahip olmak: {have}.', '{used to} yanında {has} değil yalın biçim.'] },
+        tr: 'Kerem’in eskiden uzun saçları vardı. Şu fotoğrafa bak!', neden: 'Fotoğraftaki saç bugün yok. Eskiden olup artık olmayan görünüş {used to have} ile söylenir.', ipucu: ['“Vardı” burada sahip olmak: {have}.', '{used to} yanında {has} değil yalın biçim.'] },
       { id: 'n8', tur: 'sec', durum: 'Dün akşam zil çaldığında ne yapıyordun?', cumle: 'I ___ TV when the doorbell rang.',
         secenek: ['was watching', ['used to watch', '{used to} eski bir düzeni anlatır. Burada tek bir an var: zil çaldı.'], ['use to watch', 'Bu biçim tek başına kullanılmaz; ayrıca burada tek bir anda süren iş var.']],
-        tr: 'Zil çaldığında televizyon izliyordum.', neden: 'Tek bir anda süren iş: {was} + {-ing}.', ipucu: ['Eski bir alışkanlık mı, dün akşamki bir an mı?', '{when the doorbell rang}: araya giren olay.'] }
+        tr: 'Zil çaldığında televizyon izliyordum.', neden: 'Zil çaldığı an dizi sürüyordu. Tek bir anda süren iş {was} + {-ing} ister; {used to} eski bir düzeni anlatır.', ipucu: ['Eski bir alışkanlık mı, dün akşamki bir an mı?', '{when the doorbell rang}: araya giren olay.'] }
     ],
 
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'usedTo', kok: 'go', fiil: 'used to / go', durum: 'Eskiden her gün yüzmeye giderdin, artık vaktin yok.', diyalog: [['Nora', 'Do you go swimming much?'], ['Sen', 'Not now, but I ___ every day.']], cevap: ['used to go'],
         tr: 'Şu an değil ama eskiden her gün giderdim.', neden: '{Not now} bugünü, {used to go} eskiyi söylüyor.', ipucu: ['{Not now, but} dedin. Eski düzeni söyle.'] },
       { id: 'o2', tur: 'yaz', zaman: 'usedTo', kok: 'get', fiil: 'did / you / use to / get', durum: 'Sam çiftlikte büyümüş. Erken kalkıp kalkmadıklarını sor.', diyalog: [['Sam', 'I grew up on a farm.'], ['Sen', 'Really? ___ up very early?'], ['Sam', 'Yes, at five every day!']], cevap: ['Did you use to get'],
-        tr: 'Gerçekten mi? Çok erken mi kalkardın?', neden: 'Eski düzenin sorusu: {Did you use to get}.', ipucu: ['{Did} varsa {used} nasıl yazılır?'] },
+        tr: 'Gerçekten mi? Çok erken mi kalkardın?', neden: 'Eski bir düzeni soruyorsun. Geçmişi {did} üstlendiği için {used} sonundaki {-d} düşer: {use to}.', ipucu: ['{Did} varsa {used} nasıl yazılır?'] },
       { id: 'o3', tur: 'sec', secenekTr: true, durum: 'Ece on yıldır tek başına yaşıyor ve bundan memnun. Hangisi onu anlatıyor?', diyalog: [['Kerem', 'Ece used to live alone.'], ['Mina', 'Ece is used to living alone.']],
         secenek: ['Mina’nın cümlesi: yalnız yaşamaya alışkın.', ['Kerem’in cümlesi: uzun süredir yalnız yaşıyor.', 'Kerem’in cümlesi “eskiden yalnız yaşardı, artık yaşamıyor” der. Ece hâlâ yalnız yaşıyor.'], ['İkisi aynı anlama gelir.', 'Biri bitmiş bir dönemi, öteki bugünkü alışkanlığı anlatır. Yapıları da farklı: {used to live}, {is used to living}.']],
         tr: 'Ece yalnız yaşamaya alışkın.', neden: '{used to} + yalın fiil: eskiden. {be used to} + {-ing}: alışkın olmak.', ipucu: ['Birinde {is} ve {-ing} var. Bu neyi değiştiriyor?'] },

@@ -64,7 +64,7 @@
         tr: 'Gözlerin kızarmış. Ağladın mı?', neden: 'Kızarıklık, az önceki işin izi. Soruda {have} öne geçer: {have you been crying}.', ipucu: ['{have} + özne + {been} + {-ing}.', '{cry}: {y} yerinde kalır, {crying}.'] },
       { id: 'n5', tur: 'sec', durum: 'Kendi öğrenme serüvenini anlatıyorsun. Başlangıç yılın 2022.', cumle: 'I’ve been learning English ___ 2022.',
         secenek: ['since', ['for', '{for} bir miktar ister: {for three years}. 2022 ise bir başlangıç noktası.'], ['during', '{during} bir dönemin içini anlatır. “-den beri” için {since} gerekir.']],
-        tr: '2022’den beri İngilizce öğreniyorum.', neden: '2022 başlangıç noktası: {since}.', ipucu: ['2022 bir miktar mı, bir nokta mı?', '“-den beri” hangisi?'] },
+        tr: '2022’den beri İngilizce öğreniyorum.', neden: '2022 bir süre değil, takvimdeki başlangıç noktası. Başlangıcı {since} gösterir, süreyi {for}.', ipucu: ['2022 bir miktar mı, bir nokta mı?', '“-den beri” hangisi?'] },
       { id: 'n6', tur: 'diz', durum: 'Yeni komşunla tanışıyorsun.', tr: 'Ne zamandır burada yaşıyorsun?', parca: ['How long', 'have', 'you', 'been', 'living', 'here?'], sahte: ['are'],
         neden: 'Süre sorusu: {How long have you been} + {-ing}. {are} yalnızca şu ana bakar.', ipucu: ['{How long} süre sorar. Yardımcı fiil {are} mı, {have} mi?', '{have} + {you} + {been} + {-ing}.'] },
       { id: 'n7', tur: 'yaz', zaman: 'perfectSurer', kok: 'drive', fiil: 'have been / drive', durum: 'Kerem sabah erkenden yola çıktı. Yeni vardı, gözleri kapanıyor.', cumle: 'Kerem is very tired. He ___ all day.', cevap: ['has been driving'],

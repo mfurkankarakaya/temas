@@ -32,7 +32,7 @@
       sonuc: '{like} genel bir zevk: {-ing} rahatça gelir. {would like} **şu anki istek**: hep {to}. Fırsat kaçtıysa araya {have} girer: {would like to have} + üçüncü biçim.'
     },
     ogren: {
-      sezdir: 'Garson soruyor: {Would you like some tea?} Sen cevap veriyorsun: {Yes, I like tea.} Garson bekliyor. Sen bekliyorsun. Çay gelmiyor. Çünkü sen çayı sevdiğini söyledin, istediğini değil! İstemek için sihirli iki harf eksik: {Yes, I’d like some tea.}',
+      sezdir: 'Garson soruyor: {Would you like some tea?} Sen cevap veriyorsun: {Yes, I like tea.} Garson bekliyor. Sen bekliyorsun. Çay gelmiyor. Çünkü sen çayı sevdiğini söyledin, istediğini değil! İstemek için küçücük bir {’d} eksik: {Yes, I’d like some tea.}',
       mantik: [
         '{like, love, hate} genel zevki anlatır ve arkasına {-ing} de {to} da alabilir: {I like dancing. / I like to dance.} {like to do} ayrıca “iyi bir alışkanlık diye yapmak” olabilir: {I like to check my work twice.} Hâlâ süren bir duruma, yaşadığın yere gelince {-ing} seçilir: {I like living here.}',
         '{would like, would love, would hate} belirli bir istektir ve **her zaman** {to} alır: {I’d love to go.} Olmadıysa: {I’d love to have gone}. {enjoy, mind} ise yalnızca {-ing} ister: {I enjoy dancing. I don’t mind waiting.}'
@@ -48,7 +48,7 @@
         { ad: 'like, love, hate + -ing', ac: 'Zevk ve alışkanlık. {to} da duyulur.', gunluk: [['I love sleeping with the window open.', 'Pencere açık uyumaya bayılırım.'], ['Kerem hates losing at chess.', 'Kerem satrançta kaybetmekten nefret eder.']], kariyer: [['Do you like working in a team?', 'Ekiple çalışmayı sever misin?']] },
         { ad: 'like to do', ac: '“Doğrusu bu” diye yapılan iş.', gunluk: [['I like to clean the kitchen before bed.', 'Yatmadan önce mutfağı temizlemeyi tercih ederim.']], kariyer: [['She likes to arrive ten minutes early.', 'On dakika erken gelmeyi âdet edinmiştir.']] },
         { ad: 'would like to', ac: 'Şu anki istek, ikram, davet.', gunluk: [['Would you like to dance?', 'Dans etmek ister misin?'], ['I’d love to see your garden.', 'Bahçeni görmeyi çok isterim.']], kariyer: [['We’d like to offer you the job.', 'Size bu işi teklif etmek istiyoruz.']] },
-        { ad: 'would like to have done', ac: 'Fırsat geride kaldı.', gunluk: [['I’d love to have seen their faces.', 'Yüzlerini görmeyi çok isterdim.']], kariyer: [['I’d like to have stayed, but I had a client.', 'Kalmak isterdim ama müşterim vardı.']] },
+        { ad: 'would like to have done', ac: 'İsterdin ama fırsat geride kaldı; {have done} bunu gösterir.', gunluk: [['I’d love to have seen their faces.', 'Yüzlerini görmeyi çok isterdim.']], kariyer: [['I’d like to have stayed, but I had a client.', 'Kalmak isterdim ama müşterim vardı.']] },
         { ad: 'Yaşadığın durum', ac: 'Şu an içindeysen {-ing}.', gunluk: [['Do you like living in Izmir?', 'İzmir’de yaşamayı seviyor musun?']], kariyer: [['I like being my own boss.', 'Kendi işimin patronu olmayı seviyorum.']] }
       ],
       yazim: [
@@ -70,12 +70,12 @@
         tr: 'Gelmeyi çok isterim.', neden: '{would love to}: davete sıcak bir cevap.', ipucu: ['{I love} mı duydun, {I’d love} mı?', '{’d} isteği taşır.'] },
       { id: 'n2', tur: 'sec', durum: 'Lokantada garson elinde kalemle bekliyor.', cumle: 'I’d like ___ the fish, please.',
         secenek: ['to try', ['trying', '{would like} hep {to} ister: {to try}.'], ['try', 'Araya {to} girer: {I’d like to try}.']],
-        tr: 'Balığı denemek istiyorum lütfen.', neden: 'İstek: {would like to} + yalın fiil.', ipucu: ['{I like} mı, {I’d like} mı?', 'İstek ileriye bakar.'] },
+        tr: 'Balığı denemek istiyorum lütfen.', neden: 'Balığı sevdiğini değil, bu akşam istediğini söylüyorsun. {would like} bir isteği {to} ile bağlar.', ipucu: ['{I like} mı, {I’d like} mı?', 'İstek ileriye bakar.'] },
       { id: 'n3', tur: 'yaz', zaman: 'kalip', kok: 'like', fiil: 'like (ikram)', durum: 'Misafirin bardağı boşaldı. Çaydanlık elinde.', cumle: '___ some more tea?', cevap: ['Would you like'],
         tani: { 'do you like': 'Bu genel zevkini sorar. İkram için {Would you like}.', 'you would like': 'Soruda {would} öne geçer: {Would you like}.', 'do you want': 'Doğal ama fiil {like}. Daha kibarı: {Would you like}.', 'would you': 'Asıl fiil eksik: {Would you like}.' },
-        tr: 'Biraz daha çay ister misin?', neden: 'İkram: {Would you like} + şey?', ipucu: ['Çayı sevip sevmediğini mi soruyorsun, ikram mı ediyorsun?', '{Would} + {you} + ...'] },
+        tr: 'Biraz daha çay ister misin?', neden: 'Çay ikram ediyorsun, zevkini sormuyorsun. {Do you like} genel zevki sorar, ikramı {Would you like} yapar.', ipucu: ['Çayı sevip sevmediğini mi soruyorsun, ikram mı ediyorsun?', '{Would} + {you} + ...'] },
       { id: 'n4', tur: 'diz', durum: 'Kerem perdeyi kapatıp yorganı kafasına çekti. Dışarıda gök gürlüyor.', tr: 'Kerem yağmuru dinlemeyi sever.', parca: ['Kerem', 'likes', 'listening', 'to', 'the rain.'], sahte: ['listen', 'hearing'],
-        neden: 'Genel zevk: {like} + {-ing}.', ipucu: ['Genel bir zevk mi, şu anki istek mi?', '{likes} + {-ing}.'] },
+        neden: 'O geceyi değil, genel olarak sevdiği bir şeyi anlatıyorsun. Genel zevk için {like} + {-ing} çok doğaldır.', ipucu: ['Genel bir zevk mi, şu anki istek mi?', '{likes} + {-ing}.'] },
       { id: 'n5', tur: 'sec', durum: 'Nora üç yıldır Ankara’da. Onunla tanışıyorsun.', cumle: 'Do you like ___ in Ankara?',
         secenek: ['living', ['live', '{like} yanında yalın fiil kalmaz: {living}.'], ['to living', '{to} yanında yalın fiil gelir. İçinde olduğu durum için {living}.']],
         tr: 'Ankara’da yaşamayı seviyor musun?', neden: 'İçinde bulunduğu durum: {like} + {-ing}.', ipucu: ['Nora zaten orada yaşıyor.', 'Süren durum: {-ing}.'] },
@@ -84,9 +84,9 @@
         tr: 'Yavru kedi mi? Ah, onları görmeyi çok isterim!', neden: 'Şu anki istek: {would love to} + yalın fiil.', ipucu: ['“Severim” mi, “isterim” mi?', '{would} + {love} + {to} + ...'] },
       { id: 'n7', tur: 'sec', durum: 'Metro tıklım tıklım. Birinin dirseği kaburganda.', cumle: 'I hate ___ at this hour!',
         secenek: ['travelling', ['travel', '{hate} yanında yalın fiil kalmaz: {travelling}.'], ['would travel', '{hate} + {-ing}: genel bir duygu.']],
-        tr: 'Bu saatte yolculuk etmekten nefret ediyorum!', neden: 'Genel duygu: {hate} + {-ing}.', ipucu: ['{love} ve {like} ile aynı aileden.', '{hate} + {-ing}.'] },
+        tr: 'Bu saatte yolculuk etmekten nefret ediyorum!', neden: 'Yalnızca bugünden değil, her günkü çileden yakınıyorsun. Genel duyguda {hate} + {-ing} gelir.', ipucu: ['{love} ve {like} ile aynı aileden.', '{hate} + {-ing}.'] },
       { id: 'n8', tur: 'diz', durum: 'Belgeselde buzlar ve uzun geceler var. Mina battaniyeye sarıldı.', tr: 'Orada yaşamak hiç istemezdim.', parca: ['I’d', 'hate', 'to live', 'there!'], sahte: ['living', 'live'],
-        neden: '{would hate} + {to} + yalın fiil.', ipucu: ['{I’d} = {I would}. Arkası {-ing} mi, {to} mu?', '{would like} ailesi hep aynı şeyi ister.'] }
+        neden: 'Mina orada yaşamıyor, hayal edip ürperiyor. Hayalde {would hate} gelir ve arkası {to} ister.', ipucu: ['{I’d} = {I would}. Arkası {-ing} mi, {to} mu?', '{would like} ailesi hep aynı şeyi ister.'] }
     ],
 
     orta: [
@@ -103,7 +103,7 @@
         olcut: ['En az bir {like/love} + {-ing}.', 'En az iki {would like/love to}.', 'Bir {would hate to} ya da {would like to have}.'], ornek: 'I like walking, but only on flat ground! I’d love to sleep under the stars in Cappadocia. I’d like to learn to sail. I’d hate to climb anything higher than a chair. And I’d love to have danced at my grandparents’ wedding.' },
       { id: 'o5', tur: 'sec', durum: 'Cumartesi akşamı. Deniz arkadaşlarına mesaj atıyor.', diyalog: [['Deniz', '___ you like to go to a concert tonight?'], ['Sam', 'Sounds good! What time?']],
         secenek: ['Would', ['Do', '{tonight}: bu bir davet, genel zevk değil. {Would you like}.'], ['Are', '{like} burada fiil, {be} almaz: {Would you like}.']],
-        tr: 'Bu gece konsere gitmek ister misin?', neden: 'Davet: {Would you like to ... ?}', ipucu: ['Tek bir akşamdan söz ediyor.'] },
+        tr: 'Bu gece konsere gitmek ister misin?', neden: 'Arkadaşlarını bir akşama davet ediyor. {Do you like} genel zevki sorardı, daveti {Would you like} yapar.', ipucu: ['Tek bir akşamdan söz ediyor.'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'check', fiil: 'like / check', durum: 'Kerem kapıyı kilitledi, üç adım attı, geri döndü.', diyalog: [['Mina', 'You’ve locked it. I saw you.'], ['Kerem', 'I know, but I always ___ it twice.']], cevap: ['like to check'],
         tani: { 'like checking': 'Bu “kontrol etmek bana zevk verir” olur. O ise doğrusu böyle diye yapıyor: {like to check}.', 'would like to check': '{always}: bir alışkanlık, tek seferlik istek değil: {like to check}.', 'like check': 'Araya {to} girer: {like to check}.' },
         tr: 'Biliyorum ama hep iki kez kontrol etmek isterim.', neden: '“Doğrusu bu” diye yapılan alışkanlık: {like to} + yalın fiil.', ipucu: ['Zevk için mi yapıyor, içi rahat etsin diye mi?'] },

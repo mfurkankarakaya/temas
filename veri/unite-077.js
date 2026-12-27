@@ -50,7 +50,7 @@
         ['Yön', 'the south of France / southern France', 'the + yön + of / sıfat + ad']
       ],
       kullanim: [
-        { ad: 'Ülkeler ve şehirler', ac: 'Genelde yalın.', gunluk: [['Have you ever been to Japan?', 'Japonya’ya hiç gittin mi?']], kariyer: [['Our main office is in Izmir.', 'Merkez ofisimiz İzmir’de.']] },
+        { ad: 'Ülkeler ve şehirler', ac: 'Özel isim zaten tektir, {the} ile ayrıca belirtmek gerekmez.', gunluk: [['Have you ever been to Japan?', 'Japonya’ya hiç gittin mi?']], kariyer: [['Our main office is in Izmir.', 'Merkez ofisimiz İzmir’de.']] },
         { ad: 'Birleşik ve çoğul adlar', ac: '{the UK, the US, the Netherlands}.', gunluk: [['My sister lives in the Netherlands.', 'Ablam Hollanda’da yaşıyor.']], kariyer: [['We sell olive oil to the US.', 'Amerika’ya zeytinyağı satıyoruz.']] },
         { ad: 'Sular', ac: 'Deniz, okyanus, ırmak, boğaz. Göl hariç.', gunluk: [['We had tea by the Bosphorus.', 'Boğaz kıyısında çay içtik.'], ['Lake Van is bigger than I thought.', 'Van Gölü sandığımdan büyük.']], kariyer: [['The ship’s in the Atlantic now.', 'Gemi şu an Atlantik’te.']] },
         { ad: 'Dağlar', ac: 'Sıradağ {the} ile, tek dağ yalın.', gunluk: [['We walked in the Taurus Mountains.', 'Toroslar’da yürüdük.']], kariyer: [['She’s a guide on Mount Ararat.', 'Ağrı Dağı’nda rehber.']] },
@@ -80,7 +80,7 @@
         tani: { 'in netherlands': 'Ad çoğul görünüyor, {the} ister: {in the Netherlands}.', 'the netherlands': 'Yer bildirmek için {in} de gerekir: {in the Netherlands}.', 'at the netherlands': 'Ülkelerde {in}: {in the Netherlands}.', 'in the netherland': 'Adın sonunda {-s} var: {the Netherlands}.' },
         tr: 'Ece bu hafta Hollanda’da. Şu çiçeklere bak!', neden: 'Çoğul coğrafya adları {the} ile gelir: {the Netherlands, the Alps}.', ipucu: ['Adın sonundaki {-s} sana ne söylüyor?', '{in} + ? + ülke adı.'] },
       { id: 'n4', tur: 'diz', durum: 'Kahvaltıda harita açık. Deniz parmağını doğuya koydu.', tr: 'Van Gölü’nün yakınında kamp yapmak istiyorum.', parca: ['I want', 'to camp', 'near', 'Lake Van.'], sahte: ['the Lake Van.', 'camping'],
-        neden: 'Göl adları yalın: {Lake Van}.', ipucu: ['Göller denizlerle aynı kurala uymuyor.', '{want} arkasında {to} + fiil gelir.'] },
+        neden: 'Göl adında {Lake} başta durur ve özel isim gibi davranır. Bu yüzden {the} almaz.', ipucu: ['Göller denizlerle aynı kurala uymuyor.', '{want} arkasında {to} + fiil gelir.'] },
       { id: 'n5', tur: 'sec', durum: 'Kerem’in burnu kıpkırmızı, omzunda kayaklar.', cumle: 'I’ve just come back from ___!',
         secenek: ['the Alps', ['Alps', 'Sıradağ adı çoğul, {the} ister: {the Alps}.'], ['the Alp', 'Bir tepe değil, bütün sıradağ: {the Alps}.']],
         tr: 'Alpler’den yeni döndüm!', neden: 'Sıradağlar çoğul bir ad gibi {the} alır.', ipucu: ['Tek dağ mı, sıradağ mı?', 'Çoğul coğrafya adlarının önünü düşün.'] },

@@ -47,10 +47,10 @@
       ],
       kullanim: [
         { ad: 'Soru ve olumsuz', ac: '{much, many} en çok burada yaşar.', gunluk: [['How much sugar do you want?', 'Ne kadar şeker istersin?'], ['There aren’t many trees here.', 'Burada pek ağaç yok.']], kariyer: [['We didn’t make much progress.', 'Pek ilerleyemedik.']] },
-        { ad: 'Olumluda a lot of', ac: 'Konuşma dilinin çoğu.', gunluk: [['He tells a lot of lies.', 'Çok yalan söyler.']], kariyer: [['We’ve had a lot of calls today.', 'Bugün çok telefon geldi.']] },
-        { ad: 'too much, too many', ac: 'Fazla, gereğinden çok.', gunluk: [['There are too many shoes in this house.', 'Bu evde fazla ayakkabı var.']], kariyer: [['I’ve had too much coffee.', 'Fazla kahve içtim.']] },
+        { ad: 'Olumluda a lot of', ac: 'Olumlu cümlede {much} kulağa ağır gelir; konuşurken {a lot of} dersin.', gunluk: [['He tells a lot of lies.', 'Çok yalan söyler.']], kariyer: [['We’ve had a lot of calls today.', 'Bugün çok telefon geldi.']] },
+        { ad: 'too much, too many', ac: 'Çok değil, gereğinden çok; içinde bir yakınma var. Sayılanda {many}, sayılmayanda {much}.', gunluk: [['There are too many shoes in this house.', 'Bu evde fazla ayakkabı var.']], kariyer: [['I’ve had too much coffee.', 'Fazla kahve içtim.']] },
         { ad: 'plenty of', ac: 'Bol bol, yeter de artar.', gunluk: [['Relax, we’ve got plenty of time.', 'Rahat ol, bol bol vaktimiz var.']], kariyer: [['There are plenty of chairs in the next room.', 'Yan odada bol bol sandalye var.']] },
-        { ad: 'Biraz ve birkaç', ac: 'İkramda, ricada, avunmada.', gunluk: [['Just a little for me, please.', 'Bana azıcık lütfen.']], kariyer: [['Can we talk for a few minutes?', 'Birkaç dakika konuşabilir miyiz?']] }
+        { ad: 'Biraz ve birkaç', ac: '{a} olunca bardağın dolu yanını görürsün: “az ama var”. İkramda ve ricada çok işe yarar.', gunluk: [['Just a little for me, please.', 'Bana azıcık lütfen.']], kariyer: [['Can we talk for a few minutes?', 'Birkaç dakika konuşabilir miyiz?']] }
       ],
       yazim: [
         ['a lot of', 'a ile lot ayrı yazılır. Tek başına kalırsa of düşer: Thanks a lot.'],

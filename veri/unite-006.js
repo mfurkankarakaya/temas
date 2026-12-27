@@ -81,7 +81,7 @@
 
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'gecmisSurer', kok: 'wash', durum: 'Nora seni yedide aradı, açmadın. O sırada arabayı yıkıyordun.', diyalog: [['Nora', 'I called you at seven, but you didn’t answer.'], ['Sen', 'Sorry! I ___ the car.'], ['Nora', 'No problem.']], cevap: ['was washing'],
-        tr: 'Kusura bakma! Arabayı yıkıyordum.', neden: 'Telefon çaldığında iş sürüyordu.', ipucu: ['Saat yedide işin neresindeydin?'] },
+        tr: 'Kusura bakma! Arabayı yıkıyordum.', neden: 'Telefon çaldığında yıkama başlamış, henüz bitmemişti. O anda süren iş {was} + {-ing} ile söylenir.', ipucu: ['Saat yedide işin neresindeydin?'] },
       { id: 'o2', tur: 'yaz', zaman: 'gecmisSurer', kok: 'do', fiil: 'I / do', durum: 'Sam seni parkta görmüş ama sen onu görmemişsin. Ne yaptığını sor.', diyalog: [['Sam', 'I saw you in the park yesterday.'], ['Sen', 'Really? What ___?'], ['Sam', 'You were feeding the ducks.']], cevap: ['was I doing'],
         tr: 'Gerçekten mi? Ne yapıyordum?', neden: 'Sam’in cevabı {were feeding}. Soru da aynı yapıda: {was I doing}.', ipucu: ['Sam cevabında hangi yapıyı kullandı? Öznen {I}.'] },
       { id: 'o3', tur: 'sec', secenekTr: true, durum: 'Ali geldiğinde tabaklar yarılanmıştı. İki arkadaşın hangi cümlenin bunu anlattığını tartışıyor.', diyalog: [['Ece', 'When Ali arrived, we had dinner.'], ['Deniz', 'When Ali arrived, we were having dinner.']],

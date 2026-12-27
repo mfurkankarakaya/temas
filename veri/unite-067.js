@@ -53,7 +53,7 @@
         { ad: 'Ortasını yakalamak', ac: 'Geçerken gördün, bitişini bilmiyorsun.', gunluk: [['I saw your brother eating ice cream in the rain.', 'Kardeşini yağmurda dondurma yerken gördüm.']], kariyer: [['I heard them talking about the new project.', 'Yeni projeden söz ettiklerini duydum.']] },
         { ad: 'Duymamak', ac: 'En sık günlük kullanım: {I didn’t hear you ...}.', gunluk: [['Sorry, I didn’t hear the phone ring.', 'Pardon, telefonun çaldığını duymadım.']], kariyer: [['I didn’t notice the client come in.', 'Müşterinin geldiğini fark etmedim.']] },
         { ad: 'smell, find, catch', ac: 'Hep {-ing}: iş zaten sürerken yakalanır.', gunluk: [['Can you smell something burning?', 'Yanık kokusu alıyor musun?'], ['She caught him reading her diary.', 'Onu günlüğünü okurken yakaladı.']], kariyer: [['The guard found two boys hiding in the kitchen.', 'Görevli mutfakta saklanan iki çocuk buldu.']] },
-        { ad: 'look at, listen to', ac: 'Edat düşmez.', gunluk: [['Listen to the rain falling on the roof.', 'Çatıya düşen yağmuru dinle.']], kariyer: [['Look at them working! Nobody’s talking.', 'Nasıl çalışıyorlar, bak! Kimse konuşmuyor.']] }
+        { ad: 'look at, listen to', ac: 'Türkçede “müziği dinle” dersin, İngilizcede {to} yerinde kalır. Araya kişi girse de edat düşmez.', gunluk: [['Listen to the rain falling on the roof.', 'Çatıya düşen yağmuru dinle.']], kariyer: [['Look at them working! Nobody’s talking.', 'Nasıl çalışıyorlar, bak! Kimse konuşmuyor.']] }
       ],
       yazim: [
         ['see / look at / watch', 'see görmek, look at bakmak, watch hareketi izlemek.'],

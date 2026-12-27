@@ -68,7 +68,7 @@
         tr: 'Deniz şanslıydı. Kolunu kırabilirdi.', neden: 'Ucuz atlatılan: {could have broken}.', ipucu: ['Kolu gerçekten kırıldı mı, yoksa az mı kaldı?', '{have} yanında üçüncü biçim: {break, broke, ...}'] },
       { id: 'n4', tur: 'yaz', zaman: 'kalip', kok: 'eat', fiil: 'could / eat', durum: 'Bütün gün hiçbir şey yemedin. Abartarak anlatıyorsun.', cumle: 'I’m so hungry, I ___ ten pizzas!', cevap: ['could eat'],
         tani: { 'can eat': 'On pizza yemeyeceksin; bu bir abartı. Gerçek dışı olana {could} yakışır.' },
-        tr: 'O kadar açım ki on pizza yiyebilirim!', neden: 'Abartı: {could} + yalın fiil.', ipucu: ['Gerçekten on pizza yiyecek misin, yoksa abartıyor musun?', 'Gerçek dışı olanı {can} değil, onun daha yumuşak kardeşi anlatır.'] },
+        tr: 'O kadar açım ki on pizza yiyebilirim!', neden: 'On pizzayı gerçekten yemeyeceksin, açlığını abartıyorsun. Gerçek dışı olana {can} değil {could} yakışır.', ipucu: ['Gerçekten on pizza yiyecek misin, yoksa abartıyor musun?', 'Gerçek dışı olanı {can} değil, onun daha yumuşak kardeşi anlatır.'] },
       { id: 'n5', tur: 'sec', durum: 'Kapı çalıyor. Kimseyi beklemiyorsun, ama Ece uğrayabileceğini söylemişti.', cumle: 'I don’t know who that is. It ___ Ece.',
         secenek: ['could be', ['can be', '{can} genel gerçekler için: {It can be cold here.} Şu anki belirli bir durumda {could}.'], ['could is', '{could} yanında yalın biçim gelir: {be}.']],
         tr: 'Kim olduğunu bilmiyorum. Ece olabilir.', neden: 'Şu anki olasılık: {could be}.', ipucu: ['Emin değilsin, ama olabilir.', '{could} yanında {is} mi, {be} mi?'] },

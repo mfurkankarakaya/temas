@@ -56,7 +56,7 @@
       ],
       kullanim: [
         { ad: 'to + fiil', ac: 'Kendi amacın. En sık yol.', gunluk: [['I turned off the TV to listen to the rain.', 'Yağmuru dinlemek için televizyonu kapattım.'], ['Ece’s gone to the station to meet Nora.', 'Ece, Nora’yı karşılamaya istasyona gitti.']], kariyer: [['I’m calling to ask about the job.', 'İş hakkında bilgi almak için arıyorum.']] },
-        { ad: 'for + isim', ac: 'Amaç bir isimse.', gunluk: [['Let’s stop for a coffee.', 'Bir kahve için duralım.']], kariyer: [['He’s in Izmir for a meeting.', 'Bir toplantı için İzmir’de.']] },
+        { ad: 'for + isim', ac: 'Amacın bir fiil değil de isimse {to} değil {for} gelir.', gunluk: [['Let’s stop for a coffee.', 'Bir kahve için duralım.']], kariyer: [['He’s in Izmir for a meeting.', 'Bir toplantı için İzmir’de.']] },
         { ad: 'for + -ing', ac: 'Aletin, odanın, düğmenin işi.', gunluk: [['What’s this for? It’s for opening bottles.', 'Bu ne işe yarar? Şişe açmaya.']], kariyer: [['This room is only for recording.', 'Bu oda yalnızca kayıt için.']] },
         { ad: 'so that', ac: 'Başka bir özne ya da “-mesin diye”.', gunluk: [['Leave a light on so that I can see the stairs.', 'Merdiveni görebileyim diye bir ışık bırak.'], ['We spoke quietly so the baby wouldn’t wake up.', 'Bebek uyanmasın diye sessizce konuştuk.']], kariyer: [['I’ll send you the file so that you can check it.', 'Kontrol edebilesin diye dosyayı göndereceğim.']] },
         { ad: 'isim + to', ac: 'Ne işe yarayacağını ismin arkasında söyle.', gunluk: [['I need something to drink.', 'İçecek bir şeye ihtiyacım var.']], kariyer: [['We’ve got a lot of work to do.', 'Yapacak çok işimiz var.']] }
@@ -94,7 +94,7 @@
         tr: 'Okuyacak bir şeyin var mı? Çok sıkıldım!', neden: '“Okuyacak” kelimesi İngilizcede ismin arkasına geçer: {to read}.', ipucu: ['“Okuyacak bir şey”: İngilizcede önce “bir şey”.', '{something} + {to} + yalın fiil.'] },
       { id: 'n7', tur: 'sec', durum: 'Sürpriz parti. Herkes mutfakta, ışıklar kapalı, nefesler tutulmuş.', cumle: 'We’re hiding ___ Ece doesn’t see us.',
         secenek: ['so that', ['to', '{to} arkasında yalın fiil gelir. Burada yeni bir özne var: {so that Ece ...}'], ['for', '{for} bir isim ister, cümle başlatmaz: {so that}.']],
-        tr: 'Ece bizi görmesin diye saklanıyoruz.', neden: '“-mesin diye”: {so that} + özne + olumsuz fiil.', ipucu: ['Görmeyecek olan kim: siz mi, Ece mi?', 'Boşluktan sonra bütün bir cümle geliyor.'] },
+        tr: 'Ece bizi görmesin diye saklanıyoruz.', neden: '“Ece görmesin diye” derken görecek olan başka biri. Özne değişince {to} yetmez, {so that} gerekir.', ipucu: ['Görmeyecek olan kim: siz mi, Ece mi?', 'Boşluktan sonra bütün bir cümle geliyor.'] },
       { id: 'n8', tur: 'diz', durum: 'Yolculuk uzadı, çocuklar arkada homurdanıyor.', tr: 'Bir sandviç için duralım.', parca: ['Let’s', 'stop', 'for', 'a sandwich.'], sahte: ['to', 'eating'],
         neden: 'Amaç bir isim: {for} + isim. Fiil olsaydı {to eat} gelirdi.', ipucu: ['Son parça bir isim mi, bir fiil mi?', 'İsmin önüne hangisi: {for} mu, {to} mu?'] }
     ],

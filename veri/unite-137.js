@@ -69,7 +69,7 @@
         tr: 'Acele et! Film on dakika sonra başlıyor.', neden: '{hurry up}: küçük kelime anlamı güçlendirir.', ipucu: ['Sam neden saate bakıyor?', '{up} yön değil, tamamlama.'] },
       { id: 'n2', tur: 'sec', durum: 'Kaldırımda yürüyorsunuz. Üst kattan bir saksı sallanıyor.', cumle: 'Look ___! Move, quickly!',
         secenek: ['out', ['at', '{look at} bakmak, arkasına bir şey ister. Uyarı: {Look out!}'], ['after', '{look after} bakımını üstlenmek. Uyarı: {Look out!}']],
-        tr: 'Dikkat et! Çekil, çabuk!', neden: '{Look out!} = {Watch out!}: “Dikkat et!”', ipucu: ['Bakması değil, kaçması lazım.', 'Bir uyarı cümlesi, arkasında nesne yok.'] },
+        tr: 'Dikkat et! Çekil, çabuk!', neden: 'Bakmasını değil, sakınmasını istiyorsun. {Look out!} iki parçadan çıkarılmaz, tek bir uyarı gibi öğrenilir.', ipucu: ['Bakması değil, kaçması lazım.', 'Bir uyarı cümlesi, arkasında nesne yok.'] },
       { id: 'n3', tur: 'yaz', zaman: 'kalip', kok: 'turn', fiil: 'turn / it / down', durum: 'Televizyon bağırıyor, bebek uyudu uyuyacak. Kumanda Kerem’de.', cumle: 'The TV’s too loud. Please ___!', cevap: ['turn it down'],
         tani: { 'turn down it': 'Zamir ortaya girer: {turn it down}.', 'turn it': 'Kısmak: {turn it down}. Küçük kelime olmadan “çevir” olur.', 'turn it off': 'Kapatmak olurdu. Kısmak: {turn it down}.', 'turn the volume down': 'Doğru cümle! Burada {it} ile: {turn it down}.' },
         tr: 'Televizyonun sesi çok yüksek. Lütfen kıs!', neden: '{it} hep fiil ile küçük kelimenin arasında: {turn it down}.', ipucu: ['Zamirin yeri belli: ortada.', 'Üç kelime, {it} ikinci sırada.'] },

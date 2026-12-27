@@ -60,7 +60,7 @@
         { ad: 'remember + to', ac: 'Yapılacaklar listesi: iş ileride.', gunluk: [['Remember to take your keys.', 'Anahtarlarını almayı unutma.']], kariyer: [['Did anyone remember to book the room?', 'Odayı ayırtmayı unutmayan oldu mu?']] },
         { ad: 'regret', ac: 'Pişmanlık {-ing}, resmî üzücü haber {to say, to tell you}.', gunluk: [['I regret telling him my secret.', 'Sırrımı ona söylediğime pişmanım.']], kariyer: [['We regret to tell you that the course is full.', 'Üzülerek bildiririz ki kursta yer kalmadı.']] },
         { ad: 'go on', ac: '{-ing}: aynı iş. {to}: sıradaki iş.', gunluk: [['The phone rang, but he went on eating.', 'Telefon çaldı ama o yemeye devam etti.']], kariyer: [['She started as a cleaner and went on to run the hotel.', 'Temizlikçi olarak başladı, sonra oteli yönetti.']] },
-        { ad: 'begin, start, continue', ac: 'İkisi de olur.', gunluk: [['Suddenly everyone started laughing. / started to laugh.', 'Birden herkes gülmeye başladı.']], kariyer: [['The company continued to grow. / continued growing.', 'Şirket büyümeyi sürdürdü.']] }
+        { ad: 'begin, start, continue', ac: '{to} ile de {-ing} ile de anlam aynı kalır; hangisi kulağına hoş gelirse onu seç.', gunluk: [['Suddenly everyone started laughing. / started to laugh.', 'Birden herkes gülmeye başladı.']], kariyer: [['The company continued to grow. / continued growing.', 'Şirket büyümeyi sürdürdü.']] }
       ],
       yazim: [
         ['regret → regretting', 'Son t ikizleşir: regretted, regretting.'],
@@ -81,10 +81,10 @@
         tr: 'Anahtarı sana verdiğimi hatırlıyorum.', neden: '{remember} + {-ing}: önce iş oldu, şimdi hatırlanıyor.', ipucu: ['{to give} mi duydun, {giving} mi?', '{-ing} geriye bakar.'] },
       { id: 'n2', tur: 'sec', durum: 'Misafirler yolda. Ece kapıdan çıkıyor, sen arkasından sesleniyorsun.', cumle: 'Remember ___ some bread on the way home!',
         secenek: ['to buy', ['buying', 'Ekmek daha alınmadı. Görev ileride: {to buy}.'], ['buy', '{remember} yanında yalın fiil kalmaz: {to buy}.']],
-        tr: 'Eve gelirken ekmek almayı unutma!', neden: 'İş ileride: {remember to} + yalın fiil.', ipucu: ['Ekmek alındı mı?', 'İleriye bakan ok: {to}.'] },
+        tr: 'Eve gelirken ekmek almayı unutma!', neden: 'Ekmek henüz alınmadı, iş ileride. {remember buying} deseydin alınmış ekmeği anımsatmış olurdun.', ipucu: ['Ekmek alındı mı?', 'İleriye bakan ok: {to}.'] },
       { id: 'n3', tur: 'yaz', zaman: 'kalip', kok: 'play', fiil: 'remember / play', durum: 'Eski mahallene döndün. Boş arsa hâlâ orada.', cumle: 'I ___ football here when I was little.', cevap: ['remember playing'],
         tani: { 'remember to play': 'Oyun yıllar önce oynandı, bu bir anı: {remember playing}.', 'remembered playing': 'Hatırlama şu anda oluyor: {remember playing}.', 'remember play': 'İkinci fiil {-ing} alır: {playing}.', 'remember played': 'İkinci fiil {-ing} alır: {playing}.' },
-        tr: 'Küçükken burada futbol oynadığımı hatırlıyorum.', neden: 'Anı: {remember} + {-ing}.', ipucu: ['Oyun geride mi, ileride mi?', '{remember} + {-ing}.'] },
+        tr: 'Küçükken burada futbol oynadığımı hatırlıyorum.', neden: 'Aklına gelen, yaşanmış bir anı. {remember} + {-ing} geriye bakar; {remember to play} “oynamayı unutmamak” olurdu.', ipucu: ['Oyun geride mi, ileride mi?', '{remember} + {-ing}.'] },
       { id: 'n4', tur: 'diz', durum: 'Mina eski arabasının yanından geçti, içi sızladı.', tr: 'Mina arabasını sattığına pişman.', parca: ['Mina', 'regrets', 'selling', 'her car.'], sahte: ['to sell', 'sell'],
         neden: 'Olmuş bir işe pişmanlık: {regret} + {-ing}.', ipucu: ['Araba satıldı mı?', 'Satış geride: {-ing}.'] },
       { id: 'n5', tur: 'sec', durum: 'Zil çaldı, herkes çıktı. Kerem başını kaldırmadı bile.', cumle: 'The bell rang, but Kerem went on ___.',

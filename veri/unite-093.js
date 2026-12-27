@@ -44,10 +44,10 @@
         ['Her şey, tek şey', 'everything (that) I know', 'everything / all / the only thing + (that)']
       ],
       kullanim: [
-        { ad: 'Köprüsüz tarif', ac: 'Konuşmanın doğal hâli.', gunluk: [['The cake you made was amazing.', 'Yaptığın pasta harikaydı.']], kariyer: [['The person you want is upstairs.', 'Aradığınız kişi yukarıda.']] },
+        { ad: 'Köprüsüz tarif', ac: 'İsimden hemen sonra yeni bir özne geliyorsa {that} düşebilir; konuşurken çoğu kez düşer.', gunluk: [['The cake you made was amazing.', 'Yaptığın pasta harikaydı.']], kariyer: [['The person you want is upstairs.', 'Aradığınız kişi yukarıda.']] },
         { ad: 'Edat sonda', ac: 'Edatı unutma, zamir de ekleme.', gunluk: [['Is this the song you were talking about?', 'Sözünü ettiğin şarkı bu mu?']], kariyer: [['The company I work for is tiny.', 'Çalıştığım şirket minicik.']] },
-        { ad: 'what: şey', ac: 'Önünde isim yokken.', gunluk: [['I don’t like what you did.', 'Yaptığın şey hoşuma gitmedi.'], ['What happened was funny.', 'Olan şey komikti.']], kariyer: [['Tell me what they said.', 'Bana ne dediklerini anlat.']] },
-        { ad: 'everything, all, the only thing', ac: 'Arkasında {what} değil.', gunluk: [['This is all I’ve got.', 'Bende olan bu kadar.']], kariyer: [['Everything they promised was true.', 'Söz verdikleri her şey doğruydu.']] },
+        { ad: 'what: şey', ac: 'Önünde isim yoksa “-dığı şey” anlamını {what} tek başına taşır.', gunluk: [['I don’t like what you did.', 'Yaptığın şey hoşuma gitmedi.'], ['What happened was funny.', 'Olan şey komikti.']], kariyer: [['Tell me what they said.', 'Bana ne dediklerini anlat.']] },
+        { ad: 'everything, all, the only thing', ac: 'Bu kelimeler zaten “şey” der. Arkalarına bir de {what} gelmez, {that} gelir ya da hiçbir şey.', gunluk: [['This is all I’ve got.', 'Bende olan bu kadar.']], kariyer: [['Everything they promised was true.', 'Söz verdikleri her şey doğruydu.']] },
         { ad: 'En üstünlükten sonra', ac: 'Hayatımda gördüğüm en ...', gunluk: [['It’s the best soup I’ve ever had.', 'Hayatımda içtiğim en iyi çorba.']], kariyer: [['She’s the kindest boss I’ve had.', 'Şimdiye kadarki en nazik patronum.']] }
       ],
       yazim: [
@@ -72,7 +72,7 @@
         tr: 'İzlediğimiz film üç saatlik yağmurdu.', neden: 'Yeni özne {we} var, köprü düşebilir. Yerine bir şey konmaz.', ipucu: ['İzleyen kim? Film mi, siz mi?', '{it} hangi kelimeyi tekrar ediyor?'] },
       { id: 'n3', tur: 'yaz', zaman: 'kalip', kok: 'need', fiil: '? / I / need', durum: 'Uzun bir hafta bitti. Ayakkabılarını fırlattın, kanepeye düştün.', cumle: '___ is a cup of tea and silence.', cevap: ['What I need', 'All I need', 'The thing I need'],
         tani: { 'that i need': 'Önünde isim yok. “İhtiyacım olan şey”: {What I need}.', 'i need': '“... şey” anlamı eksik: {What I need}.', 'the thing what i need': '{thing} varsa {what} gelmez: {What I need} ya da {The thing I need}.', 'what do i need': 'Soru değil, “ihtiyacım olan şey”: {What I need}.' },
-        tr: 'İhtiyacım olan şey bir fincan çay ve sessizlik.', neden: '{what} = {the thing that}: “... şey”.', ipucu: ['“İhtiyacım olan şey”: “şey” hangi kelimenin içinde?', 'Soru değil: özne fiilden önce kalır.'] },
+        tr: 'İhtiyacım olan şey bir fincan çay ve sessizlik.', neden: 'Önünde bir isim yok, “ihtiyacım olan şey” diyorsun. O “şey”i {what} içinde taşır.', ipucu: ['“İhtiyacım olan şey”: “şey” hangi kelimenin içinde?', 'Soru değil: özne fiilden önce kalır.'] },
       { id: 'n4', tur: 'diz', durum: 'Ece parkta bir adamla on dakika sohbet etti. Meraktan çatlıyorsun.', tr: 'Konuştuğun adam kim?', parca: ['Who’s', 'the man', 'you were', 'talking to?'], sahte: ['talking?', 'to him?'],
         neden: 'Edat yerinde kalır, sona gider: {talking to}.', ipucu: ['“-le konuşmak”: edatı nerede kaldı?', 'Adamı başta söyledin, sonda {him} gerekmez.'] },
       { id: 'n5', tur: 'sec', durum: 'Dükkândaki satıcı hararetle anlattı, sonra gidip Mina’ya döndün.', cumle: 'I didn’t understand ___ he said.',
@@ -97,7 +97,7 @@
         tr: 'Ali: Sevdiğim kız bu. Mina: Beni seven çocuk bu.', neden: 'Köprüden sonra yeni özne varsa “-dığım”, hemen fiil varsa “-en”.', ipucu: ['Köprüden hemen sonra ne geliyor: kişi mi, fiil mi?'] },
       { id: 'o3', tur: 'yaz', zaman: 'kalip', kok: 'wait', fiil: 'we / wait / ?', durum: 'Durakta kırkıncı dakika. Uzaktan sarı bir otobüs göründü, sonra başka yöne döndü.', diyalog: [['Nora', 'Was that our bus?'], ['Sen', 'Yes, that was the bus ___. Goodbye, bus.']], cevap: ['we were waiting for', 'that we were waiting for', 'which we were waiting for', 'we have been waiting for', 'we waited for'],
         tani: { 'we were waiting': '{wait for}: {for} sona kalır, {we were waiting for}.', 'we were waiting for it': 'Otobüsü başta söyledin, {it} fazla: {we were waiting for}.', 'we wait for': 'Kırk dakikadır sürüyordu: {we were waiting for}.', 'we waiting for': '{were} eksik: {we were waiting for}.' },
-        tr: 'Evet, beklediğimiz otobüs oydu. Güle güle otobüs.', neden: '{wait for a bus} → {the bus we were waiting for}.', ipucu: ['{wait} hangi edatı yanında taşır? O sona gider.'] },
+        tr: 'Evet, beklediğimiz otobüs oydu. Güle güle otobüs.', neden: '{wait for a bus} içindeki {for} kaybolmaz. Otobüs başa geçince edat cümlenin sonunda kalır.', ipucu: ['{wait} hangi edatı yanında taşır? O sona gider.'] },
       { id: 'o4', tur: 'uret', enAz: 5, durum: 'Nora ile hayatınızın “en”lerini konuşuyorsunuz: gördüğün en iyi film, yediğin en kötü yemek, tanıştığın en ilginç kişi, sevdiğin tek şey ...', diyalog: [['Nora', 'What’s the worst thing you’ve ever eaten?'], ['Sen', '...']],
         olcut: ['En az üç {the best / worst ... I’ve ever ...}.', 'Bir edat sonda: {the man I talked to}.', 'Bir {what} ya da {the only thing}.'], ornek: 'The worst thing I’ve ever eaten was a cake my uncle made with salt. The best film I’ve seen this year is the one you told me about. The most interesting person I’ve met is a man I sat next to on a ferry. He counts clouds! What I liked most was his notebook. And the only song I know by heart is the one I hate.' },
       { id: 'o5', tur: 'sec', durum: 'Dedektif masaya eğildi, lambayı yüzüne çevirdi.', diyalog: [['Dedektif', 'Is there anything else?'], ['Sam', 'No. That’s everything ___.']],

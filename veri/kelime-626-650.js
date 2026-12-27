@@ -30,7 +30,7 @@
     { id: 'investment', en: 'investment', tr: 'yatırım', tur: 'isim', sira: 822, bicim: 'investment, investments', not: 'Paranı bir şeye yatırmak {invest in}. İsmi de {in} ile: {an investment in the future}. İyi bir ayakkabı da bir {investment} olabilir!', cumle: {
       genis: ['A good bed [is|be] an *investment* in your health.', 'İyi bir yatak sağlığına yatırımdır.'], simdi: ['They [are planning|plan] a big *investment*.', 'Büyük bir yatırım planlıyorlar.'],
       gecmis: ['The *investment* [paid|pay] for the new school.', 'Yeni okulun parası bu yatırımdan çıktı.'], gelecek: ['This *investment* [will take|take] ten years.', 'Bu yatırım on yıl sürecek.'] } },
-    { id: 'score', en: 'score', tr: 'skor, puan; gol atmak', tur: 'isim / fiil', sira: 823, bicim: 'score, scores; scoring, scored', not: 'Maç kaç kaç? {What’s the score?} Gol atmak {score a goal}. Sınav puanı da {score}. Filmin müziği de {score}: seni ilgilendirir!', cumle: {
+    { id: 'score', en: 'score', tr: 'skor, puan; gol atmak', tur: 'isim / fiil', sira: 823, bicim: 'score, scores; scoring, scored', not: 'Maç kaç kaç? {What’s the score?} Gol atmak {score a goal}. Sınav puanı da {score}. Bir filmin müziği de {score}.', cumle: {
       genis: ['He [scores|score] in every match.', 'Her maçta gol atar.'], simdi: ['Their team [is scoring|score] again!', 'Takımları yine gol atıyor!'],
       gecmis: ['She [scored|score] the winning goal.', 'Galibiyet golünü o attı.'], gelecek: ['We [will score|score] in the second half.', 'İkinci yarıda gol atacağız.'] } },
     { id: 'organize', en: 'organize', tr: 'düzenlemek', tur: 'fiil', sira: 824, bicim: 'organize / organizes, organizing, organized', not: 'Parti, gezi, toplantı düzenlemek. İngiltere’de {organise} de yazılır. Derli toplu insan {organized}. İsmi {organization}.', cumle: {
@@ -65,7 +65,7 @@
       gecmis: ['He [touched|touch] the wet paint.', 'Islak boyaya dokundu.'], gelecek: ['Nobody [will touch|touch] your cake.', 'Pastana kimse dokunmayacak.'] } },
     { id: 'file', en: 'file', tr: 'dosya', tur: 'isim', sira: 835, bicim: 'file, files', not: 'Bilgisayarda ya da dolapta. Açmak {open a file}, kaydetmek {save a file}, eklemek {attach a file}. Tek sıra halinde {in single file}.', cumle: {
       genis: ['This *file* [contains|contain] all our photos.', 'Bu dosyada bütün fotoğraflarımız var.'], simdi: ['I [am sending|send] you the *file* now.', 'Dosyayı sana şimdi gönderiyorum.'],
-      gecmis: ['She [deleted|delete] the wrong *file*.', 'Silinmemesi gereken dosyayı sildi.'], gelecek: ['The *file* [will open|open] in a minute.', 'Dosya bir dakika içinde açılacak.'] } },
+      gecmis: ['She [deleted|delete] the wrong *file*.', 'Yanlış dosyayı sildi.'], gelecek: ['The *file* [will open|open] in a minute.', 'Dosya bir dakika içinde açılacak.'] } },
     { id: 'middle', en: 'middle', tr: 'orta', tur: 'isim / sıfat', sira: 836, bicim: 'middle', not: '{in the middle of}: ortasında. Bir işin ortasındayken de: {I’m in the middle of dinner}. Ortanca çocuk {the middle child}. Ortaokul {middle school}.', cumle: {
       genis: ['A fountain [stands|stand] in the *middle* of the square.', 'Meydanın ortasında bir çeşme durur.'], simdi: ['He [is sitting|sit] in the *middle*.', 'Ortada oturuyor.'],
       gecmis: ['I [woke|wake] up in the *middle* of the night.', 'Gecenin ortasında uyandım.'], gelecek: ['The *middle* child [will get|get] the big room.', 'Büyük odayı ortanca çocuk alacak.'] } },

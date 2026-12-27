@@ -74,7 +74,7 @@
         secenek: ['would have loved', ['would love', 'Konser dün bitti. Geçmişteki hayal {have} + üçüncü biçim ister.'], ['would have love', '{have} yanında üçüncü biçim gelir: {loved}.']],
         tr: 'Harika bir konserdi. Bayılırdın!', neden: 'Gelmedi, olmadı: {would have} + üçüncü biçim.', ipucu: ['Konser ne zamandı?', '{would} + {have} + üçüncü biçim.'] },
       { id: 'n6', tur: 'diz', durum: 'Bu sabah kar vardı, kontak çevirdin durdun.', tr: 'Araba bir türlü çalışmadı.', parca: ['The car', 'wouldn’t', 'start.'], sahte: ['won’t'],
-        neden: '{won’t start}’ın geçmişi: {wouldn’t start}.', ipucu: ['Ünite 21’deki inat, bu kez geçmişte.', '{won’t} geçmişte neye dönüşür?'] },
+        neden: 'Araba bu sabah inat etti. Şimdiki inat {won’t start}, geçmişteki inat {wouldn’t start}.', ipucu: ['Ünite 21’deki inat, bu kez geçmişte.', '{won’t} geçmişte neye dönüşür?'] },
       { id: 'n7', tur: 'yaz', zaman: 'kalip', kok: 'be', fiil: 'would / be', durum: 'Saat dokuz, Sam sekizde gelecekti.', cumle: 'Where’s Sam? He said he ___ here at eight.', cevap: ['would be'],
         tani: { 'will be': 'Söz geçmişte verildi: {said}. {will} de bir adım geri gider: {would be}.', was: 'Bu “sekizde buradaydı” olur. Verilen sözü aktarıyorsun: {would be}.' },
         tr: 'Sam nerede? Sekizde burada olacağını söylemişti.', neden: 'Geçmişten bakan {will}: {said ... would}.', ipucu: ['Sam’in ağzından çıkan söz: {I’ll be there at eight.}', '{said} varsa {will} neye dönüşür?'] },

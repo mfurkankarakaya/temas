@@ -45,11 +45,11 @@
         ['Kaçta bir', 'every three days', 'every + sayı + çoğul']
       ],
       kullanim: [
-        { ad: 'every + tekil', ac: 'Grubun her biri.', gunluk: [['Every cloud looks like a sheep to him.', 'Ona göre her bulut koyuna benziyor.']], kariyer: [['Every customer gets a free coffee.', 'Her müşteriye ücretsiz kahve.']] },
+        { ad: 'every + tekil', ac: 'Grubun tamamını tek tek düşünürsün. Bu yüzden isim ve fiil tekil kalır.', gunluk: [['Every cloud looks like a sheep to him.', 'Ona göre her bulut koyuna benziyor.']], kariyer: [['Every customer gets a free coffee.', 'Her müşteriye ücretsiz kahve.']] },
         { ad: 'everybody, everything', ac: 'Türkçede “herkes, her şey”.', gunluk: [['Everybody loves her soup.', 'Çorbasını herkes sever.'], ['Everything in this shop is blue.', 'Bu dükkânda her şey mavi.']], kariyer: [['Is everything OK?', 'Her şey yolunda mı?']] },
-        { ad: 'the whole', ac: 'Baştan sona, eksiksiz.', gunluk: [['We watched the whole series in a weekend.', 'Bütün diziyi bir hafta sonunda izledik.']], kariyer: [['The whole team was there.', 'Bütün ekip oradaydı.']] },
+        { ad: 'the whole', ac: 'Tek bir şeyin baştan sona tamamı. Tekil isimle gelir, önünde {the} ya da {my} bulunur.', gunluk: [['We watched the whole series in a weekend.', 'Bütün diziyi bir hafta sonunda izledik.']], kariyer: [['The whole team was there.', 'Bütün ekip oradaydı.']] },
         { ad: 'all day, every day', ac: 'Süre ya da tekrar.', gunluk: [['He sleeps all day and sings all night.', 'Bütün gün uyur, bütün gece şarkı söyler.']], kariyer: [['I answer emails every morning.', 'Her sabah e-postalara cevap veririm.']] },
-        { ad: 'every + sayı', ac: '“... -de bir”.', gunluk: [['I water it every three days.', 'Onu üç günde bir sularım.'], ['He looks at his phone every five minutes.', 'Beş dakikada bir telefonuna bakar.']], kariyer: [['We meet every two weeks.', 'İki haftada bir toplanırız.']] }
+        { ad: 'every + sayı', ac: 'Belli aralıklarla yinelenen iş: “üç günde bir”. Sayı varsa isim çoğul olur.', gunluk: [['I water it every three days.', 'Onu üç günde bir sularım.'], ['He looks at his phone every five minutes.', 'Beş dakikada bir telefonuna bakar.']], kariyer: [['We meet every two weeks.', 'İki haftada bir toplanırız.']] }
       ],
       yazim: [
         ['every day / everyday', 'Her gün: every day, ayrı. Bitişik everyday sıfattır: my everyday shoes.'],
@@ -75,7 +75,7 @@
         tani: { 'every day': 'Tek bir gün, baştan sona: {all day}. {every day} “her gün” demek.', 'whole day': '{whole} için {the} gerekir: {the whole day}.', 'all the day': 'Kalıp yalın: {all day}.', 'all days': 'Tek bir gün: {all day}.' },
         tr: 'Dün bütün gün yataktan çıkmadım. Harikaydı.', neden: 'Bir günün tamamı: {all day}.', ipucu: ['Dün kaç gün eder? Ne kadarı yatakta geçti?', '“Bütün gün” mü, “her gün” mü?'] },
       { id: 'n4', tur: 'diz', durum: 'Otel broşürünü okuyorsun, ilk satır iddialı.', tr: 'Her odanın deniz manzarası var.', parca: ['Every', 'room', 'has', 'a sea view.'], sahte: ['rooms', 'have'],
-        neden: '{every} + tekil isim + tekil fiil.', ipucu: ['{Every} arkasında isim tekil mi, çoğul mu?', 'Fiil de ona uyar.'] },
+        neden: 'Odaların tamamı ama tek tek düşünülmüş. {every} bu yüzden tekil isim ve tekil fiil ister: {has}.', ipucu: ['{Every} arkasında isim tekil mi, çoğul mu?', 'Fiil de ona uyar.'] },
       { id: 'n5', tur: 'sec', durum: 'Dolap açık, tabak boş, Ali’nin yanağında krema var.', cumle: 'I can’t believe it! You’ve eaten ___!',
         secenek: ['the whole cake', ['whole the cake', '{the} önce gelir: {the whole cake}.'], ['the all cake', '{all} {the} kelimesinden önce gelirdi: {all the cake}. Ya da {the whole cake}.']],
         tr: 'İnanamıyorum! Bütün pastayı yemişsin!', neden: '{the whole cake} ya da {all the cake}: sıraları farklı.', ipucu: ['{the} ile {whole}: hangisi önce?', '“Bütün pasta”: tek parça, tamamı.'] },

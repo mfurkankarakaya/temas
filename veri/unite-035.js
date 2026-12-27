@@ -44,7 +44,7 @@
       kullanim: [
         { ad: 'had better: yoksa ...', ac: 'Karşındakine söylerken uyarı tonu taşır; büyüğüne ya da müşterine {should} daha naziktir.', gunluk: [['I’d better call home. My mum will worry.', 'Evi arasam iyi olur. Annem merak eder.'], ['You’d better not touch that. It’s still wet.', 'Ona dokunmasan iyi olur. Hâlâ ıslak.']], kariyer: [['We’d better check the numbers before the meeting.', 'Toplantıdan önce sayıları kontrol etsek iyi olur.']] },
         { ad: 'should ile farkı', ac: '{should} her türlü öneri için. {had better} yalnızca belirli bir durum ve olası bir sorun için.', gunluk: [['You should drink more water.', 'Daha çok su içmelisin. (Genel.)'], ['It’s forty degrees. You’d better drink some water.', 'Hava kırk derece. Biraz su içsen iyi olur. (Şu an.)']], kariyer: [['You should learn to use this program.', 'Bu programı kullanmayı öğrenmelisin.']] },
-        { ad: 'It’s time (for ...) to ...', ac: 'Sıradan bir hatırlatma.', gunluk: [['It’s time to feed the cat.', 'Kediyi besleme vakti.']], kariyer: [['It’s time for us to start.', 'Başlama vaktimiz geldi.']] },
+        { ad: 'It’s time (for ...) to ...', ac: 'Vakti geldi, geciken bir şey yok. Sitem içermeyen sıradan bir hatırlatma.', gunluk: [['It’s time to feed the cat.', 'Kediyi besleme vakti.']], kariyer: [['It’s time for us to start.', 'Başlama vaktimiz geldi.']] },
         { ad: 'It’s time + past: hâlâ mı?', ac: 'Çoktan olmalıydı. {It’s about time} daha da güçlü bir sitem.', gunluk: [['You’re thirty. It’s time you washed your own clothes!', 'Otuz yaşındasın. Kendi çamaşırını yıkamanın vakti geldi!']], kariyer: [['It’s about time they answered our email.', 'E-postamıza cevap vermelerinin vakti geldi de geçiyor.']] }
       ],
       yazim: [
@@ -65,10 +65,10 @@
         secenek: ['Şimdi çıkalım, yoksa bir sorun olacak.', ['Daha iyi bir yere gidelim.', '{better} burada karşılaştırma değil. {had better} bir kalıp: “-sek iyi olur”.'], ['Keşke daha erken çıksaydık.', 'O zaman {We should have left} derdi. {had better} geçmişe bakmaz.']],
         tr: 'Şimdi çıksak iyi olur.', neden: '{had better} + yalın fiil: şimdi yapalım, yoksa sorun çıkar.', ipucu: ['Neden saatine baktı?', 'Cümlenin arkasında bir “yoksa” saklı.'] },
       { id: 'n2', tur: 'diz', durum: 'Bulutlar toplandı, uzun bir yürüyüşe çıkıyorsunuz.', tr: 'Mont giysen iyi olur.', parca: ['You’d', 'better', 'wear', 'a coat.'], sahte: ['to wear'],
-        neden: '{had better} yanında yalın fiil, {to} yok.', ipucu: ['{’d better} bir bütün.', 'Ardından {to} gelir mi?'] },
+        neden: 'Bulutlar yaklaşıyor, giymezsen üşürsün. {had better} yanında fiil yalın gelir, araya {to} girmez.', ipucu: ['{’d better} bir bütün.', 'Ardından {to} gelir mi?'] },
       { id: 'n3', tur: 'sec', durum: 'Boyası yeni bitmiş bir bankın önündesiniz.', cumle: 'We ___ down there. It’s still wet.',
         secenek: ['had better not sit', ['hadn’t better sit', 'Kalıp bölünmez. {not}, fiilin hemen önüne gelir.'], ['had better not to sit', '{had better not} yanında da {to} olmaz.']],
-        tr: 'Oraya oturmasak iyi olur. Hâlâ ıslak.', neden: 'Olumsuzu: {had better not} + yalın fiil. Konuşurken {We’d better not}.', ipucu: ['{not} nerede durur: {had}’den sonra mı, fiilden önce mi?', '{had better} hiç ayrılmaz.'] },
+        tr: 'Oraya oturmasak iyi olur. Hâlâ ıslak.', neden: 'Oturursan boya bulaşır. Kalıp bölünmez, {not} en sona gelir: {had better not}.', ipucu: ['{not} nerede durur: {had}’den sonra mı, fiilden önce mi?', '{had better} hiç ayrılmaz.'] },
       { id: 'n4', tur: 'yaz', zaman: 'kalip', kok: 'call', fiil: '’d better / call', durum: 'Saat on bir, annen seni onda bekliyordu.', cumle: 'I ___ my mum. She’ll be worried.', cevap: ['had better call', 'should call'],
         tani: { 'have better call': 'Kısaltmadaki {’d} aslında {had}: {had better call}.', 'had better to call': '{had better} yanında {to} olmaz.' },
         tr: 'Annemi arasam iyi olur. Merak eder.', neden: 'Aramazsan merak edecek: {had better call}, konuşurken {I’d better call}.', ipucu: ['“Arasam iyi olur, yoksa merak eder.”', '{’d better} + yalın fiil.'] },
@@ -91,7 +91,7 @@
         tr: 'Dursak iyi olur. Bir sonraki yüz kilometre ötede.', neden: 'Durmazsanız yolda kalırsınız: {had better stop}.', ipucu: ['“Yoksa yolda kalırız.” Hangi kalıp?'] },
       { id: 'o2', tur: 'yaz', zaman: 'kalip', kok: 'buy', durum: 'Sam’in ayakkabılarının altı delik. Şaka yollu takılıyorsun.', diyalog: [['Sam', 'My feet are wet again.'], ['Sen', 'Look at those shoes! It’s time you ___ some new ones.']], cevap: ['bought'],
         tani: { buy: 'Anlam şimdi, ama {It’s time you} sonrası past simple ister: {bought}.', 'to buy': 'Araya {you} girdi. O zaman {to} yerine past simple gelir: {bought}.', 'should buy': '{It’s time you} zaten bu anlamı taşıyor. Ardından past simple gelir: {bought}.' },
-        tr: 'Şu ayakkabılara bak! Yenisini almanın vakti geldi.', neden: '{It’s time} + özne + past simple: {you bought}.', ipucu: ['Araya {you} girdi: fiil biçimce geçmişe kayar.'] },
+        tr: 'Şu ayakkabılara bak! Yenisini almanın vakti geldi.', neden: '“Çoktan almalıydın” diye takılıyorsun. {It’s time you} arkasından biçim geçmiş, anlam şimdidir: {bought}.', ipucu: ['Araya {you} girdi: fiil biçimce geçmişe kayar.'] },
       { id: 'o3', tur: 'sec', secenekTr: true, durum: 'Kerem, yeni açılan sergiyi arkadaşına anlatıyor.', diyalog: [['Kerem', 'Sergi harika diye {You’d better see it} dedim. Yüzü değişti.', 'tr'], ['Mina', '“Gör, yoksa fena olur” gibi duyulmuş olabilir.', 'tr']],
         secenek: ['Mina haklı. Hoş bir öneri için {You should see it}.', ['Kerem haklı. “Görsen iyi olur” ile {You’d better see it} aynı şey.', 'Türkçedeki “iyi olur” yumuşaktır. {had better} ise bir uyarı, bazen tehdit taşır.'], ['İkisi de değil. {It’s better you see it} olmalı.', 'Öneri için doğal kalıp {You should see it}.']],
         tr: 'Onu görmelisin.', neden: 'Sonucu olmayan öneri {should}, “yoksa”lı uyarı {had better}.', ipucu: ['Sergiyi görmezse ne olur?'] },

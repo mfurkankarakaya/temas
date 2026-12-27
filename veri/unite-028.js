@@ -40,7 +40,7 @@
       ],
       kullanim: [
         { ad: 'must: kanıt bunu gösteriyor', ac: 'Türkçedeki “-malı, -dır” ile iyi örtüşür.', gunluk: [['You’ve got three cats? You must love animals.', 'Üç kedin mi var? Hayvanları çok seviyor olmalısın.']], kariyer: [['You must be Nora. Welcome to the team!', 'Nora olmalısın. Ekibe hoş geldin!']] },
-        { ad: 'can’t: aklım almıyor', ac: '“-emez, olamaz”.', gunluk: [['Forty? You can’t be forty!', 'Kırk mı? Kırk yaşında olamazsın!']], kariyer: [['This number can’t be right. Let’s check it again.', 'Bu sayı doğru olamaz. Bir daha kontrol edelim.']] },
+        { ad: 'can’t: aklım almıyor', ac: '“-emez, olamaz”: Kanıt öyle güçlü ki tersini düşünemiyorsun.', gunluk: [['Forty? You can’t be forty!', 'Kırk mı? Kırk yaşında olamazsın!']], kariyer: [['This number can’t be right. Let’s check it again.', 'Bu sayı doğru olamaz. Bir daha kontrol edelim.']] },
         { ad: 'must be + -ing', ac: 'Şu anda sürdüğünü çıkarıyorsun.', gunluk: [['I can smell onions. Dad must be cooking.', 'Soğan kokusu alıyorum. Babam yemek yapıyor olmalı.']], kariyer: [['Her line is busy. She must be talking to a client.', 'Hattı meşgul. Bir müşteriyle konuşuyor olmalı.']] },
         { ad: 'must have / can’t have done', ac: 'İz bugünde, olay geçmişte.', gunluk: [['The window’s broken. Someone must have thrown a ball.', 'Cam kırık. Biri top atmış olmalı.'], ['He walked past me. He can’t have seen me.', 'Yanımdan geçip gitti. Beni görmüş olamaz.']], kariyer: [['They haven’t replied. They can’t have got our email.', 'Cevap vermediler. E-postamız ellerine geçmiş olamaz.']] },
         { ad: 'Biliyorsan must deme', ac: 'Gördüğün ya da bildiğin şeyi doğrudan söyle.', gunluk: [['I can see her. She’s in the garden.', 'Onu görüyorum. Bahçede. (must gerekmez.)']], kariyer: [['I’ve just spoken to him. He’s at his desk.', 'Az önce konuştum. Masasında.']] }
@@ -62,7 +62,7 @@
         secenek: ['Sen Mina olmalısın.', ['Mina olmak zorundasın.', 'Buradaki {must} zorunluluk değil. Kâğıda bakıp yürüdüğünü gördü ve sonuç çıkardı.'], ['Sen Mina olamazsın.', 'O zaman {You can’t be Mina} derdi.']],
         tr: 'Sen Mina olmalısın. Ben Nora.', neden: 'Kanıt: kâğıda doğru yürüyorsun. Sonuç: {must be}.', ipucu: ['Seni tanımıyor ama tahmini güçlü.', '{must} burada kural mı, çıkarım mı?'] },
       { id: 'n2', tur: 'diz', durum: 'Arkadaşın on iki saatlik otobüs yolculuğundan geldi.', tr: 'Yorgun olmalısın.', parca: ['You', 'must', 'be', 'tired.'], sahte: ['are'],
-        neden: '{must} yanında yalın {be}.', ipucu: ['{must} yanında {are} mı, {be} mi?', '“-malısın” = {must}.'] },
+        neden: 'On iki saatlik yol yorgunluğun kanıtı, sen de ondan sonuç çıkarıyorsun. {must} yanında fiil yalın kalır: {be}.', ipucu: ['{must} yanında {are} mı, {be} mi?', '“-malısın” = {must}.'] },
       { id: 'n3', tur: 'sec', durum: 'Mina az önce kocaman bir öğle yemeği yedi, şimdi buzdolabını açıyor.', cumle: 'You ___ hungry again! We’ve just had lunch.',
         secenek: ['can’t be', ['mustn’t be', '{mustn’t} yasak bildirir. “Olamaz” çıkarımı {can’t} ile söylenir.'], ['can’t are', '{can’t} yanında yalın biçim gelir: {be}.']],
         tr: 'Yine acıkmış olamazsın! Daha yeni öğle yemeği yedik.', neden: 'Kanıt aksini gösteriyor: {can’t be}.', ipucu: ['“Olamaz” diyorsun.', '{must}’ın bu anlamdaki olumsuzu hangisi?'] },
@@ -73,10 +73,10 @@
         secenek: ['must have snowed', ['must snowed', '{must} geçmişe kendisi girmez. Araya {have} gerekir.'], ['must have snow', '{have} yanında üçüncü biçim gelir: {snowed}.']],
         tr: 'Bak, her yer bembeyaz! Gece kar yağmış olmalı.', neden: 'İz şu anda, olay gece: {must have snowed}.', ipucu: ['Kar yağarken gördün mü?', '“-mış olmalı” = {must have} + ...'] },
       { id: 'n6', tur: 'diz', durum: 'Saat geç, komşunun ışıkları sönük, içeriden ses gelmiyor.', tr: 'Yatmış olmalılar.', parca: ['They', 'must', 'have', 'gone', 'to bed.'], sahte: ['went'],
-        neden: '{must have} + üçüncü biçim: {gone}.', ipucu: ['Yatma işi geçmişte, ev şu an sessiz.', '{have} yanında {went} mi, {gone} mı?'] },
+        neden: 'Işıklar sönük, ses yok: Kanıt, olmuş bir işi gösteriyor. Geçmişe bakan çıkarım {must have} + üçüncü biçim ister.', ipucu: ['Yatma işi geçmişte, ev şu an sessiz.', '{have} yanında {went} mi, {gone} mı?'] },
       { id: 'n7', tur: 'yaz', zaman: 'kalip', kok: 'be', fiil: 'can / not / be', durum: 'Hesapta iki çay için 900 lira yazıyor.', cumle: 'Two teas for 900 lira? That ___ right!', cevap: ['can’t be', 'couldn’t be'],
         tani: { 'must not be': 'Çıkarımın olumsuzu {can’t} ile kurulur: “doğru olamaz”.', 'is not': 'Kesin biliyorsan olur. “Olamaz” şaşkınlığını {can’t be} verir.' },
-        tr: 'İki çay 900 lira mı? Bu doğru olamaz!', neden: 'Aklın almıyor: {can’t be}.', ipucu: ['“Olamaz!”', '{can’t} + yalın {be}.'] },
+        tr: 'İki çay 900 lira mı? Bu doğru olamaz!', neden: 'İki çayın 900 lira tutması olacak iş değil. “Doğru olamaz” demek {can’t be} ile kurulur, {mustn’t be} ile değil.', ipucu: ['“Olamaz!”', '{can’t} + yalın {be}.'] },
       { id: 'n8', tur: 'sec', durum: 'Ece’ye dün gece yazdın, mesajın yanında hâlâ tek işaret var. Her mesaja hemen cevap verir.', cumle: 'Ece hasn’t answered. She ___ my message.',
         secenek: ['can’t have seen', ['can’t saw', '{can’t} ile üçüncü biçim arasında {have} gerekir: {can’t have seen}.'], ['must have seen', 'Görseydi cevap verirdi. Kanıt görmediğini gösteriyor.']],
         tr: 'Ece cevap vermedi. Mesajımı görmüş olamaz.', neden: 'Kanıt “görmedi” diyor, olay geçmişte: {can’t have seen}.', ipucu: ['Kanıt hangi yönü gösteriyor: gördü mü, görmedi mi?', '{can’t have} + üçüncü biçim.'] }

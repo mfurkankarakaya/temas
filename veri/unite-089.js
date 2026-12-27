@@ -41,11 +41,11 @@
         ['Çiftler', 'both A and B / either A or B / neither A nor B', 'ikili bağlar']
       ],
       kullanim: [
-        { ad: 'both', ac: 'İkisi birden.', gunluk: [['Hold it with both hands!', 'İki elinle tut!']], kariyer: [['Both of our drivers are ill.', 'Şoförlerimizin ikisi de hasta.']] },
+        { ad: 'both', ac: 'İki şey var ve ikisi birden. Üç ya da daha çoksa {all} dersin.', gunluk: [['Hold it with both hands!', 'İki elinle tut!']], kariyer: [['Both of our drivers are ill.', 'Şoförlerimizin ikisi de hasta.']] },
         { ad: 'neither', ac: 'İkisi de hayır. Fiil olumlu.', gunluk: [['Neither of us can cook.', 'İkimiz de yemek yapamayız.']], kariyer: [['Neither printer works.', 'İki yazıcı da çalışmıyor.']] },
         { ad: 'either', ac: 'Seçim sende, ya da olumsuz cümlede.', gunluk: [['You can sit on either side.', 'İki taraftan birine oturabilirsin.'], ['I haven’t read either of these.', 'Bunların ikisini de okumadım.']], kariyer: [['Either of these dates is OK.', 'Bu tarihlerin ikisi de olur.']] },
-        { ad: 'Hem, ya, ne', ac: 'Çiftler birlikte gezer.', gunluk: [['Either you wash up or you cook.', 'Ya bulaşığı yıkarsın ya yemeği yaparsın.']], kariyer: [['The job is both hard and fun.', 'İş hem zor hem eğlenceli.']] },
-        { ad: 'Kısa cevaplar', ac: 'Tek kelime yeter.', gunluk: [['“Tea or coffee?” “Either.”', '“Çay mı kahve mi?” “Fark etmez.”']], kariyer: [['“Monday or Friday?” “Neither, sorry.”', '“Pazartesi mi cuma mı?” “İkisi de olmaz, kusura bakma.”']] }
+        { ad: 'Hem, ya, ne', ac: 'Çiftler birlikte gezer: {both ... and, either ... or, neither ... nor}. Biri gelince öbürü beklenir.', gunluk: [['Either you wash up or you cook.', 'Ya bulaşığı yıkarsın ya yemeği yaparsın.']], kariyer: [['The job is both hard and fun.', 'İş hem zor hem eğlenceli.']] },
+        { ad: 'Kısa cevaplar', ac: 'Seçeneği yinelemezsin, tek kelime yeter: {either} “fark etmez”, {neither} “ikisi de değil”.', gunluk: [['“Tea or coffee?” “Either.”', '“Çay mı kahve mi?” “Fark etmez.”']], kariyer: [['“Monday or Friday?” “Neither, sorry.”', '“Pazartesi mi cuma mı?” “İkisi de olmaz, kusura bakma.”']] }
       ],
       yazim: [
         ['either / neither', 'İki okunuş da duyulur: “ayzır” ve “iizır”. İkisi de doğru!'],
@@ -63,7 +63,7 @@
     normal: [
       { id: 'n1', tur: 'sec', dinle: 'Either is fine with me.', durum: 'Kasada iki film afişi. Sana hangisini istediğini sormuşlardı, Nora cevap verdi. Ne dedi?', secenekTr: true,
         secenek: ['Bana hangisi olursa olur.', ['İkisini de istemiyorum.', 'O {Neither} olurdu. {Either is fine}: hangisi olursa.'], ['İkisine de girelim.', '“İkisine de” {Both}. {Either}: ikisinden biri.']],
-        tr: 'Bana ikisi de uyar, fark etmez.', neden: '{either}: iki seçenekten hangisi olursa.', ipucu: ['{is fine}: olumlu bir cevap.', 'Nora seçimi kime bırakıyor?'] },
+        tr: 'Bana ikisi de uyar, fark etmez.', neden: 'Nora iki filmden birini seçmiyor, seçimi sana bırakıyor. İkisinden hangisi olursa: {either}.', ipucu: ['{is fine}: olumlu bir cevap.', 'Nora seçimi kime bırakıyor?'] },
       { id: 'n2', tur: 'sec', durum: 'İkiz kardeşin var. Aynı anda hapşırdınız, aynı anda güldünüz.', cumle: '___ of us have the same laugh.',
         secenek: ['Both', ['Either', '“İkimiz de”: {Both of us}. {Either} ikisinden biri demek.'], ['Neither', 'O “ikimiz de değil” olurdu: {Both of us}.']],
         tr: 'İkimizin de gülüşü aynı.', neden: '“İkimiz de”: {both of us}, çoğul fiille.', ipucu: ['İkisi de evet mi, ikisi de hayır mı?', 'Fiile bak: {have}.'] },
@@ -82,7 +82,7 @@
         secenek: ['Neither', ['Both', '{fits} tekil ve ikisi de olmadı: {Neither jacket}.'], ['None', '{none} isimle yan yana durmaz. İki şeyde {Neither}.']],
         tr: 'İki ceket de olmadı.', neden: '{neither} + tekil isim + olumlu fiil: “ikisi de değil”.', ipucu: ['İkisi de oldu mu, olmadı mı?', 'Fiil olumlu. Olumsuzu hangi kelime taşıyor?'] },
       { id: 'n8', tur: 'diz', durum: 'Komşunun yeni köpeğini soruyorlar. Sen kolundaki tüylere ve kalbine bakıyorsun.', tr: 'Hem büyük hem çok sevimli.', parca: ['He’s', 'both', 'big', 'and', 'very friendly.'], sahte: ['or', 'either'],
-        neden: '“Hem ... hem”: {both ... and}.', ipucu: ['“Hem ... hem”: iki özellik birden var.', '{both} kelimesinin eşi hangisi?'] }
+        neden: 'İki özelliği birden veriyorsun: “hem büyük hem cana yakın”. {both} gelince arkasından {and} beklenir.', ipucu: ['“Hem ... hem”: iki özellik birden var.', '{both} kelimesinin eşi hangisi?'] }
     ],
 
     orta: [
@@ -99,10 +99,10 @@
         olcut: ['{both} + çoğul ya da {both of them}.', '{neither} olumlu fiille.', 'Bir çift: {both ... and, either ... or, neither ... nor}.'], ornek: 'Both of them are beautiful, but neither of them is cheap. The beach is both hot and noisy in July. The mountain is neither, but there’s no ice cream. You can get to either place by bus. If I were you, I’d go to the mountain first. Either you’ll love it, or you’ll be at the beach by Tuesday!' },
       { id: 'o5', tur: 'sec', durum: 'Gece bir gürültü koptu, iki kardeş aynı anda merdivende.', diyalog: [['Anne', 'Who broke the vase?'], ['Kerem', '___ of us! It was the cat!']],
         secenek: ['Neither', ['None', 'İki kardeş var: {Neither of us}. {None} üç ve üstü için.'], ['Either', '“Hiçbirimiz” derken cümle başında olumsuzu {Neither} taşır.']],
-        tr: 'Hiçbirimiz! Kediydi!', neden: 'İki kişiden hiçbiri: {neither of us}.', ipucu: ['Merdivende kaç kişi var?'] },
+        tr: 'Hiçbirimiz! Kediydi!', neden: 'İki kişi var ve ikisi de değil. {neither} olumsuzluğu kendi taşır; ikiden çok kişi olsaydı {none} derdin.', ipucu: ['Merdivende kaç kişi var?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'nor', fiil: 'neither / hot / ? / cold', durum: 'Çay geldi. Sam bir yudum aldı, bardağı geri uzattı.', diyalog: [['Garson', 'Is there a problem with your tea, sir?'], ['Sam', 'Well, it’s ___. It’s just wet.']], cevap: ['neither hot nor cold'],
         tani: { 'neither hot or cold': 'Konuşurken duyulur. Yerleşik çift {neither ... nor}: {neither hot nor cold}.', 'not hot nor cold': '“Ne ... ne”: {neither hot nor cold}.', 'neither hot neither cold': 'İkinci yarı {nor} ile gelir: {neither hot nor cold}.', 'nor hot nor cold': 'İlk kelime {neither}: {neither hot nor cold}.' },
-        tr: 'Şey, ne sıcak ne soğuk. Yalnızca ıslak.', neden: '“Ne ... ne”: {neither ... nor}. Fiil olumlu.', ipucu: ['“Ne ... ne ...”: {n} ile başlayan bir çift.'] },
+        tr: 'Şey, ne sıcak ne soğuk. Yalnızca ıslak.', neden: '“Ne sıcak ne soğuk” iki özelliği birden siler. Olumsuzluğu {neither} taşır, fiil olumlu kalır.', ipucu: ['“Ne ... ne ...”: {n} ile başlayan bir çift.'] },
       { id: 'o7', tur: 'diz', durum: 'Konser kapısındasın. Annenle baban senden önce gelmiş, en önde dans ediyorlar.', tr: 'Annem de babam da caz seviyor.', parca: ['Both', 'my parents', 'love', 'jazz.'], sahte: ['Neither', 'loves'],
         neden: '{both (of) my parents}: ikisi de, çoğul fiille.', ipucu: ['İki kişi, ikisi de evet. Fiil çoğul.'] }
     ],

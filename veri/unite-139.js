@@ -65,7 +65,7 @@
     normal: [
       { id: 'n1', tur: 'sec', secenekTr: true, durum: 'Kahvaltı masası. Mina ekmek sepetini ters çevirdi. Ne dedi?', dinle: 'Oh no, we’ve run out of bread!',
         secenek: ['Ekmeğin bittiğini söyledi.', ['Ekmek almaya koştuğunu söyledi.', '{run} burada koşmak değil. {run out of}: bitmek, kalmamak.'], ['Ekmeği dışarıda unuttuğunu söyledi.', 'Unutmak {leave}. {run out of}: elinde hiç kalmamak.']],
-        tr: 'Eyvah, ekmeğimiz bitmiş!', neden: '{run out of} + biten şey.', ipucu: ['Sepet ters döndü. İçinden ne düştü?', '{out of} burada “hiç kalmadı” demek.'] },
+        tr: 'Eyvah, ekmeğimiz bitmiş!', neden: 'Sepet boşaldı, ekmek dışarı çıkıp bitti. Biten şey {of} ile söylenir: {run out of bread}.', ipucu: ['Sepet ters döndü. İçinden ne düştü?', '{out of} burada “hiç kalmadı” demek.'] },
       { id: 'n2', tur: 'sec', durum: 'Fırtına var. Bütün mahalle bir anda karardı, komşu mum istiyor.', cumle: 'The lights have gone ___ again!',
         secenek: ['out', ['over', '{go over} gözden geçirmek. Sönmek: {go out}.'], ['away', '{go away} çekip gitmek. Sönmek: {go out}.']],
         tr: 'Işıklar yine söndü!', neden: '{go out}: ışığın, ateşin kendiliğinden sönmesi.', ipucu: ['Mumun üstüne rüzgâr esince olan şey.', 'Işık görünmez kutunun dışına çıktı.'] },
@@ -84,7 +84,7 @@
         secenek: ['out', ['off', '{sell off} ucuza elden çıkarmak. Bilet kalmadı: {sell out}.'], ['up', 'Bilet kalmadı: {sell out}.']],
         tr: 'Maalesef konser biletleri tükendi.', neden: '{sold out}: hiç bilet kalmadı. {run out} ile aynı resim.', ipucu: ['Kutunun içi boşaldı, tek bilet yok.', '{run} fiilinin yanında da duran küçük kelime.'] },
       { id: 'n8', tur: 'diz', durum: 'Öğretmen kucağında bir yığın kâğıtla girdi. Bir sessizlik çöktü.', tr: 'Bu kâğıtları dağıtır mısın?', parca: ['Can you', 'hand', 'out', 'these papers?'], sahte: ['off', 'up'],
-        neden: '{hand out / give out}: dağıtmak.', ipucu: ['Kâğıtlar elinden dışarı, sınıfa gidiyor.', '{hand} burada “el” değil, bir fiil.'] }
+        neden: 'Kâğıtlar senin elinden çıkıp herkese gidecek. {out} bu dağılmayı gösterir: {hand out}.', ipucu: ['Kâğıtlar elinden dışarı, sınıfa gidiyor.', '{hand} burada “el” değil, bir fiil.'] }
     ],
 
     orta: [

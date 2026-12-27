@@ -49,7 +49,7 @@
         { ad: 'Kişi ve hayvan', ac: 'İsimden sonra {’s}, arkasında {the} yok.', gunluk: [['What’s your neighbour’s name?', 'Komşunun adı ne?']], kariyer: [['That was Nora’s idea, not mine.', 'O Nora’nın fikriydi, benim değil.']] },
         { ad: 'Çoğul sahipler', ac: 'Okunuşu aynı, yazımı başka.', gunluk: [['We’re staying at my grandparents’ house.', 'Büyükannemlerin evinde kalıyoruz.']], kariyer: [['The workers’ lunch is at twelve.', 'İşçilerin yemeği on ikide.']] },
         { ad: 'Eşya, olay, fikir', ac: '{of} ile, sıra Türkçenin tersi.', gunluk: [['What was the name of that song?', 'O şarkının adı neydi?']], kariyer: [['We talked about the cost of the project.', 'Projenin maliyetini konuştuk.']] },
-        { ad: 'Yer ve kurum', ac: 'İkisi de duyulur.', gunluk: [['It’s the city’s oldest bakery.', 'Şehrin en eski fırını.']], kariyer: [['The company’s new office is by the sea.', 'Şirketin yeni ofisi deniz kenarında.']] },
+        { ad: 'Yer ve kurum', ac: '{the city’s streets} da {the streets of the city} de duyulur; {’s} konuşmada daha kısadır.', gunluk: [['It’s the city’s oldest bakery.', 'Şehrin en eski fırını.']], kariyer: [['The company’s new office is by the sea.', 'Şirketin yeni ofisi deniz kenarında.']] },
         { ad: 'Zaman ve süre', ac: 'Günler, haftalar, süreler {’s} alır.', gunluk: [['Is this today’s bread?', 'Bu bugünün ekmeği mi?']], kariyer: [['I’ve got three weeks’ holiday.', 'Üç haftalık iznim var.']] }
       ],
       yazim: [
@@ -93,13 +93,13 @@
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'kalip', kok: 'neighbour', fiil: '? / neighbour / cat', durum: 'Pencerende tekir bir kedi oturuyor, çok rahat görünüyor. Yan dairede tek başına yaşayan bir komşun var.', diyalog: [['Sam', 'I didn’t know you had a cat!'], ['Sen', 'I don’t. That’s ___. He comes here for breakfast.']], cevap: ['my neighbour’s cat', 'our neighbour’s cat'],
         tani: { 'my neighbour cat': 'Sahibi {’s} ile bağlarsın: {my neighbour’s cat}.', 'the cat of my neighbour': 'Sahip kişiyse {’s} daha doğal: {my neighbour’s cat}.', 'my neighbours\' cat': 'O birden çok komşu olurdu. Tek komşu: {my neighbour’s cat}.', 'my neighbours cat': 'Kesme işareti unutulmuş: {my neighbour’s cat}.' },
-        tr: 'Yok ki. O, komşumun kedisi. Kahvaltıya bize geliyor.', neden: 'Tek sahip: {neighbour} + {’s}.', ipucu: ['Tek komşu var. Kesme {s}’den önce mi, sonra mı?'] },
+        tr: 'Yok ki. O, komşumun kedisi. Kahvaltıya bize geliyor.', neden: 'Kedinin tek bir sahibi var. Sahip kişi olunca {of} yerine {’s} gelir.', ipucu: ['Tek komşu var. Kesme {s}’den önce mi, sonra mı?'] },
       { id: 'o2', tur: 'sec', secenekTr: true, durum: 'İki kişi apartman girişinde aynı kapıyı gösteriyor.', diyalog: [['Ece', 'That’s my brother’s flat.'], ['Kerem', 'That’s my brothers’ flat.']],
         secenek: ['Ece’nin bir kardeşi, Kerem’in birden çok kardeşi orada oturuyor.', ['Kerem’in bir kardeşi, Ece’nin birden çok kardeşi orada oturuyor.', 'Kesme {s}’den sonraysa sahipler çok. Bu Kerem’in cümlesi.'], ['İkisinin de tek kardeşi var.', 'Kerem’in yazısında kesme {s}’den sonra: birden çok kardeş.']],
         tr: 'Ece: O, kardeşimin dairesi. Kerem: O, kardeşlerimin dairesi.', neden: 'Sesleri aynı, yazıda kesmenin yeri kaç kişi olduğunu söyler.', ipucu: ['Kesmeden önceki kelimeyi tek başına oku.'] },
       { id: 'o3', tur: 'yaz', zaman: 'kalip', kok: 'top', fiil: '? / top / stairs', durum: 'Mina’nın gözlüğü yine kayıp. Sen onu en üst basamakta gördün.', diyalog: [['Mina', 'Have you seen my glasses?'], ['Sen', 'Yes, they’re at ___. Don’t step on them!']], cevap: ['the top of the stairs'],
         tani: { 'top of the stairs': 'Belli bir yer: {the top of the stairs}.', 'the stairs top': 'Eşyalarda {of}: {the top of the stairs}.', 'the top the stairs': 'Araya {of} girer: {the top of the stairs}.', 'the stairs\' top': 'Merdiven kişi değil: {the top of the stairs}.', 'the top of stairs': 'Merdiven de belli: {the stairs}.' },
-        tr: 'Evet, merdivenin başındalar. Üstlerine basma!', neden: '{the top, the end, the back} + {of} + eşya.', ipucu: ['Merdiven bir eşya. Önce “üst”, sonra neyin üstü.'] },
+        tr: 'Evet, merdivenin başındalar. Üstlerine basma!', neden: 'Merdivenin sahibi olmaz, bir parçası olur. Eşyanın üstü, sonu, arkası {of} ile söylenir.', ipucu: ['Merdiven bir eşya. Önce “üst”, sonra neyin üstü.'] },
       { id: 'o4', tur: 'uret', enAz: 5, durum: 'Nora bir aile yemeğine ilk kez geliyor, evdeki her şeyin sahibini soruyor: bu kimin sandalyesi, kimin bardağı, kimin odası?', diyalog: [['Nora', 'Whose chair is this? And whose dog is that?'], ['Sen', '...']],
         olcut: ['En az üç {’s} ya da {s’}, kişi ve hayvanla.', 'En az bir {the ... of the ...}, eşyayla.', 'Bir zaman sözü: {today’s, yesterday’s}.'], ornek: 'That’s my grandfather’s chair, so don’t sit there. Sit at the end of the table, next to me. The dog is my cousins’ dog, but it thinks it’s mine. This is today’s soup, and that’s yesterday’s rice. My uncle’s glass is the big one. He says it’s for water!' },
       { id: 'o5', tur: 'sec', durum: 'Sam yeni evlilerin kapısındaki posta kutusuna bakıyor.', diyalog: [['Sam', 'Is this the right flat?'], ['Sen', 'Yes, it’s ___. Look, both names are here.']],
@@ -107,7 +107,7 @@
         tr: 'Evet, Ece’yle Ali’nin dairesi. Bak, iki ad da burada.', neden: 'Ortak bir ev: {’s} yalnızca son ada gelir.', ipucu: ['“Ece’yle Ali-nin”: Türkçede ek kaç kez geliyor?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'tomorrow', fiil: 'tomorrow / meeting', durum: 'Akşam mesaisi. Kerem çoktan montunu giymiş, telefonuyla oynuyor.', diyalog: [['Müdür', 'Are you ready for ___?'], ['Kerem', 'What meeting?']], cevap: ['tomorrow’s meeting'],
         tani: { 'tomorrow meeting': 'Zaman sözü {’s} alır: {tomorrow’s meeting}.', 'the meeting of tomorrow': 'Zaman öne geçer: {tomorrow’s meeting}.', 'the tomorrow is meeting': 'Başına {the} gelmez: {tomorrow’s meeting}.' },
-        tr: 'Yarınki toplantıya hazır mısın?', neden: '“Yarınki”: {tomorrow} + {’s}.', ipucu: ['“-ki” ekini {’s} karşılar. Önce zaman, sonra toplantı.'] },
+        tr: 'Yarınki toplantıya hazır mısın?', neden: '“Yarınki toplantı” derken zaman, sahibi gibi davranır. Zaman kelimesi de {’s} alır: {tomorrow’s}.', ipucu: ['“-ki” ekini {’s} karşılar. Önce zaman, sonra toplantı.'] },
       { id: 'o7', tur: 'diz', durum: 'Kuzenin sana eski bir fotoğraf uzattı, üstü lekeli.', tr: 'Bu, büyükbabamın ilk dükkânı.', parca: ['This', 'is', 'my grandfather’s', 'first', 'shop.'], sahte: ['my grandfather', 'the'],
         neden: 'Sahip + {’s}, sonra sıfat, sonra isim. Araya {the} girmez.', ipucu: ['{’s} varsa isimden önce {the} gerekir mi?'] }
     ],

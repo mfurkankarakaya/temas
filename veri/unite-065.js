@@ -55,7 +55,7 @@
         { ad: 'It’s easy to use', ac: 'Şey başta, fiilin arkası boş.', gunluk: [['Is your house easy to find?', 'Evini bulmak kolay mı?'], ['Ece’s very interesting to talk to.', 'Ece’yle konuşmak çok ilginç.']], kariyer: [['The new system is simple to use.', 'Yeni sistemi kullanmak basit.']] },
         { ad: 'It’s nice of you to ...', ac: 'Davranışı değil, davrananı da övüyor ya da eleştiriyorsun.', gunluk: [['It was brave of you to tell the truth.', 'Doğruyu söylemen cesurcaydı.']], kariyer: [['It’s very kind of them to invite us.', 'Bizi davet etmeleri büyük incelik.']] },
         { ad: 'Duygunun nedeni', ac: '{glad, happy, pleased, surprised, sorry, sad} + {to}.', gunluk: [['I was so happy to get your letter.', 'Mektubunu alınca çok sevindim.']], kariyer: [['We’re pleased to offer you the job.', 'Size bu işi teklif etmekten memnunuz.']] },
-        { ad: 'the first to, sure to', ac: 'Sıra ve olasılık.', gunluk: [['You’re the only person to remember my birthday.', 'Doğum günümü hatırlayan tek kişi sensin.']], kariyer: [['The meeting’s likely to be long.', 'Toplantı büyük olasılıkla uzun sürer.']] }
+        { ad: 'the first to, sure to', ac: '{the first, the only} gibi sıralardan ve {sure, likely} gibi olasılıklardan sonra {to} gelir.', gunluk: [['You’re the only person to remember my birthday.', 'Doğum günümü hatırlayan tek kişi sensin.']], kariyer: [['The meeting’s likely to be long.', 'Toplantı büyük olasılıkla uzun sürer.']] }
       ],
       yazim: [
         ['Nice to meet you.', 'İlk tanışmada. Daha önce tanıştıysanız Nice to see you.'],
@@ -112,7 +112,7 @@
         tr: 'Aa, merhaba! Tanıştığıma memnun oldum. Ece hep senden söz eder.', neden: '{(It’s) nice to meet you}: baştaki {It’s} konuşurken düşer.', ipucu: ['Başta gizli bir {It’s} var. Sıfattan sonra ne gelir?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'leave', fiil: 'the last / leave', durum: 'Sabah. Ofisin ışıkları bütün gece açık kalmış, kahve makinesi hâlâ sıcak.', diyalog: [['Müdür', 'Who was here late last night?'], ['Sam', 'Me. I was ___. Sorry!']], cevap: ['the last to leave', 'the last person to leave', 'the last one to leave'],
         tani: { 'the last leaving': '{the last} arkasında {to} + yalın fiil: {the last to leave}.', 'last to leave': 'Sıra bildirirken {the} gerekir: {the last to leave}.', 'the last leave': 'Araya {to} girer: {the last to leave}.' },
-        tr: 'Bendim. En son ben çıktım. Pardon!', neden: '“En son çıkan”: {the last (person) to} + yalın fiil.', ipucu: ['{the first to} ile aynı kalıp, sıranın öbür ucu.'] },
+        tr: 'Bendim. En son ben çıktım. Pardon!', neden: 'Herkes gitti, en son sen çıktın. {the first, the last} arkasından gelen iş {to} ile bağlanır.', ipucu: ['{the first to} ile aynı kalıp, sıranın öbür ucu.'] },
       { id: 'o7', tur: 'diz', durum: 'Sınav yarın. Mina altı ay boyunca her gün çalıştı.', tr: 'Mina mutlaka geçer.', parca: ['Mina', 'is', 'sure', 'to pass.'], sahte: ['passing.', 'surely'],
         neden: '{be sure to} + yalın fiil: konuşan, sonucundan emin.', ipucu: ['{sure} de {likely} gibi bir sıfat: arkasında ne ister?'] }
     ],

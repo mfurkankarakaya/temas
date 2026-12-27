@@ -115,12 +115,12 @@
         olcut: ['Bir {worth} + {-ing} ve bir {no point in} + {-ing}.', 'Bir {have trouble} + {-ing}.', 'Bir {go} + {-ing} önerisi.'], ornek: 'The castle is worth seeing, but go early. The market is worth visiting, too. There’s no point in going to the shopping centre. It’s the same everywhere! You’ll have trouble finding a taxi, so bring good shoes. On Sunday we can go swimming. Don’t spend too much time packing!' },
       { id: 'o5', tur: 'sec', durum: 'Yaşlı televizyon üçüncü kez bozuldu. Tamirci başını sallıyor.', diyalog: [['Tamirci', 'I can fix it, but it’ll cost more than a new one.'], ['Sen', 'Then it’s not worth ___.']],
         secenek: ['repairing', ['to repair', '{worth} yanında {to} gelmez: {worth repairing}.'], ['being repair', '{worth} arkasında yalnızca {-ing}: {repairing}.']],
-        tr: 'O zaman tamir ettirmeye değmez.', neden: 'Olumsuzu {not worth} + {-ing}: “değmez”.', ipucu: ['{worth} olumlu da olsa olumsuz da olsa aynı şeyi ister.'] },
+        tr: 'O zaman tamir ettirmeye değmez.', neden: 'Onarmak yenisinden pahalı, yani değmez. {worth} arkasındaki işi hep {-ing} ile alır.', ipucu: ['{worth} olumlu da olsa olumsuz da olsa aynı şeyi ister.'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'swim', fiil: 'go / swim', durum: 'Haziran, okulun son günü. Hava otuz sekiz derece.', diyalog: [['Ali', 'What did you do after school?'], ['Sen', 'We ___ in the lake. The water was freezing!']], cevap: ['went swimming', 'swam'],
         tani: { 'went to swimming': '{go} ile etkinlik arasına {to} girmez: {went swimming}.', 'go swimming': 'Olay geçmişte: {went}.', 'went swim': 'Etkinlik {-ing} ile gelir: {went swimming}.', 'went to swim': 'Bu “yüzmek için gittik” olur. Etkinliğin kalıbı {went swimming}.' },
         tr: 'Göle yüzmeye gittik. Su buz gibiydi!', neden: '{go swimming} geçmişte {went swimming} olur. {to} yok.', ipucu: ['{go} geçmişe girsin, etkinlik {-ing} kalsın.'] },
       { id: 'o7', tur: 'diz', durum: 'Yeni komşun çok hızlı konuşuyor. Başını sallayıp gülümsüyorsun.', tr: 'Onu anlamakta güçlük çekiyorum.', parca: ['I', 'have', 'difficulty', 'understanding', 'him.'], sahte: ['to understand', 'difficult'],
-        neden: '{have difficulty} + {-ing}. {difficulty} isim, {difficult} sıfat.', ipucu: ['{have} yanında isim mi gelir, sıfat mı?'] }
+        neden: 'Zorluk, anlama işinin içinde yaşanıyor. {have difficulty} bu işi {-ing} ile söyler, {to} ile değil.', ipucu: ['{have} yanında isim mi gelir, sıfat mı?'] }
     ],
 
     zor: [

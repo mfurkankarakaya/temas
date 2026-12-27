@@ -72,26 +72,26 @@
     normal: [
       { id: 'n1', tur: 'sec', dinle: 'Dinner’s ready!', durum: 'Mutfaktan ses geldi, kaşıklar şıkırdıyor. Ne oldu?', secenekTr: true,
         secenek: ['Akşam yemeği hazır.', ['Akşam yemeği okunuyor.', '{ready} “hazır” demek, {read} ile ilgisi yok.'], ['Akşam yemeğine kimse gelmedi.', 'Olumsuz bir söz yok: {Dinner’s ready}.']],
-        tr: 'Yemek hazır!', neden: 'Öğün adı yalın: ne {a} ne {the}.', ipucu: ['{Dinner} önünde bir şey duydun mu?', '{ready} “hazır” demek. Bir çağrı bu.'] },
+        tr: 'Yemek hazır!', neden: 'Öğün adları genel konuşurken yalın gelir. {the dinner} belli bir yemekli davet gibi duyulurdu.', ipucu: ['{Dinner} önünde bir şey duydun mu?', '{ready} “hazır” demek. Bir çağrı bu.'] },
       { id: 'n2', tur: 'sec', durum: 'Kapıyı açtın. Komşunla göz göze geldiniz, sonra ceketlere baktınız.', cumle: 'Oh no! We’re wearing ___!',
-        secenek: ['the same jacket', ['same jacket', '{same} hep {the} ister: {the same jacket}.'], ['a same jacket', '{a same} diye bir şey yok: {the same jacket}.']],
+        secenek: ['the same jacket', ['same jacket', '{same} hep {the} ister: {the same jacket}.'], ['a same jacket', '“Aynı” olan tek bir şeydir, birçoğundan biri değil. {a same} bu yüzden olmaz: {the same jacket}.']],
         tr: 'Olamaz! Aynı ceketi giymişiz!', neden: '“Aynı” tek bir modeli gösterir, bu yüzden {the}.', ipucu: ['“Aynı” Türkçede yalnız gezer. {same} de öyle mi?', '{a same} diye bir şey hiç duydun mu?'] },
       { id: 'n3', tur: 'yaz', zaman: 'kalip', kok: 'old', fiil: 'old / tree', durum: 'Köy meydanı. Dede kocaman çınara eliyle vurdu.', cumle: 'This is ___ in the village. It’s 600 years old.', cevap: ['the oldest tree'],
         tani: { 'oldest tree': '“En”li sıfat {the} ister: {the oldest tree}.', 'the most old tree': 'Kısa sıfat {-est} alır: {the oldest tree}.', 'the old tree': '“En” anlamı kayboldu: {the oldest tree}.', 'an oldest tree': '“En” tektir: {the oldest tree}.', 'the older tree': '“En”: {the oldest tree}.' },
         tr: 'Bu, köyün en yaşlı ağacı. Altı yüz yaşında.', neden: 'Bir köyde “en yaşlı” ağaç tek: {the} + {-est}.', ipucu: ['“En” için sıfata ne eklenir?', '“En” olan tek bir tanedir. Önüne hangi kelime gelir?'] },
       { id: 'n4', tur: 'diz', durum: 'Otelin resepsiyonu. Anahtarı uzatan görevli gülümsedi.', tr: 'Odanız 9 numara, kahvaltı yedide.', parca: ['You’re in', 'Room 9,', 'and', 'breakfast', 'is at seven.'], sahte: ['the Room 9,', 'the breakfast'],
-        neden: 'Numaralı isim de öğün adı da {the} almaz.', ipucu: ['Numara alan oda bir ad gibi davranır.', 'Öğün adı gündelik konuşmada yalın gelir.'] },
+        neden: 'Numara odayı zaten belli ediyor, ayrıca {the} gerekmez. Öğün adları da yalın kalır.', ipucu: ['Numara alan oda bir ad gibi davranır.', 'Öğün adı gündelik konuşmada yalın gelir.'] },
       { id: 'n5', tur: 'sec', durum: 'Kampta sırtüstü yatıyorsunuz. Mina yukarıyı gösterdi.', cumle: 'Look at ___! It’s full of stars.',
-        secenek: ['the sky', ['sky', 'Bir gökyüzü var, hepimiz biliyoruz: {the sky}.'], ['a sky', 'Birçok gökyüzünden biri değil: {the sky}.']],
+        secenek: ['the sky', ['sky', 'Bir gökyüzü var, hepimiz biliyoruz: {the sky}.'], ['a sky', '{a sky} birçok gökyüzü varmış gibi duyulur. Tek olduğu için {the sky}.']],
         tr: 'Gökyüzüne bak! Yıldız dolu.', neden: 'Tek olduğu belli şeyler: {the sky, the moon, the sun}.', ipucu: ['Kaç gökyüzü var? Mina hangisini gösteriyor?', '{the sun, the moon} dediğin gibi.'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'TV', fiil: 'watch / TV', durum: 'Bayram ziyareti. Dayın bütün gün aynı koltukta, gözü ekranda, tek kelime etmedi.', cumle: 'My uncle just ___ all day yesterday.', cevap: ['watched tv', 'watched television'],
         tani: { 'watched the tv': 'İzlemekten söz ederken yalın: {watched TV}.', 'watch tv': '{yesterday} geçmiş istiyor: {watched TV}.', 'watched a tv': 'Kalıp yalın: {watched TV}.', 'looked tv': 'Televizyon için fiil {watch}: {watched TV}.' },
         tr: 'Dayım dün bütün gün televizyon izledi.', neden: '{watch TV} kalıbında {the} yok. {the TV} alet olurdu.', ipucu: ['Aletten mi söz ediyorsun, izlemekten mi?', 'Dün oldu: fiilin geçmişi.'] },
       { id: 'n7', tur: 'sec', durum: 'Havaalanı. Kerem ekrana koşup geldi, nefes nefese.', cumle: 'We need ___. Run!',
         secenek: ['Gate 31', ['the Gate 31', 'Numaralı isim ad gibi davranır, {the} almaz: {Gate 31}.'], ['a Gate 31', 'Tek bir 31. kapı var ve adı bu: {Gate 31}.']],
-        tr: 'Bize 31. kapı lazım. Koş!', neden: 'İsim + sayı: {Gate 31, Room 12, page 40}.', ipucu: ['Numara verilince o kapının adı oldu.', 'Kişi adının önüne {the} koyar mısın?'] },
+        tr: 'Bize 31. kapı lazım. Koş!', neden: 'Numara kapıyı zaten tek yapıyor, {the} gerekmez: {Gate 31, Room 12, page 40}.', ipucu: ['Numara verilince o kapının adı oldu.', 'Kişi adının önüne {the} koyar mısın?'] },
       { id: 'n8', tur: 'diz', durum: 'Ece balkondan denize bakıyor, elinde havlu.', tr: 'Denizde yüzmek dünyanın en güzel şeyi.', parca: ['Swimming', 'in the sea', 'is', 'the best thing', 'in the world.'], sahte: ['best thing', 'in sea'],
-        neden: '{the sea, the world, the best}: üçü de tek.', ipucu: ['Parçaların içinde üç tane {the} olacak.', '{Swimming} cümlenin öznesi, en başta durur.'] }
+        neden: 'Deniz de dünya da herkes için tek, “en iyi” de öyle. Tek olduğu bilinen şey {the} alır.', ipucu: ['Parçaların içinde üç tane {the} olacak.', '{Swimming} cümlenin öznesi, en başta durur.'] }
     ],
 
     orta: [
@@ -103,15 +103,15 @@
         tr: 'Ali: Televizyon izledim. Mina: Televizyonun duvardan düşüşünü izledim.', neden: '{watch TV} etkinlik, {the TV} duvardaki alet.', ipucu: ['{the} varsa gözünün önüne bir eşya gelsin.'] },
       { id: 'o3', tur: 'yaz', zaman: 'kalip', kok: 'end', fiil: '? / end / film', durum: 'Sinema çıkışı. Nora’nın gözleri şiş, mendili ıslak.', diyalog: [['Sen', 'Why are you crying?'], ['Nora', 'Because of ___. They all died!']], cevap: ['the end of the film', 'the end of the movie', 'the film’s end'],
         tani: { 'end of the film': 'Filmin tek sonu var: {the end of the film}.', 'the end of film': 'Film de belli: {the film}.', 'the end the film': 'Araya {of} girer: {the end of the film}.', 'the film end': '“Filmin sonu”: {the end of the film}.' },
-        tr: 'Filmin sonu yüzünden. Hepsi öldü!', neden: '{the end, the top, the middle} + {of} + {the ...}.', ipucu: ['“Filmin sonu”: İngilizcede önce son, sonra film gelir.'] },
+        tr: 'Filmin sonu yüzünden. Hepsi öldü!', neden: 'Bir filmin tek bir sonu olur, hangisi olduğu belli. Bir şeyin başı, ortası, sonu {the} ile gelir.', ipucu: ['“Filmin sonu”: İngilizcede önce son, sonra film gelir.'] },
       { id: 'o4', tur: 'uret', enAz: 5, durum: 'Nora yaşadığın yeri merak ediyor. “En”leriyle, tekleriyle anlat: en eski, en iyi, tek, ilk, aynı ...', diyalog: [['Nora', 'What’s special about your town?'], ['Sen', '...']],
         olcut: ['En az üç “en”li sıfat {the} ile.', '{the same}, {the only} ya da {the first} geçiyor.', 'Bir öğün adı, {the} olmadan.'], ornek: 'It has the oldest bridge in the country and the worst parking in the world. We only have one bakery, but it makes the best bread. Everybody goes there at the same time, just before breakfast. The first bus comes at six and the last one at seven. The sea is five minutes away. My uncle is the only taxi driver, and he’s usually asleep.' },
       { id: 'o5', tur: 'sec', durum: 'Çocuk yarışması, süre akıyor. Kuzenin parmağını çoktan kaldırdı.', diyalog: [['Sunucu', 'Where do astronauts work?'], ['Kuzenin', 'In ___! My aunt wants to go there!']],
-        secenek: ['space', ['the space', '“Uzayda” derken yalın: {in space}.'], ['a space', '{a space} “boş bir yer” olur: {in space}.']],
+        secenek: ['space', ['the space', '{the space} “şu boşluk” demek olur. Uzayın kendisi yalın gelir: {in space}.'], ['a space', '{a space} “boş bir yer” olur: {in space}.']],
         tr: 'Uzayda! Teyzem oraya gitmek istiyor!', neden: 'Uzay anlamındaki {space} tek olsa da {the} almaz.', ipucu: ['{the sky, the moon} {the} ister, ama uzayın kendisi yalın gezer.'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'time', fiil: 'same / time', durum: 'İki arkadaş telefonda birbirinin sözünü kesti.', diyalog: [['Deniz', 'Sorry, go on!'], ['Ali', 'No, you first. We always speak at ___.']], cevap: ['the same time', 'exactly the same time'],
         tani: { 'same time': '{same} hep {the} ister: {the same time}.', 'a same time': '{a same} olmaz: {the same time}.' },
-        tr: 'Yok, önce sen. Hep aynı anda konuşuyoruz.', neden: '{at the same time} “aynı anda” demek.', ipucu: ['“Aynı anda”: {same} önünde hep aynı kelimeyi ister.'] },
+        tr: 'Yok, önce sen. Hep aynı anda konuşuyoruz.', neden: '“Aynı” olan tek bir an var, o yüzden belli. {same} her zaman {the} ile gelir.', ipucu: ['“Aynı anda”: {same} önünde hep aynı kelimeyi ister.'] },
       { id: 'o7', tur: 'diz', durum: 'Öğretmen sınıfa girdi, kitabını havaya kaldırdı.', tr: 'Lütfen 40. sayfayı açın ve ilk soruya bakın.', parca: ['Open your books', 'at page 40', 'and look at', 'the first question.'], sahte: ['the page 40', 'first question.'],
         neden: 'Numaralı sayfa {the} almaz, {first} ise alır.', ipucu: ['{page 40} bir ad gibi yalın. Peki sıralama sözü {first}?'] }
     ],
@@ -130,9 +130,9 @@
     havuz: [
       { id: 'h1', tur: 'sec', cumle: 'Write your name at ___ of the page.', secenek: ['the top', ['top', 'Sayfanın tek üstü var: {the top of the page}.'], ['a top', '{a top} bir bluz olur! {the top}.']], tr: 'Adını sayfanın en üstüne yaz.', neden: 'Bir şeyin tepesi, sonu, ortası: {the top, the end, the middle}.' },
       { id: 'h2', tur: 'yaz', zaman: 'kalip', kok: 'cinema', fiil: '? / cinema', cumle: 'We went to ___ last night, but Sam slept through the film.', cevap: ['the cinema'], tani: { cinema: 'Gidilen yer {the} ile söylenir: {the cinema}.', 'a cinema': 'Alışılmış söyleyiş {go to the cinema}.' }, tr: 'Dün gece sinemaya gittik ama Sam film boyunca uyudu.', neden: '{go to the cinema, go to the theatre}: kalıp {the} ile.' },
-      { id: 'h3', tur: 'sec', cumle: 'I never eat ___, but I’m always hungry by ten.', secenek: ['breakfast', ['the breakfast', 'Öğün adı yalın: {breakfast}.'], ['a breakfast', 'Sıfat yoksa {a} gelmez: {breakfast}.']], tr: 'Hiç kahvaltı etmem ama saat ona varmadan hep acıkırım.', neden: 'Öğün adları genel konuşurken yalın.' },
+      { id: 'h3', tur: 'sec', cumle: 'I never eat ___, but I’m always hungry by ten.', secenek: ['breakfast', ['the breakfast', '{the breakfast} belli bir sofrayı gösterir. Genel olarak öğün adı yalın gelir: {breakfast}.'], ['a breakfast', 'Sıfat yoksa {a} gelmez: {breakfast}.']], tr: 'Hiç kahvaltı etmem ama saat ona varmadan hep acıkırım.', neden: 'Öğün adları genel konuşurken yalın.' },
       { id: 'h4', tur: 'yaz', zaman: 'kalip', kok: 'radio', fiil: '? / radio', cumle: 'I heard my own song on ___ this morning!', cevap: ['the radio'], tani: { radio: '{TV} yalın olur ama {radio} {the} ister: {on the radio}.', 'a radio': 'Kalıp {on the radio}.' }, tr: 'Bu sabah radyoda kendi şarkımı duydum!', neden: '{on the radio} ama {on TV}.' },
-      { id: 'h5', tur: 'sec', cumle: 'Do you take ___? These shoes are the last pair.', secenek: ['size 38', ['the size 38', 'Numaralı beden {the} almaz: {size 38}.'], ['size of 38', 'Araya {of} girmez: {size 38}.']], tr: '38 numara mı giyiyorsunuz? Bu ayakkabılar son çift.', neden: 'İsim + sayı yalın: {size 38, page 40}.' },
+      { id: 'h5', tur: 'sec', cumle: 'Do you take ___? These shoes are the last pair.', secenek: ['size 38', ['the size 38', 'Numara bedeni zaten belli eder, {the} gerekmez: {size 38}.'], ['size of 38', 'Türkçede de “38’in bedeni” demeyiz. Numara ismin hemen arkasına gelir: {size 38}.']], tr: '38 numara mı giyiyorsunuz? Bu ayakkabılar son çift.', neden: 'İsim + sayı yalın: {size 38, page 40}.' },
       { id: 'h6', tur: 'diz', tr: 'Harika bir öğle yemeği yedik.', parca: ['We', 'had', 'a', 'wonderful', 'lunch.'], sahte: ['the', 'did'], neden: 'Öğün yalındır ama sıfat gelince {a} alır: {a wonderful lunch}.' }
     ],
 

@@ -44,7 +44,7 @@
       kullanim: [
         { ad: 'Hangi kişi?', ac: 'Kalabalığın içinden birini ayırırken.', gunluk: [['The boy who broke the window ran away.', 'Camı kıran çocuk kaçtı.']], kariyer: [['The woman who interviewed me was lovely.', 'Benimle görüşen kadın çok hoştu.']] },
         { ad: 'Hangi eşya?', ac: '{that} konuşurken, {which} yazarken daha sık.', gunluk: [['Is this the bus that goes to the beach?', 'Sahile giden otobüs bu mu?']], kariyer: [['We need a printer that works.', 'Bize çalışan bir yazıcı lazım.']] },
-        { ad: 'Kelimeyi bilmiyorsan', ac: 'Tarif et, kurtul.', gunluk: [['It’s a thing that opens bottles.', 'Şişe açan bir şey.']], kariyer: [['I need the person who fixes the lights.', 'Bana ışıkları tamir eden kişi lazım.']] },
+        { ad: 'Kelimeyi bilmiyorsan', ac: 'Aklına kelime gelmezse susma, tarif et: {a thing that ..., a person who ...}.', gunluk: [['It’s a thing that opens bottles.', 'Şişe açan bir şey.']], kariyer: [['I need the person who fixes the lights.', 'Bana ışıkları tamir eden kişi lazım.']] },
         { ad: 'anybody, everything ...', ac: 'Belirsiz kelimelerden sonra da.', gunluk: [['Everybody who tasted it was ill.', 'Tadına bakan herkes hastalandı.']], kariyer: [['Is there anybody who can drive a van?', 'Minibüs kullanabilen biri var mı?']] },
         { ad: 'Zevkler', ac: 'Ne tür insanlar, ne tür şeyler?', gunluk: [['I like people who laugh at themselves.', 'Kendine gülebilen insanları severim.']], kariyer: [['I want a job that never gets boring.', 'Hiç sıkıcı olmayan bir iş istiyorum.']] }
       ],

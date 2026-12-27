@@ -32,7 +32,7 @@
       sonuc: '{like} + isim: “gibi”, benzetme. {as} + isim: “olarak”, gerçek iş, görev ya da rol. {like a horse} yersin, {as a waiter} çalışırsın.'
     },
     ogren: {
-      sezdir: 'Arkadaşın diyor ki: {My sister works like a waitress.} Aklına ne geliyor? Kız tabaklarla koşturuyor ama belki garson değil. {My sister works as a waitress} deseydi mesleği bu olurdu. Türkçede “garson **gibi**” ile “garson **olarak**” ayrılır, İngilizcede de tek harflik bir yer değişikliği kadar kolay unutulur.',
+      sezdir: 'Arkadaşın diyor ki: {My sister works like a waitress.} Aklına ne geliyor? Kız tabaklarla koşturuyor ama belki garson değil. {My sister works as a waitress} deseydi mesleği bu olurdu. Türkçede “garson **gibi**” ile “garson **olarak**” ayrılır, İngilizcede o farkı {like} ile {as} taşır. İkisini karıştırırsan kız kardeşinin mesleği değişir.',
       mantik: [
         '{like} + isim ya da kişi: benzer. {She swims like a fish. What’s he like?} {as} + isim: gerçek görev, rol, kullanım: {I work as a teacher. We used it as a door.} Örnek verirken {such as} ya da {like}: {fruit such as apples}.',
         'Arkada **cümle** varsa {as}: {Do it as I showed you. As you know, ...}. Gündelik konuşmada {like I said} de çok duyulur, yazıda {as I said} daha güvenli. Hazır parçalar: {as usual, as always, as expected}. Eşitlik de {as ... as}: {as cold as ice}.'
@@ -45,11 +45,11 @@
         ['Örnek', 'cities such as Izmir and Bursa', 'such as + örnekler']
       ],
       kullanim: [
-        { ad: 'Benzetmek', ac: 'Görünüş, ses, davranış.', gunluk: [['You sound like my grandmother.', 'Ninem gibi konuşuyorsun.']], kariyer: [['The office feels like a family.', 'Ofis bir aile gibi.']] },
+        { ad: 'Benzetmek', ac: 'Benziyor ama kendisi değil. {like} arkasına isim ya da zamir alır.', gunluk: [['You sound like my grandmother.', 'Ninem gibi konuşuyorsun.']], kariyer: [['The office feels like a family.', 'Ofis bir aile gibi.']] },
         { ad: 'Mesleği söylemek', ac: '{work as a ...}: {a} düşmez.', gunluk: [['He works as a driver.', 'Şoför olarak çalışıyor.']], kariyer: [['I started here as an assistant.', 'Buraya asistan olarak başladım.']] },
-        { ad: 'Başka işe kullanmak', ac: '{use something as}.', gunluk: [['She uses a cup as a plant pot.', 'Bir fincanı saksı olarak kullanıyor.']], kariyer: [['We use this room as a store.', 'Bu odayı depo olarak kullanıyoruz.']] },
-        { ad: '-dığı gibi', ac: '{as} + cümle.', gunluk: [['As you can see, I can’t cook.', 'Gördüğün gibi yemek yapamıyorum.']], kariyer: [['As I said in my email, we’re closed on Friday.', 'E-postamda söylediğim gibi cuma kapalıyız.']] },
-        { ad: 'Örnek vermek', ac: '{such as, like}.', gunluk: [['I love old films, like black and white ones.', 'Eski filmleri severim, siyah beyazları mesela.']], kariyer: [['We sell tools such as drills and saws.', 'Matkap ve testere gibi aletler satıyoruz.']] }
+        { ad: 'Başka işe kullanmak', ac: 'Fincan artık benzetme değil, gerçekten saksı görevi görüyor; bu yüzden {like} değil {as}.', gunluk: [['She uses a cup as a plant pot.', 'Bir fincanı saksı olarak kullanıyor.']], kariyer: [['We use this room as a store.', 'Bu odayı depo olarak kullanıyoruz.']] },
+        { ad: '-dığı gibi', ac: 'Arkasından bütün bir cümle gelir: “gördüğün gibi, dediğim gibi”.', gunluk: [['As you can see, I can’t cook.', 'Gördüğün gibi yemek yapamıyorum.']], kariyer: [['As I said in my email, we’re closed on Friday.', 'E-postamda söylediğim gibi cuma kapalıyız.']] },
+        { ad: 'Örnek vermek', ac: '“Örneğin” demek. {like} konuşmada, {such as} yazıda daha sık.', gunluk: [['I love old films, like black and white ones.', 'Eski filmleri severim, siyah beyazları mesela.']], kariyer: [['We sell tools such as drills and saws.', 'Matkap ve testere gibi aletler satıyoruz.']] }
       ],
       yazim: [
         ['like', 'İki işi var: “sevmek” (I like tea) ve “gibi” (like tea). Yanındaki kelimeye bak.'],
@@ -78,7 +78,7 @@
         neden: '{use ... as}: gerçekten o görevi görecek.', ipucu: ['Tepsi bugün tabak görevinde: “olarak”.', 'Tekil isim önünde küçük bir {a} durur.'] },
       { id: 'n5', tur: 'sec', durum: 'Hoparlörden yeni bir şarkı. Sam yüzünü buruşturdu.', cumle: 'This sounds ___ a cat in a washing machine.',
         secenek: ['like', ['as', '{sound} + isim için {like}: “gibi ses çıkarıyor”.'], ['such as', '{such as} örnek verir. Benzetme: {like}.']],
-        tr: 'Bu çamaşır makinesindeki kedi gibi ses çıkarıyor.', neden: '{look, sound, smell, taste, feel} + {like} + isim.', ipucu: ['Şarkı gerçekten bir kedi mi?', 'Duyu fiillerinin yanında gelen “gibi”.'] },
+        tr: 'Bu çamaşır makinesindeki kedi gibi ses çıkarıyor.', neden: 'Şarkı kedi değil, yalnızca öyle duyuluyor. Benzetmede isimden önce {as} değil {like} gelir.', ipucu: ['Şarkı gerçekten bir kedi mi?', 'Duyu fiillerinin yanında gelen “gibi”.'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'as', fiil: 'as / usual', durum: 'Ali yine en son geldi. Kimse şaşırmadı.', cumle: 'He’s late, ___.', cevap: ['as usual', 'as always'],
         tani: { 'like usual': 'Çok gündelik kalır. Yerleşik kalıp {as usual}.', 'as usually': '{usual} burada sıfat hâliyle kalır: {as usual}.', 'as the usual': 'Kalıpta {the} yok: {as usual}.', usually: '“Her zamanki gibi”: {as usual}.' },
         tr: 'Geç kaldı, her zamanki gibi.', neden: '{as usual}: donmuş bir parça, virgülden sonra.', ipucu: ['“Her zamanki gibi”: iki kelime.', 'İkincisi {-ly} almıyor.'] },

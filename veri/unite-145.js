@@ -79,15 +79,15 @@
         neden: '{call back}: arayana dönmek. Şimdiden sonra {in}.', ipucu: ['O aradı, sen karşılık vereceksin: dönen ok.', 'Şimdiden sayıyorsan hangi edat?'] },
       { id: 'n5', tur: 'sec', durum: 'Üç hafta süren gezi bitti. Kedi sana sırtını dönmüş oturuyor.', cumle: 'When did you get ___ from your trip?',
         secenek: ['back', ['away', '{get away} kaçıp gitmek. Dönmek: {get back}.'], ['up', '{get up} kalkmak. Dönmek: {get back}.']],
-        tr: 'Geziden ne zaman döndün?', neden: '{get back (from)}: yolculuktan dönmek.', ipucu: ['Bavul evde, ok eve bakıyor.', 'Kedi beklemekten bıkmış.'] },
+        tr: 'Geziden ne zaman döndün?', neden: 'Gezi bitti ve yola çıktığın yere vardın. Dönüp varmayı {get back} söyler, geldiğin yeri {from}.', ipucu: ['Bavul evde, ok eve bakıyor.', 'Kedi beklemekten bıkmış.'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'pay', fiil: 'pay / you / back', durum: 'Sam ay başında elli lira istemişti. Bugün ayın otuzu, cebini yokluyor.', cumle: 'Here’s your fifty lira. I said I’d ___!', cevap: ['pay you back'],
         tani: { 'pay back you': '{you} fiilin hemen arkasında: {pay you back}.', 'pay you': 'Borç geri dönüyor: {pay you back}.', 'pay you away': 'Borç sahibine döner: {pay you back}.', 'paid you back': '{I’d} = {I would} + yalın fiil: {pay you back}.' },
-        tr: 'İşte elli liran. Geri ödeyeceğimi söylemiştim!', neden: '{pay somebody back}: borcu geri ödemek.', ipucu: ['Para çıktığı cebe dönüyor.', 'Kişi ortada, dönen ok sonda.'] },
+        tr: 'İşte elli liran. Geri ödeyeceğimi söylemiştim!', neden: 'Para sende duruyordu, şimdi sahibine geri gidiyor. Kişi araya girer: {pay you back}.', ipucu: ['Para çıktığı cebe dönüyor.', 'Kişi ortada, dönen ok sonda.'] },
       { id: 'n7', tur: 'sec', durum: 'Oda karmakarışık. Misafir beş dakikaya kapıda, dolap ise bomboş.', cumle: 'Quick! Put everything ___!',
         secenek: ['away', ['up', '{put up} asmak, dikmek. Dolaba kaldırmak: {put away}.'], ['on', '{put on} giymek. Dolaba kaldırmak: {put away}.']],
         tr: 'Çabuk! Her şeyi kaldır!', neden: '{put away}: ortadan kaldırıp dolaba, çekmeceye koymak.', ipucu: ['Eşyalar gözden uzaklaşacak.', 'Her şey dolapta gözden kaybolacak: uzaklaşan ok.'] },
       { id: 'n8', tur: 'diz', durum: 'Köpek kapı aralığından sıvıştı. Mina terlikle sokakta.', tr: 'Köpeğimiz yine banyodan kaçtı.', parca: ['Our dog’s', 'run away', 'from', 'his bath again.'], sahte: ['of', 'ran away'],
-        neden: '{run away from}: -den kaçmak. {has} + üçüncü biçim {run}.', ipucu: ['{away} hangi edatı sever?', '{’s} = {has}: üçüncü biçim gerekir.'] }
+        neden: 'Köpek banyodan uzaklaştı. {away} uzaklaşmayı, {from} kaçılan şeyi söyler; {run}, üçüncü biçimde de aynı kalır.', ipucu: ['{away} hangi edatı sever?', '{’s} = {has}: üçüncü biçim gerekir.'] }
     ],
 
     orta: [
@@ -109,7 +109,7 @@
         tani: { 'keep away': 'Neyden? {keep away from it}.', 'keep away of': '{out} {of} ister, {away} {from} ister.', 'keep off': '{keep off} üstüne basmamak. Yaklaşmamak: {keep away from}.', 'keep from': 'Yaklaşmamak: {keep away from}.' },
         tr: 'Söyleyemem. Uzak dur yeter!', neden: '{keep away from}: yaklaşmamak, uzak durmak.', ipucu: ['{run} kaçarken hangi edatı alıyordu?'] },
       { id: 'o7', tur: 'diz', durum: 'Havaalanı. Pasaport tamam, gözler dolu, anne son kez sarıldı.', tr: 'Çabuk geri gel, seni özleyeceğiz!', parca: ['Come', 'back', 'soon,', 'we’ll miss you!'], sahte: ['away', 'lose'],
-        neden: '{come back}: bana doğru dönmek.', ipucu: ['Ok anneye doğru bakıyor. {lose} “kaybetmek” demek.'] }
+        neden: 'Anne kalıyor, sen gidiyorsun; istediği şey onun yanına dönmen. Konuşana doğru dönüş {come back}.', ipucu: ['Ok anneye doğru bakıyor. {lose} “kaybetmek” demek.'] }
     ],
 
     zor: [

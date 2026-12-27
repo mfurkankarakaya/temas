@@ -67,7 +67,7 @@
         neden: 'Hayal: ana yarıda {would}, {if} yarısında past.', ipucu: ['Hayalet bekliyor musun?', '{if you saw}: ana yarı hangi yardımcıyı ister?'] },
       { id: 'n4', tur: 'yaz', zaman: 'kalip', kok: 'win', durum: 'Bilet bile almadın, yalnızca hayal kuruyorsun.', cumle: 'If I ___ a million euros, I’d travel for a year.', cevap: ['won'],
         tani: { win: 'Ana yarıda {I’d} var: hayal. {if} yarısı da bir adım geri gider: {won}.', 'would win': '{would} yalnızca ana yarıda durur. {if} yarısında past simple: {won}.', 'had won': 'Bu geçmişte olmamış bir şey için (Ünite 40). Şimdiki hayal: {won}.' },
-        tr: 'Bir milyon avro kazansam bir yıl gezerdim.', neden: 'Hayal: {if} + past simple. {win} → {won}.', ipucu: ['{I’d travel}: hangi dünyadasın?', '{win} fiilinin ikinci biçimi.'] },
+        tr: 'Bir milyon avro kazansam bir yıl gezerdim.', neden: 'Bilet yok, yani bu bir hayal. {if} yarısı geçmiş biçim alır ama dünden söz etmez: {won}.', ipucu: ['{I’d travel}: hangi dünyadasın?', '{win} fiilinin ikinci biçimi.'] },
       { id: 'n5', tur: 'sec', durum: 'Uçak biletini aldınız. Yine de treni düşünüyorsun.', cumle: 'We’re flying. If we went by train, it ___ two days.',
         secenek: ['would take', ['will take', '{went} hayal dünyasını açtı. Ana yarı da {would} ister.'], ['would took', '{would} yanında fiil yalın kalır.']],
         tr: 'Uçakla gidiyoruz. Trenle gitsek iki gün sürerdi.', neden: 'Seçilmemiş yol: {if we went ... would take}.', ipucu: ['Trenle gidecek misiniz?', 'İki yarı aynı dünyada olmalı.'] },
@@ -84,7 +84,7 @@
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'kalip', kok: 'do', fiil: 'you / would / do', durum: 'Sam’le hayal oyunu oynuyorsunuz.', diyalog: [['Sen', 'What ___ if you met your favourite singer?'], ['Sam', 'I’d probably forget my own name!']], cevap: ['would you do'],
         tani: { 'will you do': '{if you met}: hayal. Ana yarı {would} ister.', 'do you do': 'Bu genel düzeni sorar. Hayal: {would you do}.' },
-        tr: 'En sevdiğin şarkıcıyla tanışsan ne yapardın?', neden: '{if you met} + {What would you do}.', ipucu: ['Sam {I’d} ile cevap veriyor.'] },
+        tr: 'En sevdiğin şarkıcıyla tanışsan ne yapardın?', neden: 'Karşılaşma bir hayal: {if you met}. İki yarı aynı dünyada kalır, ana yarı da {would} ister.', ipucu: ['Sam {I’d} ile cevap veriyor.'] },
       { id: 'o2', tur: 'yaz', zaman: 'kalip', kok: 'see', durum: 'Nora markete gidiyor. Orada Kerem’le karşılaşması çok olası.', diyalog: [['Nora', 'I’m going to the shop.'], ['Sen', 'If you ___ Kerem there, will you give him his keys?']], cevap: ['see'],
         tani: { saw: 'Ana yarıda {will} var: gerçekten olabilir. Present gelir: {see}.', 'will see': '{if} yarısında {will} kullanılmaz: {see}.' },
         tr: 'Orada Kerem’i görürsen anahtarlarını verir misin?', neden: 'Gerçek olasılık: {if you see ... will you}.', ipucu: ['Ana yarıdaki yardımcı {will}. Buna uyan biçim?'] },
@@ -98,7 +98,7 @@
         tr: 'Biliyorum. İki tane alsak çok daha hızlı çalışırdık. Ama para yok.', neden: 'Gerçekleşmeyecek koşul: {if we bought ... we’d work}.', ipucu: ['{But there’s no money} neyi söylüyor?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'help', fiil: 'could / help', durum: 'Ece dil bilmediği için üzgün. Sen onu yüreklendiriyorsun.', diyalog: [['Ece', 'I don’t speak any other languages.'], ['Sen', 'If you learned some Arabic, you ___ at the hospital.']], cevap: ['could help', 'would help', 'might help'],
         tani: { 'can help': '{learned} hayal dünyasını açtı. {can} de bir adım geri gider: {could help}.', 'will be able to help': '{learned} ile hizalanmalı: {could help}.' },
-        tr: 'Biraz Arapça öğrensen hastanede yardım edebilirdin.', neden: '{if you learned} + {could}: “-ebilirdin”.', ipucu: ['“Yardım edebilirdin”: {can}’in uzak biçimi.'] },
+        tr: 'Biraz Arapça öğrensen hastanede yardım edebilirdin.', neden: 'Ece şu an Arapça bilmiyor, sen hayalini kuruyorsun. {learned} hayali açar, “-ebilirdin” anlamını {could} verir.', ipucu: ['“Yardım edebilirdin”: {can}’in uzak biçimi.'] },
       { id: 'o7', tur: 'diz', durum: 'Komşunun köpeği her gece havlıyor. Dertleşiyorsunuz.', tr: 'Onlara söylesek köpeği içeri alırlardı.', parca: ['If', 'we told them,', 'they’d', 'keep', 'the dog', 'inside.'], sahte: ['they’ll'],
         neden: '{told} hayal dünyası, ana yarı {would}: {they’d keep}.', ipucu: ['{told} past: karşısındaki yardımcı hangisi?'] }
     ],

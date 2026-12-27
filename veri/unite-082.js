@@ -44,7 +44,7 @@
       kullanim: [
         { ad: 'Kendine olan', ac: 'Kesmek, incitmek, yakmak, suçlamak.', gunluk: [['Mind the oven! You’ll burn yourself.', 'Fırına dikkat! Bir yerini yakacaksın.']], kariyer: [['Don’t blame yourself. It happens.', 'Kendini suçlama. Olur böyle şeyler.']] },
         { ad: 'Kalıplar', ac: 'Buyurmak, eğlenmek, uslu durmak.', gunluk: [['Help yourself to some cake.', 'Pastadan al, çekinme.'], ['Enjoy yourselves, kids!', 'İyi eğlenceler çocuklar!']], kariyer: [['Please make yourself at home.', 'Lütfen kendi evinizdeymiş gibi rahat olun.']] },
-        { ad: 'Kendim yaptım', ac: 'Başkası değil, bizzat.', gunluk: [['Did you cut your hair yourself?', 'Saçını kendin mi kestin?']], kariyer: [['The boss answered the phone herself.', 'Telefonu patronun kendisi açtı.']] },
+        { ad: 'Kendim yaptım', ac: 'İşi başkasına bırakmadın, bizzat yaptın. Çıkarsan cümle yine kurulur, yalnızca vurgu gider.', gunluk: [['Did you cut your hair yourself?', 'Saçını kendin mi kestin?']], kariyer: [['The boss answered the phone herself.', 'Telefonu patronun kendisi açtı.']] },
         { ad: 'Birbirine', ac: 'İki yönlü iş: {each other}.', gunluk: [['We send each other silly videos.', 'Birbirimize saçma videolar yollarız.']], kariyer: [['The two teams don’t talk to each other.', 'İki ekip birbiriyle konuşmuyor.']] },
         { ad: 'Yalın kalanlar', ac: 'Türkçede “kendini” var, İngilizcede yok.', gunluk: [['How do you feel?', 'Kendini nasıl hissediyorsun?']], kariyer: [['I can’t concentrate after lunch.', 'Öğle yemeğinden sonra kendimi veremiyorum.']] }
       ],
@@ -89,7 +89,7 @@
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'kalip', kok: 'hurt', fiil: 'hurt / ?', durum: 'Merdivenden bir gürültü, sonra sessizlik. Deniz basamakta oturuyor.', diyalog: [['Sen', 'Did you ___?'], ['Deniz', 'No, I’m fine. The stairs aren’t.']], cevap: ['hurt yourself'],
         tani: { 'hurt you': 'İnciten de incinen de o: {hurt yourself}.', hurt: 'Neresini? Kendini: {hurt yourself}.', 'hurted yourself': '{hurt} hiç değişmez, üstelik {Did} var: {hurt yourself}.', 'hurt yourselves': 'Tek kişi: {hurt yourself}.' },
-        tr: 'Bir yerini incittin mi?', neden: '{hurt yourself}: kendini incitmek.', ipucu: ['{Did you} + yalın fiil + tek kişilik {-self}.'] },
+        tr: 'Bir yerini incittin mi?', neden: 'Düşen de canı yanan da aynı kişi. İş sahibine dönünce {yourself} gerekir.', ipucu: ['{Did you} + yalın fiil + tek kişilik {-self}.'] },
       { id: 'o2', tur: 'sec', secenekTr: true, durum: 'İki öğrenci grubu müdüre olanı anlatıyor.', diyalog: [['Sam', 'They blamed themselves.'], ['Mina', 'They blamed each other.']],
         secenek: ['Sam’e göre herkes suçu üstlenmiş, Mina’ya göre birbirlerine atmışlar.', ['Mina’ya göre herkes suçu üstlenmiş, Sam’e göre birbirlerine atmışlar.', '{themselves}: kendilerini suçladılar. Bunu söyleyen Sam.'], ['İkisine göre de suçlu başka bir grup.', 'İki cümlede de suçlanan yine kendi içlerinden biri.']],
         tr: 'Sam: Kendilerini suçladılar. Mina: Birbirlerini suçladılar.', neden: '{themselves} herkesin kendisi, {each other} karşılıklı.', ipucu: ['Oklar çiz: kendine mi dönüyor, karşıya mı gidiyor?'] },

@@ -46,7 +46,7 @@
         ['Suçu yüklemek', 'blame me for it / blame it on me', 'blame + for / on']
       ],
       kullanim: [
-        { ad: 'Ödemek ve teşekkür', ac: 'Neyin karşılığı? {for}.', gunluk: [['Who paid for the tickets?', 'Biletleri kim ödedi?']], kariyer: [['Thank you for your help today.', 'Bugünkü yardımınız için teşekkürler.']] },
+        { ad: 'Ödemek ve teşekkür', ac: 'Para da teşekkür de bir şeyin karşılığıdır; o karşılığı {for} gösterir.', gunluk: [['Who paid for the tickets?', 'Biletleri kim ödedi?']], kariyer: [['Thank you for your help today.', 'Bugünkü yardımınız için teşekkürler.']] },
         { ad: 'Bağlı olmak', ac: '{depend on}: karar neye yaslanıyor?', gunluk: [['It depends on my mum.', 'Anneme bağlı.']], kariyer: [['The price depends on the size.', 'Fiyat boyuta bağlı.']] },
         { ad: 'Güvenmek', ac: 'Sırtını yaslamak: {rely on}.', gunluk: [['You can always rely on Kerem.', 'Kerem’e her zaman güvenebilirsin.']], kariyer: [['We rely on small shops.', 'Küçük dükkânlara güveniyoruz.']] },
         { ad: 'Suçlamak', ac: '{accuse of}, {blame for}, {blame on}.', gunluk: [['Don’t blame it on the dog!', 'Suçu köpeğe atma!']], kariyer: [['They accused him of stealing the plan.', 'Onu planı çalmakla suçladılar.']] },
@@ -67,22 +67,22 @@
 
     normal: [
       { id: 'n1', tur: 'sec', secenekTr: true, durum: 'Üç arkadaş hesap için kavga ediyor. Nora kartını uzattı. Ne dedi?', dinle: 'Stop it! I’ll pay for the coffee.',
-        secenek: ['Kahvelerin parasını o verecek.', ['Kahveyle ödeme yapacak.', 'Kahve para yerine geçmiyor! {pay for}: karşılığını ödemek.'], ['Kahve için başkasının ödemesini istiyor.', '{I’ll}: kendisi ödeyecek.']],
+        secenek: ['Kahvelerin parasını o verecek.', ['Kahveyle ödeme yapacak.', 'Kahve para yerine geçmiyor! {pay for}: karşılığını ödemek.'], ['Kahve için başkasının ödemesini istiyor.', '{I’ll} “ben” diyor. Ödemeyi başkasından istemiyor, kendisi üstleniyor.']],
         tr: 'Kesin şunu! Kahveleri ben ödüyorum.', neden: '{pay for} + alınan şey. {pay the bill}: hesabı ödemek.', ipucu: ['Kartı kim uzattı?', '{for} neyin karşılığı olduğunu söyler.'] },
       { id: 'n2', tur: 'sec', durum: 'Yarın plaj var mı? Ali pencereyi açtı, elini dışarı uzattı.', cumle: 'It depends ___ the weather. Ask me in the morning.',
         secenek: ['on', ['to', '“Havaya bağlı”daki “-ya” {to} değil. Karar yaslanır: {depend on}.'], ['from', 'Karar havaya yaslanıyor: {depend on}.']],
         tr: 'Havaya bağlı. Sabah sor.', neden: '{depend on} ve {rely on}: bir şeye dayanmak.', ipucu: ['Bir direğe yaslanır gibi.', '{live, rely} fiilleri de bu edatı alır.'] },
       { id: 'n3', tur: 'yaz', zaman: 'kalip', kok: 'congratulate', fiil: 'congratulated / him', durum: 'Öğretmenler odasında alkış var. Kerem’in elinde çerçeveli bir diploma.', cumle: 'Everybody ___ his degree.', cevap: ['congratulated him on'],
         tani: { 'congratulated him for': 'Duyulur, ama tebriğin yerleşik edatı {on}.', 'congratulated on him': 'Önce kişi, sonra edat: {congratulated him on}.', 'congratulated him': 'Neyi? {congratulated him on his degree}.', 'congratulated to him on': 'Kişi edatsız: {congratulated him on}.' },
-        tr: 'Herkes diplomasını kutladı.', neden: '{congratulate somebody on something}: önce kişi, sonra {on}.', ipucu: ['{Congratulations on ...} hangi edatı alıyordu?', 'Kişi fiilin hemen arkasında, köprüsüz.'] },
+        tr: 'Herkes diplomasını kutladı.', neden: 'Kutlanan kişi önce gelir, neyin kutlandığı sonra. O sebep {for} değil {on} alır.', ipucu: ['{Congratulations on ...} hangi edatı alıyordu?', 'Kişi fiilin hemen arkasında, köprüsüz.'] },
       { id: 'n4', tur: 'diz', durum: 'Şemsiye reklamı. Kadın fırtınada bile gülümsüyor.', tr: 'Bu şemsiye seni her şeyden korur.', parca: ['This umbrella', 'protects you', 'from', 'everything.'], sahte: ['of', 'against of'],
-        neden: 'Uzak tutmak: {protect somebody from}.', ipucu: ['Yağmuru senden uzak tutuyor.', 'Türkçedeki “-den” bu sefer dost.'] },
+        neden: 'Şemsiye seni yağmurdan uzak tutuyor. Uzak tutulan şey {from} ile söylenir.', ipucu: ['Yağmuru senden uzak tutuyor.', 'Türkçedeki “-den” bu sefer dost.'] },
       { id: 'n5', tur: 'sec', durum: 'Bisküvi kutusu boş. Mina ellerini beline koydu, herkes köpeğe bakıyor.', cumle: 'Are you accusing me ___ eating them?',
         secenek: ['of', ['with', '“Yemekle suçlamak”taki “-le” {with} değil: {accuse of}.'], ['for', '{blame me for} olurdu. {accuse} ise {of} ister.']],
         tr: 'Beni onları yemekle mi suçluyorsun?', neden: '{accuse somebody of} + {-ing}. {blame} farklı edat alır: {for}.', ipucu: ['Suçun adı bu edatla gelir.', '{suspect} ile aynı aileden.'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'apologise', fiil: 'apologise / the noise', durum: 'Gece üçte üst kattan trompet sesi geldi. Sabah kapıda kurabiyeyle Sam.', cumle: 'I’d like to ___ the noise last night.', cevap: ['apologise for', 'apologize for'],
         tani: { 'apologise from': 'Nedenin edatı {for}: {apologise for the noise}.', 'apologise to': '{to} kişiye: {apologise to you}. Neden: {for}.', 'apologise about': 'Duyulur. Yerleşik kalıp {apologise for}.', 'apologise': 'Ne için? {apologise for the noise}.' },
-        tr: 'Dün geceki gürültü için özür dilemek istiyorum.', neden: '{apologise to somebody for something}: kişiye {to}, nedene {for}.', ipucu: ['Gürültü kişi mi, neden mi?', '{thank, pay} ile aynı edat.'] },
+        tr: 'Dün geceki gürültü için özür dilemek istiyorum.', neden: 'Gürültü özrün nedeni. Neden {for} ile, özür dilenen kişi {to} ile gelir.', ipucu: ['Gürültü kişi mi, neden mi?', '{thank, pay} ile aynı edat.'] },
       { id: 'n7', tur: 'sec', durum: 'Doktor uzun listeye bakıyor. Dede gülümseyip bastonunu gösteriyor.', cumle: 'He’s suffered ___ a bad back for years.',
         secenek: ['from', ['of', '{die of}, ama {suffer from}.'], ['by', 'Acının kaynağı {from}: {suffer from}.']],
         tr: 'Yıllardır bel ağrısı çekiyor.', neden: '{suffer from} + hastalık ya da sorun: kaynağı {from}.', ipucu: ['Acı nereden geliyor?', 'Türkçedeki “-den” burada işe yarıyor.'] },
@@ -93,7 +93,7 @@
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'kalip', kok: 'blame', fiil: 'blame / it / him', durum: 'Ofiste internet gitti. Bütün gözler stajyere döndü.', diyalog: [['Patron', 'Who did this?'], ['Ece', 'Don’t ___ him! It was the cat.']], cevap: ['blame it on'],
         tani: { 'blame it for': '{blame him for it} ya da {blame it on him}. Burada {it} önde: {on}.', 'blame on': 'Neyi? {blame it on him}.', 'blame it to': 'Suçu yüklemek: {blame it on}.', 'blame it at': 'Suçu yüklemek: {blame it on}.' },
-        tr: 'Suçu ona atma! Kedi yaptı.', neden: 'İki yol: {blame it on him} = {blame him for it}.', ipucu: ['Suç ({it}) birinin üstüne konuyor.'] },
+        tr: 'Suçu ona atma! Kedi yaptı.', neden: '{blame} iki sırayla kurulur ama edatı değişir. Suç başa gelirse {on him}, kişi başa gelirse {for it}.', ipucu: ['Suç ({it}) birinin üstüne konuyor.'] },
       { id: 'o2', tur: 'sec', secenekTr: true, durum: 'Düğün salonunda iki kuzen damadın dayısını konuşuyor.', diyalog: [['Kerem', 'He paid for the band.'], ['Deniz', 'He paid the band.']],
         secenek: ['Kerem masrafı onun karşıladığını, Deniz parayı müzisyenlere verdiğini söylüyor.', ['Deniz masrafı onun karşıladığını, Kerem parayı müzisyenlere verdiğini söylüyor.', '{pay for}: bir şeyin karşılığını ödemek. Bunu söyleyen Kerem.'], ['İkisi de grubun parasını alamadığını söylüyor.', '{paid} iki cümlede de var: ödeme yapılmış.']],
         tr: 'Kerem: Grubun masrafını o karşıladı. Deniz: Gruba parayı o verdi.', neden: '{pay for} + satın alınan şey. {pay} + kişi, hesap, fatura.', ipucu: ['Hangisinde zarfı alan kişiyi görüyorsun?'] },
@@ -104,12 +104,12 @@
         olcut: ['{accuse of} ya da {blame for / on}.', '{apologise for} ya da {thank for} ya da {pay for}.', '{depend on} ya da {rely on}.'], ornek: 'He accused me of stealing his garden statue. He blamed me for the broken fence, too. I didn’t do it! But I apologised for my loud music. I even paid for a new statue. It has a hat that protects it from the rain. Will he forgive me for everything? It depends on his wife. She thanked me for the statue and took the old one out of the shed.' },
       { id: 'o5', tur: 'sec', durum: 'Eczanede bir kadın bebeğine şapka deniyor. Eczacı raftan krem aldı.', diyalog: [['Kadın', 'Is this cream good?'], ['Eczacı', 'Yes, it’ll protect him ___ the sun.']],
         secenek: ['from', ['of', 'Uzak tutmak: {protect from}.'], ['for', '{for} yarar söyler. Uzak tutmak: {protect from}.']],
-        tr: 'Evet, onu güneşten korur.', neden: '{protect somebody from}, {save somebody from}: uzak tutmak.', ipucu: ['Güneş uzakta kalacak.'] },
+        tr: 'Evet, onu güneşten korur.', neden: 'Krem güneşi bebekten uzak tutuyor. Korunulan şey {from} alır: {protect from, save from}.', ipucu: ['Güneş uzakta kalacak.'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'thank', fiil: 'thank / you', durum: 'Doğum günü masası dağıldı. Ali hediye kazağın içinde kayboldu.', diyalog: [['Nine', 'Does it fit?'], ['Ali', 'It’s ... big! ___ it, Grandma.']], cevap: ['Thank you for'],
         tani: { 'thank you': 'Ne için? {Thank you for it}.', 'thank you about': 'Teşekkürün nedeni {for}: {Thank you for it}.', 'thanks for': 'Doğru ve doğal. Verilen kelimelerle: {Thank you for}.', 'thank for': 'Kime? {Thank you for it}.' },
-        tr: 'Biraz ... büyük! Teşekkür ederim nineciğim.', neden: '{thank somebody for something}: kişi, sonra {for}.', ipucu: ['Kişi araya girer: {thank} + kişi + edat.'] },
+        tr: 'Biraz ... büyük! Teşekkür ederim nineciğim.', neden: 'Kazak, teşekkürün karşılığı. Önce kime teşekkür ettiğin, sonra {for} ile neden ettiğin gelir.', ipucu: ['Kişi araya girer: {thank} + kişi + edat.'] },
       { id: 'o7', tur: 'diz', durum: 'Müfettiş not defterini açtı. Bahçıvan makası arkasına sakladı.', tr: 'Onun aşçıyı zehirlediğinden şüpheleniyoruz.', parca: ['We suspect him', 'of', 'poisoning', 'the cook.'], sahte: ['from', 'poison'],
-        neden: '{suspect somebody of} + {-ing}. {accuse} ile aynı kalıp.', ipucu: ['“-den şüphelenmek”: ama {from} değil. Edattan sonra {-ing}.'] }
+        neden: 'Suçtan şüpheleniyor ama kanıtı yok. {suspect} suçu {of} ile alır, arkasındaki iş {-ing} olur.', ipucu: ['“-den şüphelenmek”: ama {from} değil. Edattan sonra {-ing}.'] }
     ],
 
     zor: [

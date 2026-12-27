@@ -40,10 +40,10 @@
         ['for ve to', 'It’s too far for me to walk.', '... + for + kişi + to + fiil']
       ],
       kullanim: [
-        { ad: 'Şikâyet', ac: 'Fazlası sorun: {too}.', gunluk: [['The music’s too loud. I can’t think!', 'Müzik fazla yüksek. Düşünemiyorum!']], kariyer: [['There’s too much noise in the office.', 'Ofiste fazla gürültü var.']] },
-        { ad: 'Yetiyor mu?', ac: 'Alışveriş, yemek, para.', gunluk: [['Have we got enough bread?', 'Yeterince ekmeğimiz var mı?']], kariyer: [['We haven’t got enough people today.', 'Bugün yeterince elemanımız yok.']] },
+        { ad: 'Şikâyet', ac: 'Yalnızca “çok” değil, gereğinden fazla; bir şeye engel oluyor.', gunluk: [['The music’s too loud. I can’t think!', 'Müzik fazla yüksek. Düşünemiyorum!']], kariyer: [['There’s too much noise in the office.', 'Ofiste fazla gürültü var.']] },
+        { ad: 'Yetiyor mu?', ac: 'Eldeki miktar gerekene ulaşıyor mu? {enough} ismin önüne gelir.', gunluk: [['Have we got enough bread?', 'Yeterince ekmeğimiz var mı?']], kariyer: [['We haven’t got enough people today.', 'Bugün yeterince elemanımız yok.']] },
         { ad: 'Yapamayacak kadar', ac: '{too ... to}: Türkçedeki “-emeyecek kadar”.', gunluk: [['I’m too full to move.', 'Kıpırdayamayacak kadar tokum.']], kariyer: [['It’s too late to change the date.', 'Tarihi değiştirmek için çok geç.'], ['This is too important to forget.', 'Bu, unutulmayacak kadar önemli.']] },
-        { ad: 'Yapacak kadar', ac: '{enough to}.', gunluk: [['He’s old enough to know better.', 'Bunu bilecek yaşta.']], kariyer: [['I know enough to start.', 'Başlayacak kadar bilgim var.']] },
+        { ad: 'Yapacak kadar', ac: '“Yapacak kadar” derken {enough}, sıfattan sonra gelir ve arkasına {to} alır.', gunluk: [['He’s old enough to know better.', 'Bunu bilecek yaşta.']], kariyer: [['I know enough to start.', 'Başlayacak kadar bilgim var.']] },
         { ad: 'Kısa cevaplar', ac: 'İsim söylemeden de olur.', gunluk: [['That’s enough, thanks!', 'Bu kadar yeter, sağ ol!']], kariyer: [['Three weeks isn’t enough.', 'Üç hafta yetmez.']] }
       ],
       yazim: [
@@ -81,7 +81,7 @@
         secenek: ['so', ['too', '{too} “fazla, bu bir sorun” der! İltifatta {so}.'], ['too much', '{too much} isimle gelir, üstelik şikâyet. İltifatta {so}.']],
         tr: 'Vay! O kadar güzel görünüyorsun ki!', neden: 'İltifat: {so} ya da {very}. {too} hep bir sorunu haber verir.', ipucu: ['Güzelliği bir sorun mu?', 'Şikâyet mi, iltifat mı?'] },
       { id: 'n8', tur: 'diz', durum: 'Kuzenin dokuz yaşında, elinde babasının araba anahtarı.', tr: 'Araba kullanacak yaşta değilsin.', parca: ['You’re not', 'old', 'enough', 'to drive.'], sahte: ['too', 'for drive.'],
-        neden: 'Sıfat + {enough} + {to} + fiil: “-ecek kadar”.', ipucu: ['“Yeterince büyük”: sırası ters.', 'Fiili {to} bağlar.'] }
+        neden: 'Yaşı araba kullanmaya yetmiyor. {enough} sıfatın önüne değil arkasına gelir, yetmeyen iş {to} ile söylenir.', ipucu: ['“Yeterince büyük”: sırası ters.', 'Fiili {to} bağlar.'] }
     ],
 
     orta: [
@@ -103,7 +103,7 @@
         tani: { 'too much people': '{people} sayılır: {too many people}.', 'too people': '{too} yalnızca sıfatla. İsimle {too many}.', 'too many person': 'Çoğulu {people}.', 'too many peoples': '{people} zaten çoğul: {too many people}.', 'so many people': 'Olur. Kaçmak istiyorsun: {too many people}.' },
         tr: 'Hayır, fazla kalabalık. Başka plaj bulalım.', neden: '{too many} + çoğul isim: fazlası seni kaçırıyor. {so many} yalnızca şaşırırdı.', ipucu: ['İnsan sayılır mı? Fazlası sorun oluyor.'] },
       { id: 'o7', tur: 'diz', durum: 'Dede valize bakıyor, valiz dedeye.', tr: 'Bu, benim taşıyamayacağım kadar ağır.', parca: ['This is', 'too heavy', 'for me', 'to carry.'], sahte: ['to me', 'enough heavy'],
-        neden: '{too} + sıfat + {for} + kişi + {to} + fiil. Sonda {it} yok.', ipucu: ['Kişiyi {for}, fiili {to} bağlar.'] }
+        neden: 'Ağır olan valiz, taşıyacak olan dede. Kişi {for} ile girer; valiz zaten başta olduğu için sona {it} gelmez.', ipucu: ['Kişiyi {for}, fiili {to} bağlar.'] }
     ],
 
     zor: [

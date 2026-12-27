@@ -79,7 +79,7 @@
 
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'gecmis', kok: 'move', fiil: 'you / move', durum: 'Yeni komşun Nora’yla konuşuyorsun. Cevabı bir tarih.', diyalog: [['Sen', 'When ___ here?'], ['Nora', 'In March.']], cevap: ['did you move'],
-        tr: 'Buraya ne zaman taşındın?', neden: '{In March} bir an. {When} past simple ister: {did you move}.', ipucu: ['Nora’nın cevabı bir süre mi, bir an mı?'] },
+        tr: 'Buraya ne zaman taşındın?', neden: 'Cevap mart ayı, yani takvimde kapanmış bir an. {When} böyle bir anı {did} ile sorar.', ipucu: ['Nora’nın cevabı bir süre mi, bir an mı?'] },
       { id: 'o2', tur: 'yaz', zaman: 'perfect', kok: 'live', fiil: 'you / have / live', durum: 'Aynı sohbet, bu kez cevap farklı.', diyalog: [['Sen', 'How long ___ here?'], ['Nora', 'Since March.']], cevap: ['have you lived', 'have you been living'],
         tr: 'Ne zamandır burada yaşıyorsun?', neden: '{Since March} başlangıç: {How long have you lived} ya da {have you been living}.', ipucu: ['{Since} ile verilen cevap hangi sorudan gelir?'] },
       { id: 'o3', tur: 'sec', secenekTr: true, durum: 'Kerem yorgun, cümlesinden de emin değil.', diyalog: [['Kerem', '{I’ve been working for all day} dedim.', 'tr'], ['Mina', 'Bence {for} orada fazla.', 'tr']],

@@ -46,17 +46,17 @@
       ],
       kullanim: [
         { ad: 'Kişiler', ac: 'Adını söyledin, bir şey ekliyorsun.', gunluk: [['My grandfather, who’s 90, dances better than me.', 'Dedem, ki 90 yaşında, benden iyi dans eder.']], kariyer: [['Mina, who runs the kitchen, needs help.', 'Mutfağı yöneten Mina’ya yardım lazım.']] },
-        { ad: 'Eşya ve olaylar', ac: '{which}, {that} değil.', gunluk: [['The film, which nobody liked, won a prize.', 'Kimsenin sevmediği film ödül kazandı.']], kariyer: [['Your email, which I’ve just read, made me laugh.', 'Az önce okuduğum e-postan beni güldürdü.']] },
+        { ad: 'Eşya ve olaylar', ac: 'Virgülle eklenen fazladan bilgide {which} gelir. {that} yalnızca hangisi olduğunu seçerken kullanılır.', gunluk: [['The film, which nobody liked, won a prize.', 'Kimsenin sevmediği film ödül kazandı.']], kariyer: [['Your email, which I’ve just read, made me laugh.', 'Az önce okuduğum e-postan beni güldürdü.']] },
         { ad: 'Yerler', ac: '{where} ya da {which}.', gunluk: [['We went to Van, where the cats have odd eyes.', 'Kedilerinin gözleri farklı renkte olan Van’a gittik.']], kariyer: [['The office, which is on the ninth floor, has no lift.', 'Dokuzuncu kattaki ofisin asansörü yok.']] },
         { ad: 'whose', ac: 'Araya sıkışan “-si de ...”.', gunluk: [['Kerem, whose room is next to mine, snores.', 'Odası benimkinin yanında olan Kerem horlar.']], kariyer: [['Mr Bell, whose idea it was, has left the company.', 'Fikrin sahibi Bay Bell şirketten ayrıldı.']] },
-        { ad: 'Cümlenin sonunda', ac: 'Son bir fısıltı.', gunluk: [['I sat next to Ece, who talked all night.', 'Bütün gece konuşan Ece’nin yanına oturdum.']], kariyer: [['Send it to Deniz, who’ll print it.', 'Deniz’e gönder, o yazdırır.']] }
+        { ad: 'Cümlenin sonunda', ac: 'Asıl haber bitti, sonuna bir ayrıntı ekliyorsun. Çıkarsan cümle eksilmez.', gunluk: [['I sat next to Ece, who talked all night.', 'Bütün gece konuşan Ece’nin yanına oturdum.']], kariyer: [['Send it to Deniz, who’ll print it.', 'Deniz’e gönder, o yazdırır.']] }
       ],
       yazim: [
         ['Virgül', 'Ortadaysa iki virgül, sondaysa bir virgül ve nokta.'],
         ['Duraklama', 'Virgülde ses hafifçe alçalır, sonra kaldığın yerden sürer.']
       ],
       tuzaklar: [
-        { yanlis: 'My mother, that is 60, runs marathons.', dogru: 'My mother, who is 60, runs marathons.', neden: 'Bir önceki ünitelerde {that} her kapıyı açtı. Virgüllü ek bilgide açmaz.' },
+        { yanlis: 'My mother, that is 60, runs marathons.', dogru: 'My mother, who is 60, runs marathons.', neden: 'Önceki ünitelerde {that} her kapıyı açtı. Virgüllü ek bilgide açmaz.' },
         { yanlis: 'This lamp, I made myself, is ugly.', dogru: 'This lamp, which I made myself, is ugly.', neden: '“Kendim yaptığım bu lamba”da köprü görünmez. Ek bilgide köprü düşemez.' },
         { yanlis: 'My uncle, he can’t swim, bought a boat.', dogru: 'My uncle, who can’t swim, bought a boat.', neden: 'Türkçede “dayım, yüzme bilmez, tekne aldı” olur. İngilizcede araya giren cümle köprü ister.' },
         { yanlis: 'My mother who loves dogs has got four.', dogru: 'My mother, who loves dogs, has got four.', neden: 'Virgülsüz olunca “köpek seven annem” gibi, sanki başka annen de var.' },

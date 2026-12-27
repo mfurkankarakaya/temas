@@ -43,9 +43,9 @@
         ['Bir işi nitelemek', 'It’s easy to forget.', 'it’s + sıfat + to']
       ],
       kullanim: [
-        { ad: 'Haber vermek', ac: 'Karşındaki bilmiyor.', gunluk: [['There’s a parcel for you.', 'Sana bir paket var.'], ['There’s nothing on TV.', 'Televizyonda hiçbir şey yok.']], kariyer: [['There’s a meeting at two.', 'İkide toplantı var.']] },
+        { ad: 'Haber vermek', ac: 'Karşındakinin bilmediği bir şeyin var olduğunu söylüyorsun; yeni bilgi {there} ile girer.', gunluk: [['There’s a parcel for you.', 'Sana bir paket var.'], ['There’s nothing on TV.', 'Televizyonda hiçbir şey yok.']], kariyer: [['There’s a meeting at two.', 'İkide toplantı var.']] },
         { ad: 'Sonra anlatmak', ac: 'Önce {there}, sonra {it}.', gunluk: [['There’s a park near us. It’s tiny.', 'Yakınımızda bir park var. Minicik.']], kariyer: [['There was a problem, but it wasn’t serious.', 'Bir sorun vardı ama ciddi değildi.']] },
-        { ad: 'Hava, saat, uzaklık', ac: 'Boş özne: {it}.', gunluk: [['It’s snowing!', 'Kar yağıyor!'], ['How far is it to the station?', 'İstasyona ne kadar var?']], kariyer: [['It’s Friday. Let’s finish early.', 'Bugün cuma. Erken bitirelim.']] },
+        { ad: 'Hava, saat, uzaklık', ac: 'Türkçede özne bile gerekmez: “Kar yağıyor.” İngilizcede o boş yeri {it} doldurur.', gunluk: [['It’s snowing!', 'Kar yağıyor!'], ['How far is it to the station?', 'İstasyona ne kadar var?']], kariyer: [['It’s Friday. Let’s finish early.', 'Bugün cuma. Erken bitirelim.']] },
         { ad: 'Tahmin ve olasılık', ac: '{must, might} arkasında {be}.', gunluk: [['There must be another way in.', 'İçeri girmenin başka bir yolu olmalı.']], kariyer: [['There might be a delay.', 'Bir gecikme olabilir.']] },
         { ad: 'Bir işi nitelemek', ac: '{it’s} + sıfat + {to}.', gunluk: [['It’s nice to be home.', 'Evde olmak güzel.']], kariyer: [['It’s difficult to park here.', 'Burada park etmek zor.']] }
       ],
@@ -96,7 +96,7 @@
         tr: 'Ali: Bir köpek var. Mina: O bir köpek.', neden: '{There’s} “var” der, {It’s} “o şey budur” der.', ipucu: ['Hangisi “O ses ne?” sorusuna cevap olur?'] },
       { id: 'o3', tur: 'yaz', zaman: 'kalip', kok: 'be', fiil: 'there / will', durum: 'Düğün cumartesi. Nora öğle yemeğini atlasa mı diye düşünüyor.', diyalog: [['Nora', 'Will they serve a lot of food?'], ['Sen', 'Oh yes. ___ enough for the whole town.']], cevap: ['There’ll be', 'There will be', 'There’s going to be', 'There is going to be'],
         tani: { 'it will be': 'Bir şeyin olacağı: {There’ll be}.', 'there will': 'Sonunda {be} gerekir: {There’ll be}.', 'there is': 'Düğün cumartesi: {There’ll be}.', 'will be': 'Başa {There} gelir: {There’ll be}.' },
-        tr: 'Hem de nasıl. Bütün kasabaya yetecek kadar olacak.', neden: 'Gelecekte “olacak”: {there’ll be}.', ipucu: ['“Var”ın gelecek hâli: {there} + ? + {be}.'] },
+        tr: 'Hem de nasıl. Bütün kasabaya yetecek kadar olacak.', neden: '“Olacak” derken var olan bir şeyi değil, düğünde bulunacak yemeği söylüyorsun. {there is}, gelecekte {there’ll be} olur.', ipucu: ['“Var”ın gelecek hâli: {there} + ? + {be}.'] },
       { id: 'o4', tur: 'uret', enAz: 5, durum: 'Nora yaşadığın yere taşınmak istiyor. Orada neler var, neler yok, hava nasıl, ne kadar uzak, ne kolay, ne zor?', diyalog: [['Nora', 'What’s it like there? Tell me everything!'], ['Sen', '...']],
         olcut: ['En az üç {there’s / there are / there isn’t}.', 'Tanıttığın bir şeyi {it’s} ile anlattın.', 'Hava, uzaklık ya da {it’s easy / hard to}.'], ornek: 'There’s a big market on Tuesdays, and it’s very cheap. There are three cafes, but there isn’t a cinema. It’s hot in summer and quiet in winter. It’s only ten minutes to the sea. It’s easy to make friends here, but it’s hard to keep a secret. There used to be a train, too. Now there’s only my uncle’s taxi.' },
       { id: 'o5', tur: 'sec', durum: 'Yeni ev, ilk gece. Işıkları aradınız.', diyalog: [['Kerem', 'Is there a light in here?'], ['Sen', 'Yes, but ___.']],

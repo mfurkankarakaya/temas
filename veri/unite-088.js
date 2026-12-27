@@ -51,8 +51,8 @@
       kullanim: [
         { ad: 'Genel yargı', ac: '{of} yok, {the} yok.', gunluk: [['Some dogs are afraid of cats.', 'Bazı köpekler kediden korkar.']], kariyer: [['Most customers pay by card.', 'Müşterilerin çoğu kartla öder.']] },
         { ad: 'Bir şeyin bir kısmı', ac: 'Tek bir şey de bölünür.', gunluk: [['I slept for most of the film.', 'Filmin çoğunda uyudum.'], ['Some of this milk is yours.', 'Bu sütün birazı senin.']], kariyer: [['I’ve finished half of the report.', 'Raporun yarısını bitirdim.']] },
-        { ad: 'Grubun bir kısmı', ac: 'Benimkiler, bunlar, oradakiler.', gunluk: [['Two of my cousins are twins.', 'Kuzenlerimin ikisi ikiz.']], kariyer: [['Many of our workers cycle.', 'Çalışanlarımızın birçoğu bisiklete biner.']] },
-        { ad: 'Zamirle', ac: '{all us} olmaz.', gunluk: [['Some of you know this story.', 'Bazılarınız bu hikâyeyi biliyor.']], kariyer: [['None of us knew the password.', 'Hiçbirimiz şifreyi bilmiyorduk.']] },
+        { ad: 'Grubun bir kısmı', ac: 'Belli bir gruptan bir parça ayırıyorsun. {my, the, these} varsa araya {of} girer.', gunluk: [['Two of my cousins are twins.', 'Kuzenlerimin ikisi ikiz.']], kariyer: [['Many of our workers cycle.', 'Çalışanlarımızın birçoğu bisiklete biner.']] },
+        { ad: 'Zamirle', ac: '{us, you, them} önünde {of} düşmez: {all of us} olur, {all us} olmaz.', gunluk: [['Some of you know this story.', 'Bazılarınız bu hikâyeyi biliyor.']], kariyer: [['None of us knew the password.', 'Hiçbirimiz şifreyi bilmiyorduk.']] },
         { ad: 'Tek başına', ac: 'İsim az önce geçtiyse.', gunluk: [['He made ten pancakes and ate most.', 'On krep yaptı, çoğunu yedi.']], kariyer: [['We called everyone, but some didn’t answer.', 'Herkesi aradık ama bazıları açmadı.']] }
       ],
       yazim: [
@@ -107,7 +107,7 @@
         olcut: ['En az üç {... of + my / the / them / us}.', 'En az bir genel cümle, {of} olmadan.', 'Bir {none of} ya da {half of}.'], ornek: 'Most of them are really kind. All of us arrive late on Mondays, and none of us say anything about it. Half of the team drinks tea, and the other half steals it. Some of my colleagues sing at their desks. Two of them are good! Most people hate Mondays, I know, but ours are quite funny.' },
       { id: 'o5', tur: 'sec', durum: 'Bir torba çilek aldınız, eve gelince döktünüz.', diyalog: [['Mina', 'Are they fresh?'], ['Kerem', 'Well, ___ them are. The rest are soup.']],
         secenek: ['a few of', ['a few', 'Zamirden önce {of} gerekir: {a few of them}.'], ['a few the', 'Zamirle {the} gelmez, {of} gelir: {a few of them}.']],
-        tr: 'Eh, birkaçı taze. Gerisi çorba olmuş.', neden: '{a few, many, some, most}: zamirle hep {of}.', ipucu: ['{them} bir zamir. {some of us} nasıl kuruluyordu?'] },
+        tr: 'Eh, birkaçı taze. Gerisi çorba olmuş.', neden: 'Çileklerin hepsi değil, birkaçı taze. Arkada {them} gibi bir zamir varsa araya {of} girer.', ipucu: ['{them} bir zamir. {some of us} nasıl kuruluyordu?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'all', fiil: 'all / ? / they', durum: 'Bahçede beş yavru kedi. Komşunun çocuğu gözlerini ayıramıyor.', diyalog: [['Çocuk', 'Which kitten can I have?'], ['Sen', 'You can have ___! Please!']], cevap: ['all of them', 'them all'],
         tani: { 'all them': 'Zamirden önce {of} gerekir: {all of them}.', 'all of they': '{of} arkasında {them}: {all of them}.', all: '“Hepsini”: {all of them}.', 'all of the': 'Zamir gerekiyor: {all of them}.' },
         tr: 'Hepsini alabilirsin! Lütfen!', neden: '{all of them} ya da {them all}. {all them} kurulmaz.', ipucu: ['{all} + ? + {they} kelimesinin nesne hâli.'] },

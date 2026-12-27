@@ -87,7 +87,7 @@
         secenek: ['of', ['at', '{at} yer ya da hedef söyler. Fotoğrafın içindeki kim? {of}.'], ['to', 'Fotoğrafın içinde kim olduğu {of} ile: {a photo of}.']],
         tr: 'Bu patronunun mu, kedinin mi fotoğrafı?', neden: '{a photo of, a picture of, a map of}: içinde ne var?', ipucu: ['Fotoğrafın içine bakıyorsun.', 'Çeken kişi olsaydı {by} derdik.'] },
       { id: 'n8', tur: 'diz', durum: 'İki ikiz kardeş yan yana. Öğretmen gözlerini kısıyor.', tr: 'Aralarındaki farkı göremiyorum.', parca: ['I can’t see', 'the difference', 'between', 'them.'], sahte: ['of', 'with'],
-        neden: 'İki şey varsa {between}: {the difference between}.', ipucu: ['Kaç kişi var? İki.', '“Aralarındaki” kelimesinin İngilizcesi zaten bir edat.'] }
+        neden: 'İki kişi arasında bir fark arıyorsun. İki şeyin arası {between} ister.', ipucu: ['Kaç kişi var? İki.', '“Aralarındaki” kelimesinin İngilizcesi zaten bir edat.'] }
     ],
 
     orta: [
@@ -104,12 +104,12 @@
         olcut: ['{the cause of} ya da {the reason for}.', 'Bir {increase in} ya da {damage to}.', 'Bir {solution to}.'], ornek: 'The big problem’s seagulls. There’s been an increase in seagulls since the fish market opened. Nobody knows the reason for their anger. They did a lot of damage to my uncle’s sandwich. He’s got a photo of the bird. The mayor’s looking for a solution to the problem. My idea’s simple: give them the sandwiches first.' },
       { id: 'o5', tur: 'sec', durum: 'Eski mahalle kahvesi. Yaşlı amca çayını karıştırıyor.', diyalog: [['Ali', 'Do you still see your brother?'], ['Amca', 'No, I’ve lost contact ___ him.']],
         secenek: ['with', ['to', 'Bağ iki yönlü bir iştir: {contact with}.'], ['of', '{contact} arkasında {with}: {contact with somebody}.']],
-        tr: 'Hayır, onunla bağım koptu.', neden: '{contact with, a relationship with}: iki uçlu bağ.', ipucu: ['Bağın öbür ucunda biri var.'] },
+        tr: 'Hayır, onunla bağım koptu.', neden: 'Bağın iki ucu var: sen ve kardeşin. Karşılıklı bağlar {with} alır: {contact with, a relationship with}.', ipucu: ['Bağın öbür ucunda biri var.'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'key', fiil: 'key / the kitchen', durum: 'Resepsiyonda anahtarlar karışmış. Misafir pijamayla bekliyor.', diyalog: [['Misafir', 'I can’t open my door.'], ['Görevli', 'Oh! That’s the ___ the kitchen.']], cevap: ['key to'],
         tani: { 'key of': 'Anahtar kapıya yönelir: {key to}.', 'key for': 'Buna da rastlarsın: {the key for the kitchen}. En yaygını {key to}.', 'key': 'Edat gerekir: {the key to the kitchen}.' },
         tr: 'Ah! O mutfağın anahtarı.', neden: '{the key to}: anahtar bir kapıya, bir çözüme gider.', ipucu: ['{answer to} ile aynı yön.'] },
       { id: 'o7', tur: 'diz', durum: 'Şirketin kahve makinesi bozuldu. Herkes şikâyet ediyor.', tr: 'Yeni bir makineye büyük bir talep var.', parca: ['There’s', 'a big demand', 'for', 'a new machine.'], sahte: ['of', 'to'],
-        neden: '{demand for, need for}: istek {for} ile gider.', ipucu: ['İstek, ihtiyaç, gerekçe: üçünün de edatı aynı.'] }
+        neden: 'Herkes yeni bir makine istiyor. İstenen şeyi {for} gösterir: {demand for, need for}.', ipucu: ['İstek, ihtiyaç, gerekçe: üçünün de edatı aynı.'] }
     ],
 
     zor: [

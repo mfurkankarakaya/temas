@@ -89,7 +89,7 @@
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'kalip', kok: 'apologise', fiil: 'apologise / her', durum: 'Sam özür mektubu yazıyor. Üçüncü kâğıdı da buruşturdu.', diyalog: [['Nora', 'Just say sorry!'], ['Sam', 'I’ve already ___ her. Twice!']], cevap: ['apologised to', 'apologized to'],
         tani: { 'apologised': '{apologise} edatını ister: {apologised to her}.', 'apologised from': '“Ondan özür diledim”deki “-dan” {from} değil: {apologised to}.', 'apologise to': '{have} + üçüncü biçim: {apologised to}.', 'apologised for': '{for} nedeni söyler. Kişi: {apologised to her}.' },
-        tr: 'Ondan özür diledim bile. İki kez!', neden: '{apologise to} + kişi, {for} + neden.', ipucu: ['“Ondan”daki ek tuzak. Özür karşıya ulaşır.'] },
+        tr: 'Ondan özür diledim bile. İki kez!', neden: 'Özür ona gidiyor, bu yüzden kişi {to} alır. Neden özür dilediğini söyleseydin {for} gerekirdi.', ipucu: ['“Ondan”daki ek tuzak. Özür karşıya ulaşır.'] },
       { id: 'o2', tur: 'sec', secenekTr: true, durum: 'Basketbol maçı. İki seyirci aynı hareketi başka gördü.', diyalog: [['Deniz', 'He threw the ball at the referee!'], ['Ali', 'He threw the ball to the referee.']],
         secenek: ['Deniz topu hakeme fırlattı diyor, Ali topu hakeme uzattı diyor.', ['Ali topu hakeme fırlattı diyor, Deniz topu hakeme uzattı diyor.', '{throw at}: hedef almak, vurmak. Bunu söyleyen Deniz.'], ['İkisi de topun kaybolduğunu söylüyor.', 'Top iki cümlede de hakeme gidiyor. Fark niyette.']],
         tr: 'Deniz: Topu hakeme fırlattı! Ali: Topu hakeme attı (tutsun diye).', neden: '{at}: vurmak için. {to}: tutsun diye.', ipucu: ['Hangi durumda oyuncu ceza alır?'] },

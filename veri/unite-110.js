@@ -47,7 +47,7 @@
       kullanim: [
         { ad: 'Ne sıklıkta?', ac: '{always, usually, often, sometimes, never}.', gunluk: [['I never eat before eleven.', 'On birden önce asla yemem.']], kariyer: [['We usually have lunch at one.', 'Genelde birde öğle yemeği yeriz.'], ['The boss is rarely angry.', 'Patron nadiren kızar.']] },
         { ad: 'Dahası', ac: '{also} ortada, {too} ve {as well} sonda.', gunluk: [['He sings, and he also dances.', 'Şarkı söyler, dans da eder.']], kariyer: [['She also speaks Arabic.', 'Arapça da konuşur.']] },
-        { ad: 'Kesinlik', ac: '{probably, definitely}.', gunluk: [['It’ll definitely rain.', 'Kesin yağmur yağar.']], kariyer: [['The train will probably be late.', 'Tren büyük olasılıkla gecikir.']] },
+        { ad: 'Kesinlik', ac: 'Ne kadar emin olduğunu söylersin. Olumluda {will}’den sonra, olumsuzda {won’t}’tan önce durur.', gunluk: [['It’ll definitely rain.', 'Kesin yağmur yağar.']], kariyer: [['The train will probably be late.', 'Tren büyük olasılıkla gecikir.']] },
         { ad: 'Hepimiz, ikisi de', ac: '{all, both}: isimden değil fiilden önce.', gunluk: [['We all had the same idea.', 'Hepimiz aynı şeyi düşünmüşüz.']], kariyer: [['They’re both on holiday.', 'İkisi de tatilde.']] },
         { ad: 'Kısa cevap', ac: 'Fiil sonda, zarf önünde.', gunluk: [['“Is it cold?” “It always is.”', '“Soğuk mu?” “Hep öyledir.”']], kariyer: [['“Do they pay?” “They usually do.”', '“Öderler mi?” “Genelde öderler.”']] }
       ],
@@ -67,7 +67,7 @@
     normal: [
       { id: 'n1', tur: 'sec', dinle: 'She’s never late, but she’s always hungry.', durum: 'Ece yeni oda arkadaşını anlatıyor. Nasıl biriymiş?', secenekTr: true,
         secenek: ['Hiç geç kalmaz ama hep açtır.', ['Hep geç kalır ama hiç acıkmaz.', '{never}: hiç, {always}: her zaman. İkisi yer değiştirmiş.'], ['Hiç geç kalmaz ve hiç acıkmaz.', '{always hungry}: hep aç. İkinci zarf {never} değil.']],
-        tr: 'Hiç geç kalmaz ama hep açtır.', neden: '{never} ve {always} {be} arkasında: {she’s never, she’s always}.', ipucu: ['İki yarıda iki ayrı zarf var.', '{but} iki zıt şeyi bağlıyor.'] },
+        tr: 'Hiç geç kalmaz ama hep açtır.', neden: 'Sıklık bildiren kelimeler {be} fiilinin arkasına geçer. Başka bir fiil olsaydı önünde dururlardı.', ipucu: ['İki yarıda iki ayrı zarf var.', '{but} iki zıt şeyi bağlıyor.'] },
       { id: 'n2', tur: 'sec', durum: 'Kahvaltı sofrası, dede. Çay termosunu elinden bırakmıyor.', cumle: 'He ___ tea for breakfast.',
         secenek: ['always has', ['has always', 'Burada {has} tek ve asıl fiil: “içer”. Zarf önünde: {always has}.'], ['is always have', '{have} kendi başına fiil, {is} istemez: {always has}.']],
         tr: 'Kahvaltıda hep çay içer.', neden: 'Tek asıl fiil {has}: zarf önüne sızar, {always has}.', ipucu: ['Kaç fiil var? {has} burada “içmek”.', 'Tek fiilde zarf önünde oturur.'] },
@@ -86,7 +86,7 @@
         secenek: ['both', ['all', 'İki kişiler. İkisi için {both}, üç ve fazlası için {all}.'], ['also both', '{both} tek başına yeter: {We both like}.']],
         tr: 'İkimiz de çikolata severiz. Paylaşabilir miyiz?', neden: '{both} tek fiilin önünde: {We both like}. İkiden fazlası {all}.', ipucu: ['Kaç kişi konuşuyor?', '“İkimiz de” tek kelime.'] },
       { id: 'n8', tur: 'diz', durum: 'Annen Deniz’in partiye gelip gelmeyeceğini soruyor. Deniz yatakta, burnu kırmızı.', tr: 'Büyük olasılıkla gelmeyecek.', parca: ['He', 'probably', 'won’t', 'come.'], sahte: ['not', 'comes.'],
-        neden: '{probably} olumsuzun önüne geçer: {probably won’t come}.', ipucu: ['Bu zarf olumsuzla karşılaşınca öne geçer.', 'Olumsuzu {won’t} taşıyor.'] }
+        neden: 'Burnu kızarmış, gelmesi zor. {probably} olumlu cümlede {will} arkasında, olumsuzda {won’t} önünde durur.', ipucu: ['Bu zarf olumsuzla karşılaşınca öne geçer.', 'Olumsuzu {won’t} taşıyor.'] }
     ],
 
     orta: [
@@ -108,7 +108,7 @@
         tani: { 'has not still arrived': '{still} olumsuzun önüne geçer: {still hasn’t arrived}.', 'still not arrived': '{hasn’t} de gerekir: {still hasn’t arrived}.', 'still has not arrive': '{hasn’t} yanında üçüncü biçim: {arrived}.' },
         tr: 'Hayır! Hâlâ gelmedi!', neden: '{still} de {probably} gibi olumsuzun önünde: {still hasn’t arrived}.', ipucu: ['“Hâlâ” olumsuzun önüne geçer. Ardından {hasn’t} + üçüncü biçim.'] },
       { id: 'o7', tur: 'diz', durum: 'Aile fotoğrafı. Üç kardeşin gözleri de kapalı.', tr: 'Hepimiz aynı anda göz kırpmışız!', parca: ['We', 'all', 'blinked', 'at the same time!'], sahte: ['every', 'blinked all'],
-        neden: 'Tek fiil {blinked}: {all} önünde, {We all blinked}.', ipucu: ['“Hepimiz”: tek fiilin önüne sızar.'] }
+        neden: 'Gözünü kırpan üçünüz de. Cümlede yardımcı fiil olmadığı için {all}, fiilin hemen önüne gelir.', ipucu: ['“Hepimiz”: tek fiilin önüne sızar.'] }
     ],
 
     zor: [

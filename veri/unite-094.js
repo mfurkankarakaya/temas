@@ -46,10 +46,10 @@
       ],
       kullanim: [
         { ad: 'whose', ac: 'Kimin nesi? Arkasında isim var.', gunluk: [['I’ve got a friend whose house is a bus.', 'Evi bir otobüs olan bir arkadaşım var.']], kariyer: [['The woman whose bag you found is here.', 'Çantasını bulduğunuz kadın burada.']] },
-        { ad: 'where', ac: 'İçinde “orada” saklı.', gunluk: [['The village where I grew up has no cinema.', 'Büyüdüğüm köyde sinema yok.']], kariyer: [['Is there a room where we can talk?', 'Konuşabileceğimiz bir oda var mı?']] },
-        { ad: 'the day, the year', ac: 'Köprü genelde düşer.', gunluk: [['That was the summer I learned to swim.', 'Yüzmeyi öğrendiğim yazdı o.']], kariyer: [['Monday was the day the lights went out.', 'Işıkların gittiği gün pazartesiydi.']] },
+        { ad: 'where', ac: 'Kelimenin içinde “orada” saklıdır; cümlenin sonuna ayrıca {there} ya da {in} koymazsın.', gunluk: [['The village where I grew up has no cinema.', 'Büyüdüğüm köyde sinema yok.']], kariyer: [['Is there a room where we can talk?', 'Konuşabileceğimiz bir oda var mı?']] },
+        { ad: 'the day, the year', ac: 'Zaman kelimesinden sonra {when} ya da {that} gelebilir, ama konuşurken genelde düşer.', gunluk: [['That was the summer I learned to swim.', 'Yüzmeyi öğrendiğim yazdı o.']], kariyer: [['Monday was the day the lights went out.', 'Işıkların gittiği gün pazartesiydi.']] },
         { ad: 'the reason', ac: '{why} da olur, boş da.', gunluk: [['The reason I’m late is a duck.', 'Geç kalma nedenim bir ördek.']], kariyer: [['Tell me the reason you want this job.', 'Bana bu işi isteme nedeninizi anlatın.']] },
-        { ad: 'the way', ac: '“... biçimi, -iş”.', gunluk: [['I like the way she dances.', 'Dans edişini seviyorum.']], kariyer: [['Look at the way he explains things.', 'Bir şeyleri anlatış biçimine bak.']] }
+        { ad: 'the way', ac: '“Dans edişi, anlatış biçimi” demek. Arkasına {how} eklenmez.', gunluk: [['I like the way she dances.', 'Dans edişini seviyorum.']], kariyer: [['Look at the way he explains things.', 'Bir şeyleri anlatış biçimine bak.']] }
       ],
       yazim: [
         ['whose / who’s', 'Aynı okunur: “huuz”. Arkasında isim varsa whose.'],
@@ -98,15 +98,15 @@
         tr: 'Ece: Evini boyayan adam o. Nora: Evi mavi boyalı olan adam o.', neden: '{who’s} arkasında fiil, {whose} arkasında isim gelir. Kulak ayıramaz, cümle ayırır.', ipucu: ['Köprüden sonra fiil mi geliyor, isim mi?'] },
       { id: 'o3', tur: 'yaz', zaman: 'kalip', kok: 'live', fiil: 'where / I / live', durum: 'Trende yan koltuktaki yolcuyla sohbet. O büyük şehirden, sen değilsin.', diyalog: [['Yolcu', 'Is it a big town?'], ['Sen', 'No! The town ___ has one bus. It’s usually asleep.']], cevap: ['where I live', 'I live in', 'that I live in', 'which I live in'],
         tani: { 'where i live in': '{where} ile {in} aynı işi yapar, biri yeter: {where I live}.', 'which i live': '“-de” eksik: {where I live} ya da {I live in}.', 'i live': '“Kasabada”: {where I live} ya da {I live in}.', 'where i live there': '{where} “orada” demek zaten: {where I live}.', 'where do i live': 'Soru değil, tarif: {where I live}.' },
-        tr: 'Yok! Yaşadığım kasabanın tek otobüsü var. O da genelde uyuyor.', neden: 'İki yol: {the town where I live} ya da {the town I live in}.', ipucu: ['Ya {where} ya sonda {in}. İkisi birden olmaz.'] },
+        tr: 'Yok! Yaşadığım kasabanın tek otobüsü var. O da genelde uyuyor.', neden: '“Yaşadığım kasaba” derken “orada” anlamı {where} içinde. {which} dersen sona {in} eklemen gerekir.', ipucu: ['Ya {where} ya sonda {in}. İkisi birden olmaz.'] },
       { id: 'o4', tur: 'uret', enAz: 5, durum: 'Nora eski mahalleni gezmek istiyor. Yürürken anlat: doğduğun ev, tanıştığın köşe, köpeği seni ısıran komşu, taşınma nedenin ...', diyalog: [['Nora', 'So, what happened in this street?'], ['Sen', '...']],
         olcut: ['Bir {whose} + isim.', 'Bir {where} ve sonunda edat yok.', '{the day / the reason / the way} içinden ikisi.'], ornek: 'This is the house where I was born. That’s the corner where I fell off my bike on the day my brother was born. An old man whose dog hated me lived over there. The reason I run so fast is that dog! I still remember the way the street smelled on Fridays, because my aunt made bread. That’s the window I broke. Please walk quickly.' },
       { id: 'o5', tur: 'sec', durum: 'Sahaf dükkânı. Sahibi gözlüğünü indirip seni süzdü.', diyalog: [['Sahaf', 'What kind of book do you want?'], ['Mina', 'Something by a writer ___ books don’t end badly.']],
         secenek: ['whose', ['who’s', 'O {who is} demek. Kitaplar yazara ait: {whose books}.'], ['that', '“Kitapları” sahiplik istiyor: {whose books}.']],
-        tr: 'Kitapları kötü bitmeyen bir yazardan bir şey.', neden: '{his / her books} → {whose books}.', ipucu: ['Boşluktan hemen sonra bir isim var: kimin kitapları?'] },
+        tr: 'Kitapları kötü bitmeyen bir yazardan bir şey.', neden: 'Kitaplar yazarın. “Onun kitapları” iki cümleyi bağlarken {whose} olur: {whose books}.', ipucu: ['Boşluktan hemen sonra bir isim var: kimin kitapları?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'way', fiil: 'the / way / he / eat', durum: 'Karşı masada bir adam çorbayı çatalla içmeye çalışıyor.', diyalog: [['Ali', 'What are you laughing at?'], ['Ece', 'Don’t look now, but I love ___!']], cevap: ['the way he eats', 'the way he’s eating', 'the way that he eats'],
         tani: { 'the way how he eats': '{the way} zaten “nasıl”, {how} fazla: {the way he eats}.', 'the way he eat': 'Tek kişi: {the way he eats}.', 'the way which he eats': 'Ya {that} ya hiçbir şey: {the way he eats}.', 'the way does he eat': 'Soru değil: {the way he eats}.' },
-        tr: 'Şimdi bakma ama yemek yiyişine bayıldım!', neden: '{the way he eats}: “yiyiş biçimi”.', ipucu: ['“Yiyişi”: {the way} + kişi + fiil.'] },
+        tr: 'Şimdi bakma ama yemek yiyişine bayıldım!', neden: 'Seni güldüren çorba değil, içiş biçimi. {the way} arkasına {how} eklenmez.', ipucu: ['“Yiyişi”: {the way} + kişi + fiil.'] },
       { id: 'o7', tur: 'diz', durum: 'Garson bavulla kapıda duran çifte sesleniyor.', tr: 'Oturabileceğimiz sessiz bir yer var mı?', parca: ['Is there', 'a quiet place', 'where', 'we can sit?'], sahte: ['which', 'sit there?'],
         neden: '“Orada oturabiliriz” → {where we can sit}. {there} düşer.', ipucu: ['{where} varken {there} gerekir mi?'] }
     ],

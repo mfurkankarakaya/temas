@@ -19,7 +19,7 @@
     { id: 'say', en: 'say', tr: 'demek, söylemek', tur: 'fiil', sira: 30, bicim: 'say / says, saying, said', not: 'Levha, etiket ve yazılar da “der”: {The label says 20 minutes.}', cumle: {
       genis: ['The sign [says|say] “Closed”.', 'Tabelada “Kapalı” yazıyor.'], simdi: ['Listen! He [is saying|say] your name.', 'Dinle! Senin adını söylüyor.'],
       gecmis: ['Nobody [said|say] anything about the price.', 'Kimse fiyat hakkında bir şey söylemedi.'], gelecek: ['I [will say|say] hello to her for you.', 'Ona senden selam söyleyeceğim.'] } },
-    { id: 'go', en: 'go', tr: 'gitmek', tur: 'fiil', sira: 31, bicim: 'go / goes, going, went', cumle: {
+    { id: 'go', en: 'go', tr: 'gitmek', tur: 'fiil', sira: 31, bicim: 'go / goes, going, went', not: 'Yer adından önce {to} gelir: {go to school}. {go home} derken {to} düşer. Etkinlikte {go} + {-ing}: {go swimming}.', cumle: {
       genis: ['This road [goes|go] to the beach.', 'Bu yol plaja gider.'], simdi: ['It’s late, so we [are going|go] home now.', 'Geç oldu, şimdi eve gidiyoruz.'],
       gecmis: ['They [went|go] to the market on foot.', 'Pazara yürüyerek gittiler.'], gelecek: ['I [will go|go] with you next time.', 'Bir dahaki sefere seninle gideceğim.'] } },
     { id: 'know', en: 'know', tr: 'bilmek, tanımak', tur: 'fiil', sira: 41, bicim: 'know / knows, knew', not: '{know} tek başına {-ing} almaz: {I’m knowing} denmez. Tanıma süreci için {get to know} kullanılır.', cumle: {
@@ -43,25 +43,25 @@
     { id: 'see', en: 'see', tr: 'görmek; görüşmek', tur: 'fiil', sira: 50, bicim: 'see / sees, seeing, saw', not: 'Gözle görmek normalde {-ing} almaz: {I see a bird.} {be seeing}, “tanık olmak” veya “görüşmek” anlamında gelir.', cumle: {
       genis: ['I [see|see] the same driver every morning.', 'Her sabah aynı şoförü görürüm.'], simdi: ['We [are seeing|see] a lot of changes this year.', 'Bu yıl çok değişime tanık oluyoruz.'],
       gecmis: ['I [saw|see] your brother at the station.', 'Kardeşini istasyonda gördüm.'], gelecek: ['You [will see|see] the bank on your left.', 'Bankayı solunda göreceksin.'] } },
-    { id: 'good', en: 'good', tr: 'iyi, güzel', tur: 'sıfat', sira: 56, bicim: 'good, better, best', cumle: {
+    { id: 'good', en: 'good', tr: 'iyi, güzel', tur: 'sıfat', sira: 56, bicim: 'good, better, best', not: 'Sıfattır, ismi anlatır: {a good song}. Bir işin nasıl yapıldığını anlatırken {well} gerekir: {She sings well.} Bir konuda iyi olmak {good at}.', cumle: {
       genis: ['This bread [smells|smell] *good*.', 'Bu ekmek güzel kokuyor.'], simdi: ['The team [is having|have] a *good* season.', 'Takım iyi bir sezon geçiriyor.'],
       gecmis: ['We [had|have] a *good* meal there.', 'Orada güzel bir yemek yedik.'], gelecek: ['It [will be|be] a *good* day for a walk.', 'Yürüyüş için güzel bir gün olacak.'] } },
     { id: 'people', en: 'people', tr: 'insanlar', tur: 'isim', sira: 57, bicim: 'person (tekil), people (çoğul)', not: '{people} çoğuldur: {people are}, {people work}.', cumle: {
       genis: ['Many *people* [work|work] at night.', 'Birçok insan gece çalışır.'], simdi: ['*People* [are waiting|wait] outside the bakery.', 'İnsanlar fırının önünde bekliyor.'],
       gecmis: ['Twenty *people* [came|come] to the meeting.', 'Toplantıya yirmi kişi geldi.'], gelecek: ['More *people* [will use|use] this road next year.', 'Gelecek yıl bu yolu daha çok insan kullanacak.'] } },
-    { id: 'year', en: 'year', tr: 'yıl, yaş', tur: 'isim', sira: 58, bicim: 'year, years', cumle: {
+    { id: 'year', en: 'year', tr: 'yıl, yaş', tur: 'isim', sira: 58, bicim: 'year, years', not: '“Kaç yaşında?” sorusunun cevabında da {year} vardır: {She’s ten years old.} İsmin önüne geçince çoğul eki düşer: {a ten-year-old girl}.', cumle: {
       genis: ['The school *year* [starts|start] in September.', 'Okul yılı eylülde başlar.'], simdi: ['Our town [is growing|grow] this *year*.', 'Kasabamız bu yıl büyüyor.'],
       gecmis: ['They [moved|move] here last *year*.', 'Buraya geçen yıl taşındılar.'], gelecek: ['I [will take|take] a music course next *year*.', 'Gelecek yıl bir müzik kursuna gideceğim.'] } },
     { id: 'take', en: 'take', tr: 'almak; (zaman) sürmek', tur: 'fiil', sira: 59, bicim: 'take / takes, taking, took', not: 'Süre anlatır: {It takes two hours.} Araç seçimi anlatır: {take the bus}.', cumle: {
       genis: ['The journey [takes|take] two hours.', 'Yolculuk iki saat sürer.'], simdi: ['She [is taking|take] a photo of the old bridge.', 'Eski köprünün fotoğrafını çekiyor.'],
       gecmis: ['Someone [took|take] my umbrella.', 'Biri şemsiyemi aldı.'], gelecek: ['I [will take|take] the stairs.', 'Merdivenden çıkacağım.'] } },
-    { id: 'come', en: 'come', tr: 'gelmek', tur: 'fiil', sira: 65, bicim: 'come / comes, coming, came', cumle: {
+    { id: 'come', en: 'come', tr: 'gelmek', tur: 'fiil', sira: 65, bicim: 'come / comes, coming, came', not: 'Konuşana ya da dinleyene doğru gelen {come}, oradan uzaklaşan {go}. Çağrılınca “Geliyorum!” demek {I’m coming!}, {I’m going} değil.', cumle: {
       genis: ['My cousin [comes|come] to see us in summer.', 'Kuzenim yazın bizi görmeye gelir.'], simdi: ['Look, the train [is coming|come].', 'Bak, tren geliyor.'],
       gecmis: ['The letter [came|come] on Tuesday.', 'Mektup salı günü geldi.'], gelecek: ['The doctor [will come|come] in ten minutes.', 'Doktor on dakika içinde gelecek.'] } },
     { id: 'work', en: 'work', tr: 'çalışmak; işe yaramak', tur: 'fiil', sira: 67, bicim: 'work / works, working, worked', not: 'İsim olarak “iş” demektir ve sayılmaz: {I have a lot of work.}', cumle: {
       genis: ['This machine [works|work] without electricity.', 'Bu makine elektriksiz çalışır.'], simdi: ['Mina [is working|work] in the library today.', 'Mina bugün kütüphanede çalışıyor.'],
       gecmis: ['We [worked|work] late on Thursday.', 'Perşembe günü geç saate kadar çalıştık.'], gelecek: ['This plan [will work|work].', 'Bu plan işe yarayacak.'] } },
-    { id: 'use', en: 'use', tr: 'kullanmak', tur: 'fiil', sira: 68, bicim: 'use / uses, using, used', cumle: {
+    { id: 'use', en: 'use', tr: 'kullanmak', tur: 'fiil', sira: 68, bicim: 'use / uses, using, used', not: 'Fiilin sonu “z” okunur, isim olan {use} “s” ile biter. {used to} ise ayrı bir kalıp: {I used to live here} “eskiden burada yaşardım”.', cumle: {
       genis: ['I [use|use] this bag every day.', 'Bu çantayı her gün kullanırım.'], simdi: ['Someone [is using|use] the printer.', 'Biri yazıcıyı kullanıyor.'],
       gecmis: ['They [used|use] a map to find the house.', 'Evi bulmak için harita kullandılar.'], gelecek: ['We [will use|use] the small room for the meeting.', 'Toplantı için küçük odayı kullanacağız.'] } },
     { id: 'look', en: 'look', tr: 'bakmak; görünmek', tur: 'fiil', sira: 75, bicim: 'look / looks, looking, looked', not: 'Yanındaki kelime anlamı değiştirir: {look at} bakmak, {look for} aramak, {look tired} yorgun görünmek.', cumle: {
@@ -70,22 +70,22 @@
     { id: 'want', en: 'want', tr: 'istemek', tur: 'fiil', sira: 76, bicim: 'want / wants, wanted', not: '{want} normalde {-ing} almaz. “Şu an istiyorum” bile {I want} olur. Şimdiki zaman cümlesinde süren iş {ask}.', cumle: {
       genis: ['My daughter [wants|want] a bicycle.', 'Kızım bisiklet istiyor.'], simdi: ['The waiter [is asking|ask] what you *want*.', 'Garson ne istediğini soruyor.'],
       gecmis: ['I [wanted|want] a window seat.', 'Pencere kenarı istedim.'], gelecek: ['You [will want|want] a coat this evening.', 'Bu akşam bir mont isteyeceksin.'] } },
-    { id: 'give', en: 'give', tr: 'vermek', tur: 'fiil', sira: 77, bicim: 'give / gives, giving, gave', cumle: {
+    { id: 'give', en: 'give', tr: 'vermek', tur: 'fiil', sira: 77, bicim: 'give / gives, giving, gave', not: 'İki dizilişi var: {Give me the book.} ya da {Give the book to me.} Pes etmek, bırakmak {give up}, geri vermek {give back}.', cumle: {
       genis: ['Our neighbour [gives|give] us tomatoes every summer.', 'Komşumuz her yaz bize domates verir.'], simdi: ['They [are giving|give] free tickets at the door.', 'Kapıda ücretsiz bilet veriyorlar.'],
       gecmis: ['My aunt [gave|give] me this watch.', 'Bu saati bana teyzem verdi.'], gelecek: ['I [will give|give] you my number.', 'Sana numaramı vereceğim.'] } },
-    { id: 'new', en: 'new', tr: 'yeni', tur: 'sıfat', sira: 79, bicim: 'new, newer, newest', cumle: {
+    { id: 'new', en: 'new', tr: 'yeni', tur: 'sıfat', sira: 79, bicim: 'new, newer, newest', not: 'Eşya da kişi de {new} olur: {a new phone, a new teacher}. “Yeni geldim” derken sıfat değil {just} kullanılır: {I’ve just arrived.}', cumle: {
       genis: ['The *new* shop [opens|open] at ten.', 'Yeni dükkân onda açılır.'], simdi: ['We [are painting|paint] our *new* flat.', 'Yeni dairemizi boyuyoruz.'],
       gecmis: ['I [bought|buy] a *new* pair of shoes.', 'Yeni bir çift ayakkabı aldım.'], gelecek: ['The *new* teacher [will start|start] on Monday.', 'Yeni öğretmen pazartesi başlayacak.'] } },
     { id: 'way', en: 'way', tr: 'yol; yöntem', tur: 'isim', sira: 80, bicim: 'way, ways', not: '{road} üstünde yürünen yoldur; {way} bir yere varmanın veya bir işi yapmanın yoludur.', cumle: {
       genis: ['This path [is|be] the quickest *way* to the station.', 'Bu patika istasyona giden en kısa yol.'], simdi: ['He [is looking|look] for a better *way*.', 'Daha iyi bir yol arıyor.'],
       gecmis: ['We [lost|lose] our *way* in the old town.', 'Eski şehirde yolumuzu kaybettik.'], gelecek: ['You [will find|find] your own *way*.', 'Kendi yolunu bulacaksın.'] } },
-    { id: 'find', en: 'find', tr: 'bulmak', tur: 'fiil', sira: 81, bicim: 'find / finds, finding, found', cumle: {
+    { id: 'find', en: 'find', tr: 'bulmak', tur: 'fiil', sira: 81, bicim: 'find / finds, finding, found', not: 'Aramak {look for}, aradığını ele geçirmek {find}. Bilgi öğrenmek {find out}: {I found out her name.} Geçmişi {found}.', cumle: {
       genis: ['I always [find|find] coins in this coat.', 'Bu montta hep bozuk para bulurum.'], simdi: ['Scientists [are finding|find] new ways to save water.', 'Bilim insanları su tasarrufu için yeni yollar buluyor.'],
       gecmis: ['She [found|find] a cat in the garage.', 'Garajda bir kedi buldu.'], gelecek: ['We [will find|find] a solution.', 'Bir çözüm bulacağız.'] } },
-    { id: 'day', en: 'day', tr: 'gün', tur: 'isim', sira: 85, bicim: 'day, days', cumle: {
+    { id: 'day', en: 'day', tr: 'gün', tur: 'isim', sira: 85, bicim: 'day, days', not: 'Günlerin önüne {on} gelir: {on Monday}. {every day} ayrı yazılırsa “her gün”, {everyday} bitişikse “gündelik” demektir.', cumle: {
       genis: ['The *day* [begins|begin] early on a farm.', 'Çiftlikte gün erken başlar.'], simdi: ['I [am having|have] a busy *day*.', 'Yoğun bir gün geçiriyorum.'],
       gecmis: ['We [walked|walk] all *day*.', 'Bütün gün yürüdük.'], gelecek: ['One *day* you [will laugh|laugh] about this.', 'Bir gün buna güleceksin.'] } },
-    { id: 'thing', en: 'thing', tr: 'şey; (çoğul) eşya', tur: 'isim', sira: 87, bicim: 'thing, things', cumle: {
+    { id: 'thing', en: 'thing', tr: 'şey; (çoğul) eşya', tur: 'isim', sira: 87, bicim: 'thing, things', not: 'Adını bilmediğin her şeye denir. Çoğulu sahip olduğun eşyayı da anlatır: {Pack your things.} Kişi için kullanılmaz.', cumle: {
       genis: ['Small *things* [make|make] her happy.', 'Küçük şeyler onu mutlu eder.'], simdi: ['*Things* [are getting|get] better.', 'İşler düzeliyor.'],
       gecmis: ['I [forgot|forget] one important *thing*.', 'Önemli bir şeyi unuttum.'], gelecek: ['We [will pack|pack] our *things* tonight.', 'Eşyalarımızı bu gece toplayacağız.'] } },
     { id: 'need', en: 'need', tr: 'ihtiyaç duymak, gerekmek', tur: 'fiil', sira: 90, bicim: 'need / needs, needed', not: '{need} normalde {-ing} almaz: {I need help} şu anki ihtiyacı da anlatır. Şimdiki zaman cümlesinde süren iş {buy}.', cumle: {

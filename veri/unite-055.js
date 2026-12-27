@@ -56,7 +56,7 @@
         { ad: 'tell, ask, remind, warn', ac: 'Bir söz birini harekete geçiriyor.', gunluk: [['Remind me to call Grandma.', 'Büyükannemi aramamı hatırlat.'], ['She warned us not to swim there.', 'Orada yüzmememiz için bizi uyardı.']], kariyer: [['The client asked us to change the date.', 'Müşteri tarihi değiştirmemizi istedi.']] },
         { ad: 'make', ac: 'Zorlamak ya da bir duyguya yol açmak. {to} yok.', gunluk: [['Your jokes always make me laugh.', 'Şakaların beni hep güldürür.']], kariyer: [['The boss made him write it again.', 'Patron ona onu baştan yazdırdı.']] },
         { ad: 'let ve allow', ac: 'İkisi de izin: {let} + yalın fiil, {allow} + kişi + {to}.', gunluk: [['Let the soup cool for a minute.', 'Bırak çorba bir dakika soğusun.'], ['They don’t allow us to have pets.', 'Evcil hayvan beslememize izin vermiyorlar.']], kariyer: [['Will they let you work from home?', 'Evden çalışmana izin verecekler mi?']] },
-        { ad: 'help', ac: '{to} isteğe bağlı.', gunluk: [['Kerem helped me find my cat.', 'Kerem kedimi bulmama yardım etti.']], kariyer: [['This course will help you to speak in public.', 'Bu kurs topluluk önünde konuşmana yardımcı olacak.']] }
+        { ad: 'help', ac: '{help me find} da {help me to find} da doğru; konuşmada {to} çoğunlukla düşer.', gunluk: [['Kerem helped me find my cat.', 'Kerem kedimi bulmama yardım etti.']], kariyer: [['This course will help you to speak in public.', 'Bu kurs topluluk önünde konuşmana yardımcı olacak.']] }
       ],
       yazim: [
         ['let, let, let', 'Üç biçimi de aynı. He let me go: geçmiş.'],
@@ -77,45 +77,45 @@
         tr: 'Arabayı benim kullanmamı ister misin?', neden: '{want me to}: işi yapacak olan “ben”.', ipucu: ['{want} ile {to} arasında birini duydun mu?', 'O kişi direksiyona geçecek.'] },
       { id: 'n2', tur: 'sec', durum: 'Kardeşin çizdiği resmi arkasına saklıyor, sonra uzatıyor.', cumle: 'I want ___ this picture.',
         secenek: ['you to have', ['that you have', '{want} yanında {that} kurulmaz: {want you to have}.'], ['you have', 'Araya {to} girer: {want you to have}.']],
-        tr: 'Bu resmin sende kalmasını istiyorum.', neden: '{want} + kişi + {to} + yalın fiil.', ipucu: ['“Sende kalmasını” derken {that} gerekir mi?', '{want} + {you} + {to} + ...'] },
+        tr: 'Bu resmin sende kalmasını istiyorum.', neden: 'Resmin sende olmasını isteyen o. İstenen kişi araya girer, iş {to} ile sürer: {want you to have}.', ipucu: ['“Sende kalmasını” derken {that} gerekir mi?', '{want} + {you} + {to} + ...'] },
       { id: 'n3', tur: 'yaz', zaman: 'kalip', kok: 'stay', fiil: 'want / me / stay', durum: 'Büyükannen kapıda valizini tutmuş, bırakmıyor.', cumle: 'Grandma ___ another week.', cevap: ['wants me to stay'],
         tani: { 'wants that i stay': '{want} yanında {that} kurulmaz: {wants me to stay}.', 'wants to stay': 'Kalacak olan sensin. Kişi araya girer: {wants me to stay}.', 'want me to stay': '{Grandma} tekil: {wants}.', 'wants i to stay': 'Kişi nesne biçiminde: {me}.', 'wants me stay': 'Araya {to} girer: {wants me to stay}.' },
         tr: 'Büyükannem bir hafta daha kalmamı istiyor.', neden: '“Kalmamı istiyor”: {wants} + {me} + {to stay}.', ipucu: ['“Kal-ma-m-ı”: o “-m” kim?', '{wants} + kişi + {to} + ...'] },
       { id: 'n4', tur: 'diz', durum: 'Film bitti, ışıklar yandı. Herkes mendil arıyor.', tr: 'O film beni ağlattı.', parca: ['That film', 'made', 'me', 'cry.'], sahte: ['to cry.', 'crying.'],
-        neden: '{make} + kişi + yalın fiil. {to} yok.', ipucu: ['“-t” ekini burada hangi fiil taşıyor?', '{make} yanında {to} olur mu?'] },
+        neden: 'Ağlamak istemedin, film ağlattı. {make} arkasındaki fiile {to} koydurmaz: {made me cry}.', ipucu: ['“-t” ekini burada hangi fiil taşıyor?', '{make} yanında {to} olur mu?'] },
       { id: 'n5', tur: 'sec', durum: 'Mina ağır kutuyu tek başına kaldırmaya çalışıyor. Koşuyorsun.', cumle: 'Wait! Let me ___ you!',
         secenek: ['help', ['to help', '{let} yanında {to} olmaz: {let me help}.'], ['helping', '{let} + kişi + yalın fiil: {help}.']],
-        tr: 'Dur! Sana yardım edeyim!', neden: '{let} + kişi + yalın fiil.', ipucu: ['{let}, {make} gibi davranır.', 'Yalın fiil.'] },
+        tr: 'Dur! Sana yardım edeyim!', neden: '{let} izin istemektir ve arkasındaki fiile {to} koydurmaz: “bırak yardım edeyim”.', ipucu: ['{let}, {make} gibi davranır.', 'Yalın fiil.'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'know', fiil: 'want / them / know', durum: 'Ece ile Kerem evleniyor ama şimdilik kimse duymasın istiyorlar.', cumle: 'Please be quiet. We don’t ___ yet.', cevap: ['want them to know'],
         tani: { 'want that they know': '{want} yanında {that} kurulmaz: {want them to know}.', 'want they to know': 'Kişi nesne biçiminde: {them}.', 'want them know': 'Araya {to} girer: {want them to know}.', 'want to know': 'Bilecek olan onlar: {want them to know}.' },
-        tr: 'Lütfen sessiz ol. Henüz bilmelerini istemiyoruz.', neden: '{don’t want} + {them} + {to} + yalın fiil.', ipucu: ['“Bilmelerini”: kişi “onlar”.', '{they} mi, {them} mi?'] },
+        tr: 'Lütfen sessiz ol. Henüz bilmelerini istemiyoruz.', neden: '“Bilmelerini istemiyoruz” derken bilecek olan onlar. Kişi araya girer, iş {to} ile sürer.', ipucu: ['“Bilmelerini”: kişi “onlar”.', '{they} mi, {them} mi?'] },
       { id: 'n7', tur: 'sec', durum: 'Doktor reçeteyi yazdı, sigara paketine baktı.', cumle: 'The doctor advised me ___ smoking.',
         secenek: ['to stop', ['stop', '{advise} kişi + {to} ister: {me to stop}.'], ['that stop', 'Kişiden sonra {to} + yalın fiil: {to stop}.']],
-        tr: 'Doktor bana sigarayı bırakmamı önerdi.', neden: '{advise} + kişi + {to} + yalın fiil.', ipucu: ['{advise}, {tell} ile aynı ailede.', '{me} + {to} + ...'] },
+        tr: 'Doktor bana sigarayı bırakmamı önerdi.', neden: 'Doktor bir kişiye öğüt veriyor. {advise} yanında kişi varsa arkası {to} ile gelir.', ipucu: ['{advise}, {tell} ile aynı ailede.', '{me} + {to} + ...'] },
       { id: 'n8', tur: 'diz', durum: 'Yarın annenin doğum günü. Kendine güvenmiyorsun.', tr: 'Çiçek almamı hatırlat.', parca: ['Remind', 'me', 'to buy', 'some flowers.'], sahte: ['buying', 'that I'],
-        neden: '{remind} + kişi + {to} + yalın fiil.', ipucu: ['{remind} birini harekete geçirir: kişi hemen arkasında.', '{me} + {to} + ...'] }
+        neden: 'Hatırlatacak olan o, alacak olan sensin. {remind} önce kişiyi alır, yapılacak iş {to} ile gelir.', ipucu: ['{remind} birini harekete geçirir: kişi hemen arkasında.', '{me} + {to} + ...'] }
     ],
 
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'kalip', kok: 'do', fiil: 'you / want / me / do', durum: 'Evde su basmış. Herkes koşturuyor, sen elinde kovayla duruyorsun.', diyalog: [['Sen', 'What ___?'], ['Mina', 'Turn the water off and call Kerem!']], cevap: ['do you want me to do'],
         tani: { 'do you want i do': 'Kişi nesne biçiminde, sonra {to}: {want me to do}.', 'do you want that i do': '{want} yanında {that} kurulmaz: {want me to do}.', 'do you want to do': 'Bu “sen ne yapmak istiyorsun?” olur. Yapacak olan sensin: {want me to do}.', 'do you want me do': 'Araya {to} girer: {want me to do}.' },
-        tr: 'Ne yapmamı istiyorsun?', neden: '{What do you want} + {me} + {to do}.', ipucu: ['“Yapma-m-ı”: kişiyi çıkar, araya koy.'] },
+        tr: 'Ne yapmamı istiyorsun?', neden: 'Yardımı isteyen o, yapacak olan sen. {that I do} değil: Kişi {me} olur, iş {to do}.', ipucu: ['“Yapma-m-ı”: kişiyi çıkar, araya koy.'] },
       { id: 'o2', tur: 'sec', secenekTr: true, durum: 'İki kuzen babalarını anlatıyor.', diyalog: [['Ali', 'Dad lets me play the drums.'], ['Ece', 'Dad makes me play the drums.']],
         secenek: ['Ali çalmak istiyor, Ece ise mecburen çalıyor.', ['Ece çalmak istiyor, Ali ise mecburen çalıyor.', '{lets} izin verir, {makes} zorlar. Mecbur olan Ece.'], ['İkisinin de davul çalması yasak.', 'İkisi de çalıyor: biri izinle, öbürü zorla.']],
         tr: 'Ali: Babam davul çalmama izin veriyor. Ece: Babam bana zorla davul çaldırıyor.', neden: '{let}: istiyorsun, kapı açık. {make}: istemesen de yapıyorsun.', ipucu: ['Hangi fiil kapıyı açıyor, hangisi arkadan itiyor?'] },
       { id: 'o3', tur: 'yaz', zaman: 'kalip', kok: 'wait', fiil: 'make / us / wait', durum: 'Randevu ikideydi. Saat dört, siz hâlâ aynı koltuktasınız.', diyalog: [['Nora', 'Are you still there?'], ['Sen', 'Yes! They ___ for two hours!']], cevap: ['made us wait', 'have made us wait'],
         tani: { 'made us to wait': '{make} yanında {to} olmaz: {made us wait}.', 'have made us to wait': '{make} yanında {to} olmaz: {made us wait}.', 'made us waiting': '{make} + kişi + yalın fiil: {wait}.', 'made we wait': 'Kişi nesne biçiminde: {us}.' },
-        tr: 'Evet! Bizi iki saattir bekletiyorlar!', neden: '“-t” eki {make} oldu: {make} + kişi + yalın fiil.', ipucu: ['“Bekle-t-mek”: hangi fiil + yalın fiil?'] },
+        tr: 'Evet! Bizi iki saattir bekletiyorlar!', neden: '“Beklettiler” kelimesindeki “-t” ekini İngilizcede {make} taşır. Arkasındaki fiil yalın kalır: {wait}.', ipucu: ['“Bekle-t-mek”: hangi fiil + yalın fiil?'] },
       { id: 'o4', tur: 'uret', enAz: 5, durum: 'Nora yurt dışında bir ailenin yanında kalıyor ve ev kurallarını soruyor. Sen de çocukluk evinin kurallarını anlat.', diyalog: [['Nora', 'They let me cook, but they want me to be home by ten. What was it like in your house?'], ['Sen', '...']],
         olcut: ['Hem {let} hem {make} kullandım, {to} koymadım.', 'En az bir {wanted us to} ya da {told me to}.', 'Kişiler nesne biçiminde: {me, us, him}.'], ornek: 'My parents let my brother and me play outside until dark. But they made us wash our feet before dinner! My dad wanted me to learn the violin. The neighbours asked him to stop me. My grandma always let me stay up late. She told me not to tell anyone. Oops!' },
       { id: 'o5', tur: 'sec', durum: 'Sınıfta herkes çıkmış, Kerem hâlâ yazıyor.', diyalog: [['Ece', 'Why are you still here?'], ['Kerem', 'I was made ___ it again. My handwriting is terrible.']],
         secenek: ['to write', ['write', 'Edilgende {make} {to} alır: {was made to write}.'], ['writing', '{was made} + {to} + yalın fiil: {to write}.']],
-        tr: 'Bana onu yeniden yazdırdılar. El yazım berbat.', neden: 'Etkende {made me write}, edilgende {I was made to write}.', ipucu: ['{was made} edilgen. Kural burada değişiyor.'] },
+        tr: 'Bana onu yeniden yazdırdılar. El yazım berbat.', neden: '{make} etken cümlede {to} istemez: {made me write}. Edilgen olunca {to} geri döner: {made to write}.', ipucu: ['{was made} edilgen. Kural burada değişiyor.'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'touch', fiil: 'warn / us / not / touch', durum: 'Botanik bahçesinden döndünüz. Mina’nın parmağı kıpkırmızı.', diyalog: [['Sam', 'Didn’t the guide say anything?'], ['Sen', 'She did! She ___ the plants. Mina didn’t listen.']], cevap: ['warned us not to touch', 'warned us to not touch'],
         tani: { 'warned us do not touch': '{Don’t} yalnızca doğrudan emirde: {warned us not to touch}.', 'warned us not touch': '{to} eksik: {not to touch}.', 'warned us to touch': 'Dokunmamanızı söyledi: {not to touch}.', 'warned we not to touch': 'Kişi nesne biçiminde: {us}.' },
-        tr: 'Dedi! Bitkilere dokunmamamız için bizi uyardı. Mina dinlemedi.', neden: '{warn} + kişi + {not to} + yalın fiil.', ipucu: ['{warned} + kişi + {not} + {to} + ...'] },
+        tr: 'Dedi! Bitkilere dokunmamamız için bizi uyardı. Mina dinlemedi.', neden: 'Rehber dokunmamanız için uyardı. Uyarılan kişi araya girer, yasaklanan iş {not to} ile gelir.', ipucu: ['{warned} + kişi + {not} + {to} + ...'] },
       { id: 'o7', tur: 'diz', durum: 'Kedinin gözü masadaki balıkta. Kapıdan çıkarken sesleniyorsun.', tr: 'Kedinin masaya çıkmasına izin verme!', parca: ['Don’t', 'let', 'the cat', 'get', 'on the table!'], sahte: ['to get', 'allow'],
-        neden: '{let} + kişi (ya da kedi) + yalın fiil.', ipucu: ['{let} yanında {to} olur mu?'] }
+        neden: '{let} izin verir ve arkasındaki fiil yalın kalır. İzin alanın insan olması gerekmez, kedi de olur.', ipucu: ['{let} yanında {to} olur mu?'] }
     ],
 
     zor: [

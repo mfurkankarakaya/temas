@@ -79,7 +79,7 @@
         tani: { coffee: '{from this machine} onu belli etti: {The coffee}.', 'a coffee': 'Bir fincan değil, bu makinenin kahvesi: {The coffee}.', 'the coffees': 'Tadı tekil: {tastes}. {The coffee}.' },
         tr: 'Bu makinenin kahvesi çorap gibi.', neden: 'Arkadaki söz ({from this machine}) hangi kahve olduğunu söylüyor.', ipucu: ['Dünyadaki bütün kahveler mi?', 'Arkadan gelen söz neyi belirliyor?'] },
       { id: 'n4', tur: 'diz', durum: 'Büyükannen pencereden dışarı bakıp iç çekti, sonra gülümsedi.', tr: 'Hayat kısa ama güzel.', parca: ['Life', 'is short', 'but', 'beautiful.'], sahte: ['The life', 'are short'],
-        neden: 'Genel olarak hayat: yalın.', ipucu: ['Kimin hayatı? Herkesin.', 'Büyük sözler yalın gelir.'] },
+        neden: 'Belli bir hayattan değil, genel olarak hayattan söz ediyor. Genel anlam yalın kalır: {life}.', ipucu: ['Kimin hayatı? Herkesin.', 'Büyük sözler yalın gelir.'] },
       { id: 'n5', tur: 'sec', durum: 'Gece ikide duvarın arkasından yine trompet sesi.', cumle: '___ next door never sleep!',
         secenek: ['The people', ['People', 'Bütün insanlar değil, yan komşular: {The people next door}.'], ['A people', '{people} çoğul, {a} almaz: {The people}.']],
         tr: 'Yan komşular hiç uyumuyor!', neden: '{next door} grubu belirledi: {the}.', ipucu: ['Hangi insanlar? Cümle söylüyor mu?', 'Belirleyen söz varsa ...'] },
@@ -88,7 +88,7 @@
         tr: 'İnsanların çoğu pizzayı balla yemez Kerem.', neden: 'Genel: {most} + isim, araya hiçbir şey girmez.', ipucu: ['“İnsanların çoğu”: {of} gerekir mi?', 'İki kelime yeter.'] },
       { id: 'n7', tur: 'sec', durum: 'Sofrada kâse masanın öbür ucunda, Sam’in önünde.', cumle: 'Sam, could you pass me ___?',
         secenek: ['the olives', ['olives', 'Sofradaki kâseyi istiyorsun, bütün zeytinleri değil: {the olives}.'], ['an olives', '{an} çoğulla gelmez: {the olives}.']],
-        tr: 'Sam, zeytinleri uzatır mısın?', neden: 'Masadaki belli zeytinler: {the}.', ipucu: ['Hangi zeytinler? Sam görüyor mu?', 'Ortamda belli olan şey ...'] },
+        tr: 'Sam, zeytinleri uzatır mısın?', neden: 'Hangi zeytinler olduğu ortada: Sam’in önündeki kâse. Belli olan şey {the} alır.', ipucu: ['Hangi zeytinler? Sam görüyor mu?', 'Ortamda belli olan şey ...'] },
       { id: 'n8', tur: 'diz', durum: 'Deniz’e yeni işini sordun. Yüzü aydınlandı.', tr: 'Birlikte çalıştığım insanlar harika.', parca: ['The people', 'I work with', 'are', 'great.'], sahte: ['Peoples', 'is'],
         neden: '{I work with} hangi insanlar olduğunu söylüyor: {the people}.', ipucu: ['Önce insanlar, sonra hangi insanlar.', '{people} hangi fiille gelir?'] }
     ],
@@ -96,7 +96,7 @@
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'kalip', kok: 'dog', fiil: '? / dog', durum: 'Postacı bahçe kapısında donup kaldı. Köpeğin kuyruk sallıyor.', diyalog: [['Sen', 'Come in! He’s very friendly.'], ['Postacı', 'No, thank you. I’m afraid of ___. All of them!']], cevap: ['dogs'],
         tani: { 'the dogs': '{All of them}: bütün köpekler. Genel: {dogs}.', dog: 'Tür için çoğul: {dogs}.', 'a dog': 'Birinden değil hepsinden: {dogs}.' },
-        tr: 'Yok, teşekkürler. Köpeklerden korkarım. Hepsinden!', neden: 'Bütün tür: yalın çoğul.', ipucu: ['Yalnızca seninkinden mi korkuyor?'] },
+        tr: 'Yok, teşekkürler. Köpeklerden korkarım. Hepsinden!', neden: 'Postacı tek bir köpekten değil, hepsinden korkuyor. Bütün tür yalın çoğulla söylenir: {dogs}.', ipucu: ['Yalnızca seninkinden mi korkuyor?'] },
       { id: 'o2', tur: 'sec', secenekTr: true, durum: 'İki yeni komşu bahçede konuşuyor.', diyalog: [['Ece', 'I don’t like children.'], ['Nora', 'I don’t like the children.']],
         secenek: ['Ece genel konuşuyor, Nora belli çocuklardan söz ediyor.', ['Nora genel konuşuyor, Ece belli çocuklardan söz ediyor.', '{the children}: ikisinin de bildiği çocuklar. Bunu söyleyen Nora.'], ['İkisi de çocuk doktoru olmak istiyor.', 'Meslekten söz eden yok. Fark {the} kelimesinde.']],
         tr: 'Ece: Çocukları sevmem. Nora: O çocukları sevmiyorum.', neden: 'Türkçede ikisi de “çocukları” olur. {the} belli grubu gösterir.', ipucu: ['{the} duyunca “hangileri?” diye sor.'] },

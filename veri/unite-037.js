@@ -64,7 +64,7 @@
         neden: 'Tanımadığın birinden rica: {Could you} + yalın fiil.', ipucu: ['Kibar rica hangi yardımcıyla başlar?', '{Could you} yanında {to} olmaz.'] },
       { id: 'n3', tur: 'sec', durum: 'Misafirin geldi, çay hazır.', cumle: '___ some tea?',
         secenek: ['Would you like', ['Do you like', 'Bu genel zevkini sorar. İkram ederken {Would you like}.'], ['Would you like to', '{some tea} bir isim. {to} yalnızca fiilden önce gelir.']],
-        tr: 'Biraz çay ister misin?', neden: 'İkram: {Would you like} + isim.', ipucu: ['Çayı sevip sevmediğini mi soruyorsun, ikram mı ediyorsun?', '{some tea} fiil mi, isim mi?'] },
+        tr: 'Biraz çay ister misin?', neden: 'Zevkini sormuyor, çay ikram ediyorsun. {Do you like some tea?} bu yüzden ikram sayılmaz.', ipucu: ['Çayı sevip sevmediğini mi soruyorsun, ikram mı ediyorsun?', '{some tea} fiil mi, isim mi?'] },
       { id: 'n4', tur: 'yaz', zaman: 'kalip', kok: 'use', fiil: 'could / I / use', durum: 'Yeni tanıştığın iş arkadaşının şarj aletini ödünç alacaksın.', cumle: 'Excuse me, ___ your charger for a minute?', cevap: ['could I use', 'can I use', 'may I use'],
         kural: 'İzin: {Could I} + yalın fiil.', tani: { 'I could use': 'Soruda {could} öznenin önüne geçer: {could I use}.', 'do I use': '{do I} genel bir düzeni sorar. İzin {could I} ile istenir.' },
         tr: 'Pardon, şarj aletinizi bir dakika kullanabilir miyim?', neden: 'İzin isterken {Could I}; {Can I} biraz daha rahat, {May I} daha resmî.', ipucu: ['İşi sen yapacaksın: {you} mu, {I} mı?', 'Yardımcı fiil öznenin önünde.'] },
@@ -72,13 +72,13 @@
         secenek: ['you could look', ['could you look', 'Soru {Do you think} ile kuruldu. İçeride sıra düz: {you could}.'], ['you could to look', '{could} yanında {to} olmaz.']],
         tr: 'Acaba bu hafta sonu kedime bakabilir misiniz?', neden: '{Do you think} + düz sıra + {could}: en yumuşak rica.', ipucu: ['Soru zaten kuruldu. İçeride özne nerede?', 'Bu kalıpta {can} değil {could} gelir.'] },
       { id: 'n6', tur: 'diz', durum: 'Yeni taşınan Nora’yı evinize çağırıyorsun.', tr: 'Maçı bizimle izlemek ister misin?', parca: ['Would', 'you', 'like', 'to watch', 'the match', 'with us?'], sahte: ['watching'],
-        neden: 'Davet: {Would you like} + {to} + yalın fiil.', ipucu: ['Davet sorusu {Would} ile başlar.', '{like} ardından {to} + fiil.'] },
+        neden: 'Birini davet ediyorsun. Davetin arkasından bir iş gelirse araya {to} girer: {to watch}.', ipucu: ['Davet sorusu {Would} ile başlar.', '{like} ardından {to} + fiil.'] },
       { id: 'n7', tur: 'yaz', zaman: 'kalip', kok: 'like', fiil: 'would / like', durum: 'Bilet gişesindesin. Kibarca iki bilet istiyorsun.', cumle: 'Hello. I ___ two tickets to Bursa, please.', cevap: ['would like'],
         tani: { like: '{I like} “severim” demek. İstek için {I’d like}.', want: 'Anlaşılır ama sert duyulur. Kibar yol {I’d like}.', 'will like': '{I’ll like} “seveceğim” olur. İstek için {I’d like}.' },
-        tr: 'Merhaba. Bursa’ya iki bilet istiyorum, lütfen.', neden: '{I would like} = {I’d like}: kibar istek.', ipucu: ['{I want} yerine ne diyordun?', '{I’d} = {I would}.'] },
+        tr: 'Merhaba. Bursa’ya iki bilet istiyorum, lütfen.', neden: '{I want} gişede sert duyulur. {I would like} aynı isteği kibarca söyler, kısası {I’d like}.', ipucu: ['{I want} yerine ne diyordun?', '{I’d} = {I would}.'] },
       { id: 'n8', tur: 'sec', durum: 'Kalabalık bir kafede boş bir sandalye buldun. Masadakilere soruyorsun.', cumle: 'Is it OK ___ this chair?',
         secenek: ['if I take', ['that I take', 'İzin kalıbı {Is it OK if ...?} ile kurulur.'], ['if I will take', '{if} yarısında {will} kullanılmaz (Ünite 25).']],
-        tr: 'Bu sandalyeyi alsam olur mu?', neden: '{Is it OK if I} + present: “-sam olur mu?”', ipucu: ['“-sam olur mu?” içindeki “-sa” hangi kelime?', '{if} yarısında {will} yok.'] }
+        tr: 'Bu sandalyeyi alsam olur mu?', neden: 'Sandalyeyi henüz almadın, izin istiyorsun: “alsam olur mu?” {if} yarısında {will} değil present gelir.', ipucu: ['“-sam olur mu?” içindeki “-sa” hangi kelime?', '{if} yarısında {will} yok.'] }
     ],
 
     orta: [
@@ -90,17 +90,17 @@
         tr: 'Evet, çok lezzetliydi. Hesabı alabilir miyim, lütfen?', neden: 'Bir şey isterken {Could I have ...?} ya da {Can I get ...?}', ipucu: ['“Alabilir miyim?” Fiil {have}.'] },
       { id: 'o3', tur: 'sec', secenekTr: true, durum: 'Kerem turiste ikramda bulundu, turist şaşırdı.', diyalog: [['Kerem', '{Do you like Turkish delight?} dedim, {Yes, I do} deyip gitti.', 'tr'], ['Mina', 'Sevip sevmediğini sormuşsun, ikram etmemişsin ki.', 'tr']],
         secenek: ['Mina haklı. İkram için {Would you like some Turkish delight?}', ['Kerem haklı, turist kabalık etmiş.', 'Turist soruyu tam cevapladı: seviyorum. İkram edildiğini anlayamadı.'], ['İkisi de değil. {Do you want to like it?} olmalı.', 'Böyle bir kalıp yok. İkramda {Would you like some ...?} kullanılır.']],
-        tr: 'Biraz lokum ister misiniz?', neden: '{Do you like}: zevk. {Would you like}: ikram.', ipucu: ['Turistin cevabı hangi soruya uygun?'] },
+        tr: 'Biraz lokum ister misiniz?', neden: '{Do you like} genel zevki sorar, turist de onu cevapladı. İkram etmek için {Would you like} gerekirdi.', ipucu: ['Turistin cevabı hangi soruya uygun?'] },
       { id: 'o4', tur: 'uret', enAz: 4, durum: 'Nora ilk kez evine geldi. Onu karşıla: bir ikramda bulun, bir yardım teklif et, bir ricada bulun ve onu bir şeye davet et.', diyalog: [['Nora', 'Hi! What a lovely flat!'], ['Sen', '...']],
         olcut: ['İkram {Would you like some}.', 'Davet {Would you like to}.', 'Rica {Could you}, teklif {Can I}.'], ornek: 'Welcome! Can I take your coat? Would you like some coffee? Could you close the door, please? The cat runs out! Would you like to see the garden?' },
       { id: 'o5', tur: 'sec', durum: 'Çocuğunun okul gösterisi var, dörtte çıkman gerek. Müdürle konuşuyorsun.', diyalog: [['Sen', 'Is it all right if I ___ at four today?'], ['Müdür', 'Of course. Enjoy the show!']],
         secenek: ['leave', ['to leave', '{if I} ardından {to} gelmez, present gelir.'], ['will leave', '{if} yarısında {will} kullanılmaz.']],
-        tr: 'Bugün dörtte çıksam olur mu?', neden: '{Is it all right if I} + present.', ipucu: ['{if} yarısının sevdiği zaman hangisiydi?'] },
+        tr: 'Bugün dörtte çıksam olur mu?', neden: 'Dörtte çıkmak ileride bir iş. İzin sorusunun {if} yarısında yine de present gelir: {leave}.', ipucu: ['{if} yarısının sevdiği zaman hangisiydi?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'join', fiil: 'would / you / like / join', durum: 'Ekipçe yemeğe çıkıyorsunuz. Yeni gelen Sam masasında yalnız.', diyalog: [['Sen', 'We’re going out for lunch. ___ us?'], ['Sam', 'I’d love to, thanks!']], cevap: ['Would you like to join', 'Do you want to join'],
         tani: { 'would you like join': '{like} ile fiil arasında {to} gerekir: {Would you like to join}.', 'do you like to join': 'Bu genel zevki sorar. Davet: {Would you like to join}.' },
         tr: 'Öğle yemeğine çıkıyoruz. Bize katılmak ister misin?', neden: 'Davet: {Would you like to} + yalın fiil. Arkadaş arasında {Do you want to} da olur.', ipucu: ['Sam {I’d love to} dedi. İçinde bir {to} saklı.'] },
       { id: 'o7', tur: 'diz', durum: 'Kursta yeni tanıştığın birinden kitabını rica edeceksin.', tr: 'Acaba kitabını ödünç alabilir miyim?', parca: ['Do you think', 'I', 'could', 'borrow', 'your book?'], sahte: ['can'],
-        neden: '{Do you think I could ...?}: düz sıra ve {could}.', ipucu: ['Bu kalıpta {can} mi, {could} mu yer alıyordu?'] }
+        neden: 'Soruyu {Do you think} kurdu, içerideki cümle düz kalır. {could} da ricayı yumuşatır.', ipucu: ['Bu kalıpta {can} mi, {could} mu yer alıyordu?'] }
     ],
 
     zor: [

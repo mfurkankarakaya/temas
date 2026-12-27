@@ -74,7 +74,7 @@
         neden: 'Şaşırtan kişi özne: {Even my mum}. “Bile” İngilizcede kişinin önünde.', ipucu: ['Şaşırtan kişi kim?', '“Bile” onun önüne geçiyor.'] },
       { id: 'n5', tur: 'sec', durum: 'Kar fırtınası var. Komşun şort ve terlikle çöpü çıkarıyor.', cumle: 'He wears shorts ___ it’s snowing!',
         secenek: ['even when', ['even', '{even} iki cümleyi tek başına bağlamaz. “Yağarken bile”: {even when}.'], ['even than', '{than} karşılaştırır. “Yağarken bile”: {even when}.']],
-        tr: 'Kar yağarken bile şort giyer!', neden: '{even when} + cümle: “-ken bile”.', ipucu: ['Arkada tam bir cümle var: özne + fiil.', '“-ken bile”: iki kelime.'] },
+        tr: 'Kar yağarken bile şort giyer!', neden: 'Kar yağarken şort giymesi şaşırtıyor. {even} bu şaşkınlığı, {when} zamanı söyler: “-ken bile”.', ipucu: ['Arkada tam bir cümle var: özne + fiil.', '“-ken bile”: iki kelime.'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'even', fiil: 'even / know', durum: 'İnternette seni takip eden biri sokakta kahkahalarla sarıldı.', cumle: 'I don’t ___ his name!', cevap: ['even know'],
         tani: { 'know even': '{even} fiilin önünde: {even know}.', 'also know': '“Bile” {even}: {even know}.', know: '“Bile”yi de söyle: {even know}.', 'even knows': '{don’t} yanında yalın fiil: {even know}.' },
         tr: 'Adını bile bilmiyorum!', neden: '{don’t} + {even} + yalın fiil: en küçük bilgi bile yok.', ipucu: ['Olumsuz yardımcı önde, “bile” arkada.', '{don’t} yanında fiil yalın.'] },
@@ -102,7 +102,7 @@
         tr: 'Bana patatesle ödeseler bile!', neden: '{even if} + {-ed}: hayali koşul, sonuç değişmiyor.', ipucu: ['Sorunun içinde bir {if} var. Cevap ona yaslanıyor.'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'even', fiil: 'have / not / even / start', durum: 'Öğretmen kapıda. Ödev iki hafta önce verilmişti, sayfa bembeyaz.', diyalog: [['Öğretmen', 'Have you finished your project?'], ['Sen', 'Finished? I ___ it!']], cevap: ['haven’t even started'],
         tani: { 'even have not started': '{even} {haven’t} kelimesinin arkasında: {haven’t even started}.', 'have not started even': '{even} fiilin önünde: {haven’t even started}.', 'have not even start': '{haven’t} yanında üçüncü biçim: {started}.', 'did not even start': 'Bugüne bağlı: {haven’t even started}.' },
-        tr: 'Bitirmek mi? Daha başlamadım bile!', neden: '{haven’t} + {even} + üçüncü biçim: “-medim bile”.', ipucu: ['Olumsuz yardımcı, “bile”, üçüncü biçim. Bu sırayla.'] },
+        tr: 'Bitirmek mi? Daha başlamadım bile!', neden: 'Bitirmek ne kelime, başlamadı bile. {even}, {haven’t} ile fiilin arasına girer.', ipucu: ['Olumsuz yardımcı, “bile”, üçüncü biçim. Bu sırayla.'] },
       { id: 'o7', tur: 'diz', durum: 'Kedinin tatil fotoğrafları: plajda, uçakta, lokantada.', tr: 'Kedimin bile benden çok takipçisi var!', parca: ['Even', 'my cat', 'has', 'more followers', 'than me!'], sahte: ['Also', 'more even'],
         neden: 'Şaşırtan özne kedi: {Even my cat}. Karşılaştırma ardında.', ipucu: ['Şaşırtan kim? “Bile” önünde.'] }
     ],

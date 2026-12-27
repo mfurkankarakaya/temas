@@ -88,13 +88,13 @@
         tr: 'Deniz’i yazdan beri görmedim.', neden: 'Yazdan bugüne hiç: {haven’t} + {seen}.', ipucu: ['{I} ile {haven’t}.', '{see} fiilinin üçüncü biçimi {saw} değil.'] },
       { id: 'n8', tur: 'sec', durum: 'Bu köyde doğdun, hiç ayrılmadın.', cumle: 'I ___ in this village.',
         secenek: ['have always lived', ['am always living', '{am always -ing} bir yakınma tonu taşır. Burada bütün hayatını anlatıyorsun.'], ['have always been living', '{always} bütün dönemi tek parça sayar. Bu yüzden {-ing} kullanılmaz.']],
-        tr: 'Hep bu köyde yaşadım.', neden: '{always} ile {have} + üçüncü biçim: {have always lived}.', ipucu: ['{live} iki biçimi de alırdı, ama burada {always} var.', '{always} yanında {-ing} istemez.'] }
+        tr: 'Hep bu köyde yaşadım.', neden: '{always} doğduğun günden bugüne bütün zamanı kapsar. Böyle bir bütünde {-ing} gelmez: {have always lived}.', ipucu: ['{live} iki biçimi de alırdı, ama burada {always} var.', '{always} yanında {-ing} istemez.'] }
     ],
 
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'perfect', kok: 'know', fiil: 'have / know', durum: 'Nora sana kuzenini soruyor. Meğer onu çok eskiden tanıyorsun.', diyalog: [['Nora', 'Do you know my cousin Sam?'], ['Sen', 'Of course! I ___ him for years.'], ['Nora', 'What a small world!']], cevap: ['have known'],
         tani: { 'have been knowing': 'Süreyi doğru gördün. {know} durum fiili olduğu için {-ing} almaz: {have known}.', know: 'Yalnızca bugün için yeterdi. {for years} geriye uzanıyor: {have known}.' },
-        tr: 'Tabii ki! Onu yıllardır tanıyorum.', neden: 'Süre + durum fiili: {have known}.', ipucu: ['Nora {Do you know} dedi. Süre eklenince fiil nasıl değişir?'] },
+        tr: 'Tabii ki! Onu yıllardır tanıyorum.', neden: 'Tanışıklık yıllar önce başladı, bugün de sürüyor. {know} durum fiili olduğu için {-ing} almaz: {have known}.', ipucu: ['Nora {Do you know} dedi. Süre eklenince fiil nasıl değişir?'] },
       { id: 'o2', tur: 'yaz', zaman: 'perfect', kok: 'be', fiil: 'you / have / be', durum: 'Sam et yemediğini söylüyor. Ne zamandır böyle olduğunu sor.', diyalog: [['Sam', 'No meat for me, thanks. I’m a vegetarian.'], ['Sen', 'Oh, how long ___ a vegetarian?'], ['Sam', 'Since I was twelve.']], cevap: ['have you been'],
         tani: { 'are you': '{are} yalnızca bugünü gösterir. {How long} geçmişten bugüne uzanan süreyi istiyor.' },
         tr: 'Ne zamandır vejetaryensin?', neden: 'Sam {since} ile cevap veriyor: {have you been}.', ipucu: ['Sam’in cümlesindeki {am} soruda hangi hâle girer?'] },

@@ -74,7 +74,7 @@
       gecmis: ['We [spent|spend] a *nice* evening together.', 'Birlikte güzel bir akşam geçirdik.'], gelecek: ['It [will be|be] *nice* to see you again.', 'Seni yeniden görmek güzel olacak.'] } },
     { id: 'amount', en: 'amount', tr: 'miktar, tutar', tur: 'isim', sira: 507, bicim: 'amount, amounts', not: 'Sayılmayanlarla {a large amount of money}, sayılanlarla {a large number of people}. Faturadaki toplam da {amount}.', cumle: {
       genis: ['He [puts|put] a huge *amount* of sugar in his tea.', 'Çayına inanılmaz miktarda şeker atar.'], simdi: ['She [is checking|check] the *amount* on the bill.', 'Hesaptaki tutarı kontrol ediyor.'],
-      gecmis: ['We [used|use] the wrong *amount* of flour.', 'Unun miktarını tutturamadık.'], gelecek: ['The *amount* [will depend|depend] on the size.', 'Miktar büyüklüğe bağlı olacak.'] } },
+      gecmis: ['We [used|use] the wrong *amount* of flour.', 'Yanlış miktarda un kullandık.'], gelecek: ['The *amount* [will depend|depend] on the size.', 'Miktar büyüklüğe bağlı olacak.'] } },
     { id: 'improve', en: 'improve', tr: 'geliştirmek, düzelmek', tur: 'fiil', sira: 508, bicim: 'improve / improves, improving, improved', not: 'Hem “geliştirmek” hem “gelişmek”: {I improved my English. My English improved.} İsmi {improvement}. Hastanın düzelmesi {get better}.', cumle: {
       genis: ['Salt [improves|improve] almost everything.', 'Tuz neredeyse her şeyi güzelleştirir.'], simdi: ['Your pronunciation [is improving|improve].', 'Telaffuzun gelişiyor.'],
       gecmis: ['The weather [improved|improve] in the afternoon.', 'Hava öğleden sonra düzeldi.'], gelecek: ['One hour a day [will improve|improve] your English.', 'Günde bir saat İngilizceni geliştirir.'] } }

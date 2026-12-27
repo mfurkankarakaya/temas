@@ -76,7 +76,7 @@
         neden: '{carry on} + {-ing}: ara verilen işe devam etmek.', ipucu: ['“Sürdürmek”: {on} ailesinden.', 'Arkasındaki fiil hangi eki alır?'] },
       { id: 'n5', tur: 'sec', durum: 'Işıklar mavi mavi yanıyor. Bütün mahalle pencerede.', cumle: 'What’s going ___ out there? Is it a party?',
         secenek: ['on', ['off', '{go off} alarmın çalması. Olmak, dönmek: {go on}.'], ['up', '{go up} yükselmek. Neler oluyor: {going on}.']],
-        tr: 'Orada neler oluyor? Parti mi var?', neden: '{What’s going on?} = {What’s happening?}', ipucu: ['Bir şeyler sürüyor, sen merak ediyorsun.', 'Olay akıp gidiyor, bitmedi.'] },
+        tr: 'Orada neler oluyor? Parti mi var?', neden: 'Dışarıda bir şey sürüyor, sen ne olduğunu merak ediyorsun. {on} o süren işi gösterir.', ipucu: ['Bir şeyler sürüyor, sen merak ediyorsun.', 'Olay akıp gidiyor, bitmedi.'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'tell', fiil: 'told / him / off', durum: 'Müzede Mina çocukla konuşuyor. Çocuğun parmağında yaş boya var.', cumle: 'The guard ___ for touching the painting.', cevap: ['told him off'],
         tani: { 'told off him': 'Zamir ortaya girer: {told him off}.', 'told him': '{told him} ona söyledi. Azarlamak: {told him off}.', 'tell him off': 'Olay geçmişte: {told him off}.', 'told him out': 'Azarlamak: {tell off}.' },
         tr: 'Tabloya dokunduğu için görevli onu azarladı.', neden: '{tell somebody off (for)}: azarlamak. Kişi ortada.', ipucu: ['{tell} tek başına “söylemek”. Küçük kelime onu sertleştirir.', 'Zamirin yeri belli.'] },

@@ -49,7 +49,7 @@
         { ad: 'none', ac: 'Neyin hiçi olduğu belli.', gunluk: [['I wanted some cake, but there was none left.', 'Pasta istedim ama hiç kalmamıştı.']], kariyer: [['None of the printers work.', 'Yazıcıların hiçbiri çalışmıyor.']] },
         { ad: 'nobody, no one', ac: 'Fiil olumlu ve tekil.', gunluk: [['Nobody told me!', 'Kimse bana söylemedi!'], ['Nobody cooks like my mother.', 'Kimse annem gibi yemek yapamaz.']], kariyer: [['No one’s at reception.', 'Danışmada kimse yok.']] },
         { ad: 'nothing', ac: 'Kısa cevaplarda çok yaşar.', gunluk: [['“What’s wrong?” “Nothing.”', '“Neyin var?” “Hiçbir şey.”']], kariyer: [['There’s nothing in the contract about holidays.', 'Sözleşmede tatille ilgili hiçbir şey yok.']] },
-        { ad: 'nowhere', ac: 'Hiçbir yer.', gunluk: [['There’s nowhere to sit.', 'Oturacak yer yok.'], ['The cat was nowhere in the house.', 'Kedi evin hiçbir yerinde yoktu.']], kariyer: [['This plan is going nowhere.', 'Bu plan hiçbir yere varmıyor.']] }
+        { ad: 'nowhere', ac: '“Hiçbir yer” demek. Olumsuzluğu kendi taşır, yanındaki fiil olumlu kalır.', gunluk: [['There’s nowhere to sit.', 'Oturacak yer yok.'], ['The cat was nowhere in the house.', 'Kedi evin hiçbir yerinde yoktu.']], kariyer: [['This plan is going nowhere.', 'Bu plan hiçbir yere varmıyor.']] }
       ],
       yazim: [
         ['no one', 'İki ayrı kelime yazılır. nobody ise bitişik.'],
@@ -70,7 +70,7 @@
         tr: 'Bu akşam televizyonda hiçbir şey yok.', neden: '{There’s nothing}: olumsuzluk tek kelimede, fiil olumlu.', ipucu: ['{nothing}: {no} + {thing}.', 'Kumandayı neden attı sence?'] },
       { id: 'n2', tur: 'sec', durum: 'Kahvaltı hazırlıyorsun, sepet boş, fırın kapalı.', cumle: 'Bad news. There’s ___ bread.',
         secenek: ['no', ['none', 'Arkasında isim var: {no bread}. {none} tek başına durur.'], ['not', 'İsimden önce {no} gelir: {no bread}.']],
-        tr: 'Kötü haber. Ekmek yok.', neden: '{no} + isim: {There’s no bread = There isn’t any bread}.', ipucu: ['Boşluğun hemen arkasında bir isim var.', '{None} tek başına yaşar.'] },
+        tr: 'Kötü haber. Ekmek yok.', neden: 'Sepet boş, hiç ekmek yok. {no} ismin hemen önüne gelir ve olumsuzluğu tek başına taşır.', ipucu: ['Boşluğun hemen arkasında bir isim var.', '{None} tek başına yaşar.'] },
       { id: 'n3', tur: 'yaz', zaman: 'kalip', kok: 'body', fiil: '? + body', durum: 'Kapıyı açtın, sokak bomboş. Zile basıp kaçmışlar.', cumle: 'That’s strange. There’s ___ here.', cevap: ['nobody', 'no one'],
         tani: { anybody: '{There’s} olumlu, olumsuzu kelime taşımalı: {nobody}.', somebody: 'Sokak bomboş: {nobody}.', none: 'Kişi için {nobody}. {none} neyin hiçi olduğu belliyken gelir.', nothing: 'Bir kişi bekliyordun: {nobody}.', 'no body': 'Tek kelime: {nobody}.' },
         tr: 'Tuhaf. Burada kimse yok.', neden: 'Fiil olumlu, olumsuzu {nobody} taşıyor.', ipucu: ['Cümlede {not} yok. Olumsuzu kim taşıyacak?', '{no} + “beden, kişi”.'] },

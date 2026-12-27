@@ -45,9 +45,9 @@
       kullanim: [
         { ad: 'Yüze bakıp anlamak', ac: '{You look as if ...}', gunluk: [['You look as if you haven’t slept.', 'Uyumamış gibisin.']], kariyer: [['You sound as if you’ve got a cold.', 'Nezle olmuş gibi geliyor sesin.']] },
         { ad: 'Durumu okumak', ac: '{It looks as if ...}: “galiba”.', gunluk: [['It looks as if the party’s over.', 'Parti bitmiş galiba.']], kariyer: [['It looks as if we’ll finish early.', 'Erken bitireceğiz gibi görünüyor.']] },
-        { ad: 'Konuşma dili', ac: '{like} + cümle.', gunluk: [['I feel like I’ve been here before.', 'Buraya daha önce gelmiş gibiyim.']], kariyer: [['It sounds like they’ve agreed.', 'Anlaşmışlar gibi görünüyor.']] },
+        { ad: 'Konuşma dili', ac: 'Konuşurken {as if} yerine {like} + cümle duyarsın; resmî yazıda {as if} daha güvenlidir.', gunluk: [['I feel like I’ve been here before.', 'Buraya daha önce gelmiş gibiyim.']], kariyer: [['It sounds like they’ve agreed.', 'Anlaşmışlar gibi görünüyor.']] },
         { ad: 'Sanki öyleymiş gibi', ac: 'Gerçek değil: geçmiş biçim.', gunluk: [['Don’t look at me as if I were a thief!', 'Hırsızmışım gibi bakma bana!']], kariyer: [['He speaks as if he owned the place.', 'Yerin sahibiymiş gibi konuşuyor.']] },
-        { ad: 'Kısa ve net', ac: 'Sıfat yeter.', gunluk: [['That smells amazing!', 'Harika kokuyor!']], kariyer: [['The plan sounds good.', 'Plan kulağa iyi geliyor.'], ['You look busy. I’ll come back.', 'Meşgul görünüyorsun. Sonra gelirim.']] }
+        { ad: 'Kısa ve net', ac: 'Arkasından isim ya da cümle gelmiyorsa {like} gerekmez, sıfat yeter.', gunluk: [['That smells amazing!', 'Harika kokuyor!']], kariyer: [['The plan sounds good.', 'Plan kulağa iyi geliyor.'], ['You look busy. I’ll come back.', 'Meşgul görünüyorsun. Sonra gelirim.']] }
       ],
       yazim: [
         ['as if / as though', 'İkisi aynı. as though yazıda biraz daha şık.'],
@@ -68,7 +68,7 @@
         tr: 'Tatile ihtiyacın var gibi görünüyorsun.', neden: '{look as if} + cümle: yüzden okunan bir tahmin.', ipucu: ['{as if} iki kelime birlikte: “sanki”.', '{need}: neye ihtiyacın var?'] },
       { id: 'n2', tur: 'sec', durum: 'Fotoğrafta çocukluğun. Eşin albümü kapattı, güldü.', cumle: 'You look ___ your sister in this one!',
         secenek: ['like', ['as', 'Görünüş + isim: {look like}. {as} burada “olarak” derdi.'], ['as if', '{as if} cümle ister. Arkada isim var: {like}.']],
-        tr: 'Bunda kız kardeşine benziyorsun!', neden: '{look like} + isim: benzemek.', ipucu: ['{your sister}: isim mi, cümle mi?', 'Benzemek için iki kelimelik fiil.'] },
+        tr: 'Bunda kız kardeşine benziyorsun!', neden: 'Arkada bir kişi var, sıfat değil. {look} ile isim arasına {like} girer: {look like your sister}.', ipucu: ['{your sister}: isim mi, cümle mi?', 'Benzemek için iki kelimelik fiil.'] },
       { id: 'n3', tur: 'yaz', zaman: 'kalip', kok: 'look', fiil: 'look / happy', durum: 'Ece telefonu kapattı, sessizce zıplıyor.', cumle: 'You ___! What did they say?', cevap: ['look happy', 'look so happy', 'look very happy'],
         tani: { 'look like happy': 'Sıfatla köprü yok: {look happy}.', 'look happily': '{look} burada “görünmek”, sıfat ister: {look happy}.', 'are look happy': 'Tek fiil yeter: {look happy}.', 'look as happy': 'Sıfat doğrudan: {look happy}.' },
         tr: 'Mutlu görünüyorsun! Ne dediler?', neden: 'Arkada yalnızca sıfat var, köprü gerekmez: {look happy}.', ipucu: ['Sıfatla “gibi” gerekmez.', '“Görünmek” fiili + sıfat.'] },
@@ -76,15 +76,15 @@
         neden: 'Arkada tam cümle var: {as if} + {it’s going to rain}.', ipucu: ['Arkada özne ve fiil var.', '{as} tek başına yetmez.'] },
       { id: 'n5', tur: 'sec', durum: 'Nora yeni aldığı peyniri uzattı. Koku odayı ele geçirdi.', cumle: 'It smells ___ old socks!',
         secenek: ['like', ['as', 'Duyu fiili + isim için {like}.'], ['as if', '{as if} cümle ister. {old socks} isim: {like}.']],
-        tr: 'Eski çorap gibi kokuyor!', neden: '{smell} + {like} + isim: “gibi kokmak”.', ipucu: ['{old socks}: isim.', 'Duyu fiillerinin yanındaki “gibi”.'] },
+        tr: 'Eski çorap gibi kokuyor!', neden: 'Peynir çorap değil, onun gibi kokuyor. Arkada isim olunca {smell} yanına {like} ister.', ipucu: ['{old socks}: isim.', 'Duyu fiillerinin yanındaki “gibi”.'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'see', fiil: 'as if / you / see', durum: 'Kardeşin mutfaktan bembeyaz döndü, ağzı açık.', cumle: 'You look ___ a ghost! What happened?', cevap: ['as if you have seen', 'like you have seen', 'as though you have seen', 'as if you saw', 'like you saw'],
         tani: { 'as if you see': 'Görme çoktan oldu, yüzünde izi var: {as if you’ve seen}.', 'as you have seen': '{if} düşmüş: {as if you’ve seen}.', 'like as if you have seen': '“Gibi” iki kere: {as if you’ve seen}.' },
-        tr: 'Hayalet görmüş gibisin! Ne oldu?', neden: '{look as if} + {have} + üçüncü biçim: “-müş gibi”.', ipucu: ['“Gör-müş gibi”: iz bugüne kalmış.', 'Köprü iki kelime, sonra özne ve {have}.'] },
+        tr: 'Hayalet görmüş gibisin! Ne oldu?', neden: 'Hayalet görmedi, görmüş gibi duruyor. Arkada özneli bir cümle varsa benzetmeyi {as if} kurar.', ipucu: ['“Gör-müş gibi”: iz bugüne kalmış.', 'Köprü iki kelime, sonra özne ve {have}.'] },
       { id: 'n7', tur: 'sec', durum: 'Sam beş kilo pirinç taşıyarak merdivenden çıktı. Yüzü mosmor.', cumle: 'You sound ___ you’ve run a marathon!',
         secenek: ['as if', ['as', 'Arkada tam cümle var, {as} tek başına “sanki” demez: {as if}.'], ['as like', '{as} ile {like} yan yana gelmez: {as if}.']],
         tr: 'Maraton koşmuş gibi soluyorsun!', neden: 'Arkada özne ve fiil var, köprü iki kelime: {sound as if you’ve run}.', ipucu: ['{you’ve run}: özne ve fiil var.', '“Sanki” iki kelime.'] },
       { id: 'n8', tur: 'diz', durum: 'Deniz masajdan döndü, yüzünde aptal bir gülümseme.', tr: 'Kendimi yeni bir insan gibi hissediyorum.', parca: ['I feel', 'like', 'a new', 'person.'], sahte: ['as if', 'than'],
-        neden: '{feel like} + isim. Cümle olsaydı {as if}.', ipucu: ['{a new person}: isim.', '“Gibi” için hangi köprü?'] }
+        neden: 'Arkada bir isim var: {a new person}. İsimle {like}, cümleyle {as if} gelir.', ipucu: ['{a new person}: isim.', '“Gibi” için hangi köprü?'] }
     ],
 
     orta: [
@@ -101,7 +101,7 @@
         olcut: ['Bir {look} + sıfat.', 'Bir {look / sound / smell like} + isim.', 'İki {as if / like} + cümle.'], ornek: 'It looks as if somebody left in a hurry. The table looks sad. That lamp looks like a giraffe. It feels as if someone’s watching us from the photo. Is that a cup of tea? It looks like it’s still warm! It sounds crazy, but I think your cat lives there without you. Does the kitchen smell like fish?' },
       { id: 'o5', tur: 'sec', durum: 'Araba garajda homurdandı, sustu. Tamirci kaşını kaldırdı.', diyalog: [['Tamirci', 'What’s it doing?'], ['Mina', 'It sounds ___ it’s coughing.']],
         secenek: ['as though', ['like though', '{though} yanında {as}: {as though}. {like} tek başına olurdu.'], ['though', '{though} tek başına “yine de” der. “Sanki”: {as though}.']],
-        tr: 'Öksürüyormuş gibi ses çıkarıyor.', neden: '{as though} = {as if}: arkada cümle.', ipucu: ['{though} yanında hangi kelimeyle “sanki” olur?'] },
+        tr: 'Öksürüyormuş gibi ses çıkarıyor.', neden: 'Araba öksürmez, öksürüyor gibi ses çıkarıyor. Arkada özneli bir cümle olduğu için {as though} gelir.', ipucu: ['{though} yanında hangi kelimeyle “sanki” olur?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'meet', fiil: 'as if / we / never / meet', durum: 'Eski sevgilin düğünde sana elini uzatıp adını söyledi. Dört yıl birlikteydiniz.', diyalog: [['Deniz', 'What did he do?'], ['Sen', 'He said hello ___ before!']], cevap: ['as if we had never met', 'as though we had never met', 'like we had never met'],
         tani: { 'as if we have never met': 'Hikâye geçmişte, üstelik gerçek değil: {had never met}.', 'as if we never met': 'Bir adım geriye: {had never met}.', 'as we had never met': '{if} düşmüş: {as if we had never met}.', 'as if we had never meet': '{had} yanında üçüncü biçim: {met}.' },
         tr: 'Daha önce hiç tanışmamışız gibi merhaba dedi!', neden: 'Gerçek olmayan geçmiş: {as if} + {had} + üçüncü biçim.', ipucu: ['Gerçek değil, hem de o andan önce: {had}.'] },

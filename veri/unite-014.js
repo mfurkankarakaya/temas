@@ -76,7 +76,7 @@
         neden: 'Ay sürüyor, dönem açık: {hasn’t rained}.', ipucu: ['Ay bitti mi?', 'Açık dönemin olumsuzu {hasn’t} ile kurulur.'] },
       { id: 'n6', tur: 'sec', durum: 'Saat akşamın beşi. Sabahı soruyorsun.', cumle: '___ Kerem this morning?',
         secenek: ['Did you see', ['Have you seen', 'Saat on bir olsaydı uygundu. Akşam beşte sabahın kapısı kapandı.'], ['Do you see', 'Yalın biçim genel düzeni ya da şu anı sorar.']],
-        tr: 'Bu sabah Kerem’i gördün mü?', neden: 'Sabah bitti: {Did you see}.', ipucu: ['Saat kaç? Sabah hâlâ sürüyor mu?', 'Kapanan dönemin sorusu {did} ile.'] },
+        tr: 'Bu sabah Kerem’i gördün mü?', neden: 'Saat beş olduğuna göre sabahın kapısı kapandı. Bitmiş dönem {did} ister.', ipucu: ['Saat kaç? Sabah hâlâ sürüyor mu?', 'Kapanan dönemin sorusu {did} ile.'] },
       { id: 'n7', tur: 'yaz', zaman: 'perfect', kok: 'live', fiil: 'have / live', durum: 'Bu daireye 2012’de taşındınız, hâlâ buradasınız.', cumle: 'We ___ in this flat since 2012, and we love it.', cevap: ['have lived', 'have been living'],
         tr: '2012’den beri bu dairede yaşıyoruz ve onu seviyoruz.', neden: '{since 2012}: dönem açık. {have lived} ya da {have been living}.', ipucu: ['{since} bugüne uzanır.', '{We} + {have} + üçüncü biçim.'] },
       { id: 'n8', tur: 'sec', durum: 'Amcan yıllar önce kesin dönüş yaptı.', cumle: 'My uncle ___ in Germany from 1980 to 1995.',
@@ -90,7 +90,7 @@
         tr: 'Evet, iki yıl önce gittim.', neden: 'Soru deneyimi, cevap tarihi söylüyor: {went}.', ipucu: ['{two years ago} hangi zamanı istiyor?'] },
       { id: 'o2', tur: 'yaz', zaman: 'gecmis', kok: 'start', fiil: 'you / start', durum: 'Kerem kalın bir romanı bitirmiş. Şaşırdın.', diyalog: [['Kerem', 'I’ve finished the book!'], ['Sen', 'Already? When ___ it?'], ['Kerem', 'On Saturday.']], cevap: ['did you start'],
         tani: { 'have you started': '{When} bitmiş bir an sorar. Kerem de bir gün söylüyor: {did you start}.' },
-        tr: 'Hemen mi? Ne zaman başlamıştın?', neden: '{When} + bitmiş an: {did you start}.', ipucu: ['Kerem’in cevabı takvimde bir gün.'] },
+        tr: 'Hemen mi? Ne zaman başlamıştın?', neden: '{When} başladığı anı sorar ve o an çoktan geçti. Bitmiş an {did} ile sorulur.', ipucu: ['Kerem’in cevabı takvimde bir gün.'] },
       { id: 'o3', tur: 'sec', secenekTr: true, durum: 'Saat 16.00. Posta kutusuna bakan iki arkadaş konuşuyor. Şu an hangisi uygun?', diyalog: [['Ece', 'I haven’t seen the postman this morning.'], ['Deniz', 'I didn’t see the postman this morning.']],
         secenek: ['Deniz’inki. Öğleden sonra olduğuna göre sabah kapandı.', ['Ece’ninki. Aynı günün içinde olduğumuz için dönem açık sayılır.', 'Gün açık, ama cümle {this morning} diyor. Dönem gün değil, sabah.'], ['Fark yok. {this morning} her saatte aynı biçimi alır.', 'Seçimi saat yapar. Ece’nin cümlesi öğleden önce doğru olurdu.']],
         tr: 'Bu sabah postacıyı görmedim.', neden: 'Dönem söylendiği anda sürüyorsa perfect, bittiyse past simple.', ipucu: ['Saat 16.00’da sabah hâlâ sürüyor mu?'] },
@@ -98,12 +98,12 @@
         olcut: ['Geçen hafta için past simple, bu hafta için {have/has}.', 'Bir olumsuz cümlem var.', 'Hangi dönemin açık olduğunu düşünerek seçtim.'], ornek: 'I was ill last week, and I didn’t leave the house. This week I’ve worked every day. I’ve already written two reports. I haven’t had time to rest.' },
       { id: 'o5', tur: 'sec', durum: 'Müdür dünkü aramaları soruyor.', diyalog: [['Müdür', 'How many calls ___ yesterday?'], ['Sen', 'About twenty.']],
         secenek: ['did you make', ['have you made', 'Bugünü soruyor olsaydı uygundu. {yesterday} kapanmış bir gün.'], ['do you make', 'Yalın biçim genel düzeni sorar.']],
-        tr: 'Dün kaç görüşme yaptın?', neden: '{yesterday}: {did} + özne + yalın fiil.', ipucu: ['{yesterday} açık mı, kapalı mı?'] },
+        tr: 'Dün kaç görüşme yaptın?', neden: '{yesterday} kapanmış bir gün. Kaç tane olduğunu sorsan bile soruyu {did} kurar.', ipucu: ['{yesterday} açık mı, kapalı mı?'] },
       { id: 'o6', tur: 'yaz', zaman: 'gecmis', kok: 'play', durum: 'Okuldayken altı yıl basketbol oynadın, sonra bıraktın.', diyalog: [['Sam', 'Do you do any sport?'], ['Sen', 'Not now, but I ___ basketball for six years at school.']], cevap: ['played'],
         tani: { 'have played': '{for six years} perfect ile de gelir, ama bu dönem okulda kapandı: {played}.', 'have been playing': 'Bu, hâlâ oynadığını söylerdi. {Not now} dedin: {played}.' },
         tr: 'Şu an yapmıyorum ama okulda altı yıl basketbol oynadım.', neden: '{Not now}: dönem kapandı. {played}.', ipucu: ['{for six years} seni yanıltmasın. Hâlâ oynuyor musun?'] },
       { id: 'o7', tur: 'diz', durum: 'Ablan sitem ediyor. Kendini savunuyorsun.', tr: 'Bugün onu iki kez aradım ama dün aramadım.', parca: ['I’ve called', 'her', 'twice today,', 'but', 'I didn’t', 'call', 'yesterday.'], sahte: ['called'],
-        neden: '{today} açık: {have called}. {yesterday} kapalı: {didn’t call}.', ipucu: ['İki dönem var. Her birinin fiili ayrı seçilir.'] }
+        neden: 'Bugün henüz bitmedi, kapısı açık: {have called}. Dün kapandı, {have} oraya giremez: {didn’t call}.', ipucu: ['İki dönem var. Her birinin fiili ayrı seçilir.'] }
     ],
 
     zor: [

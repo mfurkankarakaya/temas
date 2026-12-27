@@ -65,7 +65,7 @@
         secenek: ['Hayır, açmamı istemiyor.', ['Evet, istersem açarım, ama gerek yok.', 'O zaman {You needn’t open it} derdi. {mustn’t} kapıyı kapatır.'], ['Evet, mutlaka açmalıyım.', 'O zaman {You must open it} derdi. Olumsuz eki kulağından kaçmış.']],
         tr: 'Bu kutuyu sakın açma.', neden: '{mustn’t}: sakın. {t} okunmaz, bu yüzden {n} sesine dikkat et.', ipucu: ['“masınt” duydun mu, “mast” mı?', '{mustn’t}: serbest mi, yasak mı?'] },
       { id: 'n2', tur: 'diz', durum: 'Sürpriz parti yarın. Kerem hiçbir şey bilmiyor.', tr: 'Kerem’e söylememelisin.', parca: ['You', 'mustn’t', 'tell', 'Kerem.'], sahte: ['needn’t'],
-        neden: 'Söylersen sürpriz bozulur: {mustn’t}.', ipucu: ['Söylersen kötü bir şey olur mu?', 'Sakın: hangi olumsuz?'] },
+        neden: 'Söylersen sürpriz bozulur, yani bu bir “sakın”. Yasağı {mustn’t} söyler; {needn’t} yalnızca “gerek yok” olurdu.', ipucu: ['Söylersen kötü bir şey olur mu?', 'Sakın: hangi olumsuz?'] },
       { id: 'n3', tur: 'sec', durum: 'Arkadaşın telaşla hazırlanıyor, oysa daha iki saatiniz var.', cumle: 'We have plenty of time. You ___.',
         secenek: ['needn’t hurry', ['mustn’t hurry', '{mustn’t} “sakın acele etme” der. Vakit bol, yalnızca gerek yok.'], ['needn’t to hurry', '{needn’t} yanında {to} olmaz.']],
         tr: 'Bol bol vaktimiz var. Acele etmene gerek yok.', neden: 'Gerek yok: {needn’t} + yalın fiil. {don’t need to hurry} de olurdu.', ipucu: ['Acele etse bir zararı olur mu?', '{needn’t} yanında {to} var mıydı?'] },
@@ -82,13 +82,13 @@
         tr: 'Şimdi iyi. Endişelenmene gerek yok.', neden: 'Yükü kaldırıyorsun: {needn’t worry} ya da {don’t need to worry}.', ipucu: ['İki yol var: biri {to} ister, öteki istemez.', '{needn’t} + yalın fiil.'] },
       { id: 'n8', tur: 'sec', durum: 'Kütüphanenin sessiz çalışma salonundasınız.', cumle: 'We ___ quiet in here. People are studying.',
         secenek: ['must be', ['must are', '{must} yanında {are} yalın hâline döner: {be}.'], ['needn’t be', 'Bu “sessiz olmamıza gerek yok” der. İnsanlar ders çalışıyor.']],
-        tr: 'Burada sessiz olmalıyız. İnsanlar ders çalışıyor.', neden: 'Yapılması gereken: {must be}.', ipucu: ['İnsanlar ders çalışıyor: sessizlik gerekli mi?', '{must} + yalın {be}.'] }
+        tr: 'Burada sessiz olmalıyız. İnsanlar ders çalışıyor.', neden: 'Salonda ders çalışanlar var, sessizlik burada kural. Olumlu gereklilik {must} + yalın fiil: {must be}.', ipucu: ['İnsanlar ders çalışıyor: sessizlik gerekli mi?', '{must} + yalın {be}.'] }
     ],
 
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'kalip', kok: 'forget', fiil: 'must / not / forget', durum: 'Yarın annenin doğum günü. Ece’yle hediye konuşuyorsunuz.', diyalog: [['Ece', 'It’s Mum’s birthday tomorrow.'], ['Sen', 'I know! We ___ the flowers.']], cevap: ['mustn’t forget', 'can’t forget'],
         tani: { 'need not forget': '“Unutmamıza gerek yok” anlam vermez. Sakın unutmayalım: {mustn’t forget}.', 'do not have to forget': '“Unutmak zorunda değiliz” olur. Sakın: {mustn’t forget}.' },
-        tr: 'Biliyorum! Çiçekleri unutmamalıyız.', neden: 'Unutursanız üzülür: {mustn’t forget}.', ipucu: ['Unutmak bir seçenek mi, felaket mi?'] },
+        tr: 'Biliyorum! Çiçekleri unutmamalıyız.', neden: 'Unutmanın bedeli var: Anneniz üzülür. “Sakın unutmayalım” {mustn’t forget} ile söylenir.', ipucu: ['Unutmak bir seçenek mi, felaket mi?'] },
       { id: 'o2', tur: 'yaz', zaman: 'kalip', kok: 'come', fiil: 'need / not / come', durum: 'Sam arabayla gelip seni almak istiyor, ama durak kapının önünde.', diyalog: [['Sam', 'I’ll pick you up at six.'], ['Sen', 'Thanks, but you ___. The bus stops right here.']], cevap: ['needn’t come', 'don’t need to come', 'don’t have to come'],
         tani: { 'must not come': 'Bu “sakın gelme” der, Sam kırılabilir. Gerek yok: {needn’t come}.', 'need not to come': '{needn’t} yanında {to} olmaz: {needn’t come}.' },
         tr: 'Sağ ol ama gelmene gerek yok. Otobüs tam burada duruyor.', neden: 'Nazikçe yükü kaldırıyorsun: {needn’t come}.', ipucu: ['Gelmesi kötü olur mu, yalnızca gereksiz mi?'] },
@@ -99,7 +99,7 @@
         olcut: ['{must}, {mustn’t} ve {needn’t} ya da {don’t need to} üçü de geçti.', 'Yasak ile gereksizi karıştırmadım.', 'Mesajım sıcak bir cümleyle bitiyor.'], ornek: 'You must lock the balcony door at night. You mustn’t let the cat out. You needn’t water the plants because Ece does it. And you don’t need to bring towels. Enjoy the sea!' },
       { id: 'o5', tur: 'sec', durum: 'Mutfakta gaz kokusu var. Deniz çakmağına uzanıyor.', diyalog: [['Deniz', 'It’s dark in here. I’ll light a candle.'], ['Sen', 'Stop! You ___ that!']],
         secenek: ['mustn’t light', ['needn’t light', 'Bu “yakmana gerek yok” der. Gaz varken bu hafif kalır; tehlike var.'], ['mustn’t to light', '{mustn’t} yanında {to} olmaz.']],
-        tr: 'Dur! Onu yakmamalısın!', neden: 'Tehlike var: {mustn’t} + yalın fiil.', ipucu: ['Yakarsa ne olur?'] },
+        tr: 'Dur! Onu yakmamalısın!', neden: 'Gaz kokusu var, kibrit çakmak felaket olur. “Sakın” anlamını {mustn’t} verir, {needn’t} vermez.', ipucu: ['Yakarsa ne olur?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'bring', fiil: 'need / not / have / bring', durum: 'Kampta herkes çadır getirmiş, meğer kulübeler varmış.', diyalog: [['Ece', 'Look, there are cabins with beds!'], ['Sen', 'Oh no! We ___ our tents.']], cevap: ['needn’t have brought'],
         tani: { 'did not need to bring': 'Doğru bir cümle: gerekmiyordu. “Getirdik ama boşunaymış” duygusunu {needn’t have brought} verir.', 'need not bring': 'Çadırlar burada bile. Olmuş iş için {needn’t have brought}.' },
         tr: 'Eyvah! Çadırlarımızı getirmemize gerek yokmuş.', neden: 'Getirdiniz, boşunaymış: {needn’t have} + üçüncü biçim.', ipucu: ['Çadırlar yanınızda. {bring, brought, ...}'] },

@@ -59,17 +59,17 @@
         secenek: ['Bayılacak, bundan emin.', ['Hediyeyi zaten görmüş, bayılmış.', 'O zaman {She loved it} derdi. {She’ll} henüz olmamış bir şeyi öngörüyor.'], ['Bayılmaya karar vermiş.', '{will} burada karar değil, tahmin. Sevmek bir karar işi de değildir.']],
         tr: 'Merak etme. Bayılacak.', neden: '{She’ll} + yalın fiil: konuşanın inancı.', ipucu: ['Ablan hediyeyi gördü mü?', '{She’ll} = {She will}: tahmin.'] },
       { id: 'n2', tur: 'diz', durum: 'Arkadaşın yarınki görüşmesinden korkuyor.', tr: 'Eminim iyi geçecek.', parca: ['I’m sure', 'it', 'will', 'go', 'well.'], sahte: ['goes'],
-        neden: '{I’m sure} + {will}: güçlü tahmin.', ipucu: ['Görüşme yarın. Henüz olmadı.', '{will} yanında yalın fiil.'] },
+        neden: 'Bir planı değil, inancını söylüyorsun. {I’m sure} ne kadar emin olduğunu, {will} öngörünü bildirir.', ipucu: ['Görüşme yarın. Henüz olmadı.', '{will} yanında yalın fiil.'] },
       { id: 'n3', tur: 'sec', durum: 'Kardeşin fırından yeni çıkan tepsiye uzanıyor.', cumle: 'Don’t touch that! You ___ yourself.',
         secenek: ['will burn', ['burn', 'Yalın biçim genel bir düzen anlatır. Sen birazdan olabilecek bir şeyi öngörüyorsun.'], ['will burning', '{will} yanında fiil yalın kalır.']],
-        tr: 'Ona dokunma! Kendini yakarsın.', neden: 'Uyarı içindeki tahmin: {You’ll burn}.', ipucu: ['“Yakarsın” Türkçede geniş zaman. İngilizcede bu bir tahmin.', '{You’ll} + yalın fiil.'] },
+        tr: 'Ona dokunma! Kendini yakarsın.', neden: 'Yanma henüz olmadı, sen olacağı görüp uyarıyorsun. Uyarının içindeki tahmini {will} taşır.', ipucu: ['“Yakarsın” Türkçede geniş zaman. İngilizcede bu bir tahmin.', '{You’ll} + yalın fiil.'] },
       { id: 'n4', tur: 'yaz', zaman: 'kalip', kok: 'recognise', fiil: 'will / not / recognise', durum: 'Deniz saçını kestirdi, sakal bıraktı.', cumle: 'Deniz looks very different now. You ___ him.', cevap: ['won’t recognise', 'won’t recognize'],
-        tr: 'Deniz şimdi çok farklı görünüyor. Onu tanımayacaksın.', neden: 'Olumsuz tahmin: {won’t} + yalın fiil.', ipucu: ['{will not} nasıl kısalır?', '{won’t} + yalın fiil.'] },
+        tr: 'Deniz şimdi çok farklı görünüyor. Onu tanımayacaksın.', neden: 'Henüz karşılaşmadınız, tanımayacağını tahmin ediyorsun. Tahminin olumsuzu {won’t} ile kurulur.', ipucu: ['{will not} nasıl kısalır?', '{won’t} + yalın fiil.'] },
       { id: 'n5', tur: 'sec', durum: 'Trafik yoğun, evdekilere mesaj yazıyorsun.', cumle: 'I ___ late tonight.',
         secenek: ['will probably be', ['probably be', '{will} eksik. Tahminin taşıyıcısı o.'], ['will be probably being', '{will} yanında tek bir yalın {be} yeter.']],
-        tr: 'Bu akşam büyük olasılıkla geç kalacağım.', neden: '{will} + {probably} + yalın fiil.', ipucu: ['{probably} nerede durur: {will}’den önce mi, sonra mı?', '{late} sıfat, {be} ister.'] },
+        tr: 'Bu akşam büyük olasılıkla geç kalacağım.', neden: '“Muhtemelen” derken emin değilsin. {probably} olumluda {will}’den sonra, fiilden önce durur.', ipucu: ['{probably} nerede durur: {will}’den önce mi, sonra mı?', '{late} sıfat, {be} ister.'] },
       { id: 'n6', tur: 'diz', durum: 'Yeni bir uygulama kuracaksın, arkadaşın çekiniyor.', tr: 'Zor olacağını sanmıyorum.', parca: ['I', 'don’t think', 'it’ll', 'be', 'difficult.'], sahte: ['won’t'],
-        neden: 'Olumsuzluk başa geçer: {I don’t think it’ll be}.', ipucu: ['“Sanmıyorum” İngilizcede cümlenin başında.', 'Olumsuzluk bir kez söylenir.'] },
+        neden: '“Zor olacağını sanmıyorum” derken Türkçe de olumsuzu sona, “sanmak” fiiline koyar. İngilizcede bu yüzden {I don’t think} başa gelir.', ipucu: ['“Sanmıyorum” İngilizcede cümlenin başında.', 'Olumsuzluk bir kez söylenir.'] },
       { id: 'n7', tur: 'yaz', zaman: 'kalip', kok: 'be', fiil: 'will / be', durum: 'Saat gece yarısı. Nora annesini aramak istiyor.', cumle: 'Don’t call her now. She ___ in bed.', cevap: ['will be'],
         tani: { is: 'Kesin biliyorsan olur. Sen saate bakıp tahmin ediyorsun: {will be}.' },
         tr: 'Onu şimdi arama. Yatmıştır.', neden: '{will be} şu an için de tahmin yürütür: “-dır”.', ipucu: ['Onu görmüyorsun, saate bakıp tahmin ediyorsun.', '{will} + {be}.'] },
@@ -95,7 +95,7 @@
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'happen', fiil: 'will / happen', durum: 'Dizinin son bölümüne bir gün kaldı.', diyalog: [['Ece', 'The last episode is tomorrow!'], ['Sen', 'I know! I wonder what ___.']], cevap: ['will happen', 'is going to happen'],
         tr: 'Biliyorum! Acaba ne olacak?', neden: '{I wonder what will happen}: merak edilen gelecek.', ipucu: ['{I wonder} + {what} + ... Henüz kimse bilmiyor.'] },
       { id: 'o7', tur: 'diz', durum: 'Etkinliği kaçırabilecek arkadaşından söz ediyorsunuz.', tr: 'Büyük olasılıkla gelmeyecek.', parca: ['She', 'probably', 'won’t', 'come.'], sahte: ['doesn’t'],
-        neden: 'Olumsuzda {probably} öne geçer: {probably won’t}.', ipucu: ['{probably}, {won’t}’tan önce mi sonra mı?'] }
+        neden: '{probably} olumluda {will}’den sonra gelir. Olumsuzda ise {won’t} önüne geçer: {probably won’t}.', ipucu: ['{probably}, {won’t}’tan önce mi sonra mı?'] }
     ],
 
     zor: [

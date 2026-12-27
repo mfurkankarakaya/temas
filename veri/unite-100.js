@@ -32,7 +32,7 @@
       sonuc: 'İsmi anlatan {quiet}: {a quiet place, It’s quiet}. İşi anlatan {quietly}: {She was singing quietly}. Türkçede “sessiz” ile “sessiz-ce” arasındaki fark, İngilizcede {-ly}.'
     },
     ogren: {
-      sezdir: 'Türkçede “hızlı araba” da dersin, “hızlı koştu” da: aynı kelime iki işi görür. İngilizce ayrı kelime ister: {a quick lunch}, {She ate quickly}. Garson hesabı getirirken {Quick!} dersen selam vermiş kadar kısasın, ama cümle kurunca o {-ly} aranır.',
+      sezdir: 'Türkçede “hızlı araba” da dersin, “hızlı koştu” da: aynı kelime iki işi görür. İngilizce ayrı kelime ister: {a quick lunch}, {She ate quickly}. Birini acele ettirirken tek başına {Quick!} diyebilirsin, ama bir işin nasıl yapıldığını anlatırken o {-ly} aranır.',
       mantik: [
         'Sor: neyi anlatıyorum? **İsmi** ya da {be} arkasında **özneyi** anlatıyorsan sıfat: {a careful driver, She’s careful}. **Fiili** anlatıyorsan zarf: {She drives carefully}. Zarfın yeri çoğu zaman cümlenin sonu, nesneden sonra: {He read the letter slowly}.',
         'Zarf başka bir **sıfatı** da açar: “ne kadar, hangi açıdan?” {surprisingly cheap, completely empty, terribly sorry}. Üçüncü biçimi de: {badly planned, well-known}. Bir uyarı: {friendly, lovely, lonely, silly, lively} {-ly} ile biter ama sıfattır.'
@@ -46,7 +46,7 @@
       ],
       kullanim: [
         { ad: 'Nasıl yapıyor?', ac: 'İşi anlat: “-ce, -le, ... bir şekilde”.', gunluk: [['He plays the drums loudly at night.', 'Geceleri gürültüyle davul çalar.']], kariyer: [['Please check the list carefully.', 'Lütfen listeyi dikkatle kontrol et.']] },
-        { ad: 'Nasıl bir şey?', ac: 'İsmi anlat.', gunluk: [['That was a sudden change.', 'Ani bir değişiklikti.']], kariyer: [['Can I make a quick call?', 'Kısa bir telefon edebilir miyim?']] },
+        { ad: 'Nasıl bir şey?', ac: 'Bir ismi anlatıyorsan sıfat yeter, {-ly} gerekmez.', gunluk: [['That was a sudden change.', 'Ani bir değişiklikti.']], kariyer: [['Can I make a quick call?', 'Kısa bir telefon edebilir miyim?']] },
         { ad: 'Ne kadar?', ac: 'Zarf sıfatın sesini açar ya da kısar.', gunluk: [['I’m terribly sorry I’m late.', 'Geç kaldım, çok çok özür dilerim.']], kariyer: [['The test was surprisingly easy.', 'Sınav şaşırtıcı derecede kolaydı.']] },
         { ad: 'Cümlenin havası', ac: 'Başta durur, senin tavrını söyler.', gunluk: [['Luckily, nobody was hurt.', 'Neyse ki kimseye bir şey olmadı.']], kariyer: [['Unfortunately, we’re full tonight.', 'Ne yazık ki bu akşam doluyuz.']] },
         { ad: '-ly’li sıfatlar', ac: '{friendly, lovely, lonely, silly} zarf değil.', gunluk: [['What a friendly dog!', 'Ne cana yakın bir köpek!']], kariyer: [['She’s got a lovely voice.', 'Çok güzel bir sesi var.']] }
@@ -78,10 +78,10 @@
         neden: 'Önce ne açtı ({the letter}), sonra nasıl ({slowly}).', ipucu: ['Fiil ile nesnesini ayırma.', '“Yavaş-ça”: hangi biçim?'] },
       { id: 'n5', tur: 'sec', durum: 'Lokantanın camı kirli, sandalyeler farklı renklerde. Ama ilk lokmada gözlerin açıldı.', cumle: 'Wow, the food here is ___ good!',
         secenek: ['surprisingly', ['surprising', '“Ne kadar iyi?” sıfatı açan kelime zarf olur: {surprisingly good}.'], ['surprised', 'Şaşıran sensin, yemek değil. Burada {surprisingly good}.']],
-        tr: 'Vay, buranın yemeği şaşırtıcı derecede iyi!', neden: 'Zarf + sıfat: {surprisingly good}.', ipucu: ['Boşluk {good} kelimesini açıyor: ne kadar iyi?', 'Sıfatı açan kelime {-ly} alır.'] },
+        tr: 'Vay, buranın yemeği şaşırtıcı derecede iyi!', neden: 'Yemek iyi, ama sen bunu beklemiyordun. Bir sıfatı anlatan kelime {-ly} alır: {surprisingly good}.', ipucu: ['Boşluk {good} kelimesini açıyor: ne kadar iyi?', 'Sıfatı açan kelime {-ly} alır.'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'heavy', fiil: 'heavy', durum: 'Pencereden dışarı baktın: sokak dereye dönmüş, bir terlik yüzüyor.', cumle: 'It’s raining ___. Look, there’s a slipper going past!', cevap: ['heavily'],
         tani: { heavy: 'Yağma işini anlatıyorsun: {heavily}.', heavyly: '{y} → {i}: {heavily}.', heavly: '{y} kaybolmaz, {i} olur: {heavily}.' },
-        tr: 'Şiddetli yağıyor. Bak, bir terlik geçiyor!', neden: '{heavy rain} (isim) ama {rain heavily} (fiil).', ipucu: ['“Nasıl yağıyor?”', 'Sondaki {y} harfine dikkat et.'] },
+        tr: 'Şiddetli yağıyor. Bak, bir terlik geçiyor!', neden: 'Burada ismi değil, yağma işini anlatıyorsun. {heavy rain} ama {rain heavily}.', ipucu: ['“Nasıl yağıyor?”', 'Sondaki {y} harfine dikkat et.'] },
       { id: 'n7', tur: 'sec', durum: 'Barınaktaki en büyük köpek. Kuyruğu bütün gün pervane gibi.', cumle: 'He looks scary, but he’s a really ___ dog.',
         secenek: ['friendly', ['friend', 'İsimden önce sıfat gerekir: {friendly}.'], ['friendlily', '{friendly} zaten sıfat, ek istemez: {a friendly dog}.']],
         tr: 'Korkutucu görünüyor ama gerçekten cana yakın bir köpek.', neden: '{friendly} {-ly} ile biter ama sıfattır: {a friendly dog}.', ipucu: ['{-ly} her zaman zarf demek değil.', '“Nasıl bir köpek?”'] },
@@ -103,12 +103,12 @@
         olcut: ['En az üç fiil + {-ly}.', 'En az iki sıfat, isim ya da {be} ile.', 'Bir zarf + sıfat: {strangely calm}.'], ornek: 'He was a tall, thin man with a huge empty cage. He walked slowly down the train and looked carefully under every seat. “Has anyone seen my bird?” he asked politely. Everybody smiled nervously. Suddenly, something in my bag moved. I opened it quietly. The bird was completely calm. He thanked me and left quickly.' },
       { id: 'o5', tur: 'sec', durum: 'Fırındaki kek sönmüş, evi alarm sesi sarmış.', diyalog: [['Ali', 'What happened to the cake?'], ['Ece', 'I followed the recipe ___! It says two hours. Or minutes.']],
         secenek: ['carefully', ['careful', 'Tarife uyma işini anlatıyor: {carefully}.'], ['with careful', '{with care} olurdu. Tek kelimeyle {carefully}.']],
-        tr: 'Tarife dikkatle uydum! İki saat diyor. Ya da dakika.', neden: 'Fiil + nesne + zarf: {followed the recipe carefully}.', ipucu: ['Tarif mi dikkatli, uyma işi mi?'] },
+        tr: 'Tarife dikkatle uydum! İki saat diyor. Ya da dakika.', neden: 'Tarifin değil, izleme işinin nasıl olduğunu söylüyorsun. Zarf, fiil ile nesnenin arasına girmez, sona gelir.', ipucu: ['Tarif mi dikkatli, uyma işi mi?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'easy', fiil: 'easy', durum: 'Misafir ilk kez geliyor. Evin çatısında kocaman, şişme bir flamingo var.', diyalog: [['Sen', 'Did you find the house OK?'], ['Sam', 'Yes, very ___. The flamingo helped.']], cevap: ['easily'],
         tani: { easy: 'Bulma işini anlatıyorsun: {easily}.', easyly: '{y} → {i}: {easily}.', easly: '{y} kaybolmaz, {i} olur: {easily}.' },
-        tr: 'Evet, çok kolay. Flamingo işe yaradı.', neden: '{find easily}: “kolay-ca bulmak”.', ipucu: ['“Kolay-ca”: köke ne ekleniyor, {y} ne oluyor?'] },
+        tr: 'Evet, çok kolay. Flamingo işe yaradı.', neden: '“Kolayca” evi değil, bulma işini anlatıyor. Fiili anlatan kelime {-ly} alır: {easily}.', ipucu: ['“Kolay-ca”: köke ne ekleniyor, {y} ne oluyor?'] },
       { id: 'o7', tur: 'diz', durum: 'Komşu davul çalıyor, saat ikiyi geçmiş.', tr: 'Lütfen davulunu sessizce çalabilir misin?', parca: ['Could you', 'play', 'your drums', 'quietly,', 'please?'], sahte: ['quiet,', 'silent,'],
-        neden: 'Fiil + nesne + zarf: {play your drums quietly}.', ipucu: ['Önce neyi, sonra nasıl.'] }
+        neden: 'Davulun değil, çalmanın sessiz olmasını istiyorsun. “Nasıl” bilgisi nesneden sonra gelir.', ipucu: ['Önce neyi, sonra nasıl.'] }
     ],
 
     zor: [

@@ -47,7 +47,7 @@
       kullanim: [
         { ad: 'Hikâye anlatırken', ac: 'İki iş yan yana.', gunluk: [['As we were eating, a bird flew in.', 'Biz yemek yerken içeri bir kuş girdi.']], kariyer: [['I took notes as she spoke.', 'O konuşurken not aldım.']] },
         { ad: 'Tam o anda', ac: '{just as}: filmin en heyecanlı yeri.', gunluk: [['The bus left just as I arrived.', 'Tam ben vardığımda otobüs kalktı.']], kariyer: [['The screen froze just as I started.', 'Tam başladığım sırada ekran dondu.']] },
-        { ad: 'Birlikte artan', ac: '“-dıkça”.', gunluk: [['As I get older, I like rain more.', 'Yaşlandıkça yağmuru daha çok seviyorum.']], kariyer: [['As the company grew, the meetings got longer.', 'Şirket büyüdükçe toplantılar uzadı.']] },
+        { ad: 'Birlikte artan', ac: 'İki değişim yan yana ilerler: “-dıkça”. İkisi de aynı hızda sürer.', gunluk: [['As I get older, I like rain more.', 'Yaşlandıkça yağmuru daha çok seviyorum.']], kariyer: [['As the company grew, the meetings got longer.', 'Şirket büyüdükçe toplantılar uzadı.']] },
         { ad: 'Herkesin bildiği neden', ac: 'Neden başta, sonuç ardında.', gunluk: [['As it’s Sunday, let’s sleep late.', 'Pazar olduğu için geç kalkalım.']], kariyer: [['As we’re all here, let’s begin.', 'Hepimiz burada olduğumuza göre başlayalım.']] },
         { ad: 'Rica ve uyarı', ac: 'Bir iş yaparken bir de şunu yap.', gunluk: [['Take the rubbish out as you leave.', 'Çıkarken çöpü de at.']], kariyer: [['Please sign the list as you come in.', 'Girerken lütfen listeyi imzalayın.']] }
       ],
@@ -70,7 +70,7 @@
         tr: 'Yorgun olduğum için taksiye bindim.', neden: '{As} burada nedeni açıyor, sonuç ardından geliyor: “-dığım için”.', ipucu: ['İki yarı aynı anda olan iki iş mi, yoksa neden ile sonuç mu?', 'Mina neden taksiye bindi?'] },
       { id: 'n2', tur: 'sec', durum: 'Bir saattir beklediğin kargo geldi. Sen de o saniye duşa girmiştin.', cumle: 'The doorbell rang ___ I stepped into the shower!',
         secenek: ['just as', ['as just', 'Sıra sabit: {just as}. “Tam” öne gelir.'], ['during', '{during} isim ister: {during my shower}. Arkada {I stepped} cümlesi var.']],
-        tr: 'Tam duşa girdiğim sırada kapı çaldı!', neden: '{just as} + cümle: “tam o sırada”.', ipucu: ['“Tam o sırada” iki kelime.', '{I stepped}: özne ve fiil. Hangi kelime cümle alır?'] },
+        tr: 'Tam duşa girdiğim sırada kapı çaldı!', neden: 'Zil ile duş aynı saniyeye denk geldi. {just as} bu “tam o sırada” anlamını verir, arkasına cümle alır.', ipucu: ['“Tam o sırada” iki kelime.', '{I stepped}: özne ve fiil. Hangi kelime cümle alır?'] },
       { id: 'n3', tur: 'yaz', zaman: 'kalip', kok: 'leave', fiil: 'you / leave', durum: 'Kütüphanenin kapısında bir not: herkes ışıkları açık bırakıyor.', cumle: 'Please turn off the lights as ___.', cevap: ['you leave'],
         tani: { 'you will leave': '{as} arkasında {will} gelmez: {you leave}.', 'you left': 'Bir rica, her çıkışta geçerli: {you leave}.', leave: 'Özne de gerekir: {you leave}.', 'you leaving': 'Özneden sonra çekimli fiil: {you leave}.' },
         tr: 'Çıkarken ışıkları kapatın lütfen.', neden: '{as} + geniş zaman: gelecekteki işi de anlatır.', ipucu: ['“Çık-arken”: özne ve fiil.', '{will} yerine geniş zaman.'] },

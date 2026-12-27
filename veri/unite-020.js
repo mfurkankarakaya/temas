@@ -55,7 +55,7 @@
         secenek: ['Kararını vermiş, henüz başlamamış.', ['Şu anda gitar öğreniyor.', 'O zaman {I’m learning the guitar} derdi. {going to} işin önünde olduğunu söyler.'], ['Şu anda gitar kursuna yürüyor.', '{going} burada “gitmek” değil. {going to} + fiil: niyet.']],
         tr: 'Gitar öğreneceğim.', neden: '{am going to} + yalın fiil: önceden verilmiş karar.', ipucu: ['{going to} yanında bir yer mi var, bir fiil mi?', 'Fiil varsa niyet anlatılıyor.'] },
       { id: 'n2', tur: 'diz', durum: 'Yeni yıl kararını açıklıyorsun.', tr: 'Bu yıl daha çok yürüyeceğim.', parca: ['I’m', 'going to', 'walk', 'more', 'this year.'], sahte: ['walking'],
-        neden: '{going to} yanında yalın fiil: {walk}.', ipucu: ['{I’m} ile başla.', '{to}’dan sonra fiil hangi biçimde?'] },
+        neden: 'Kararını vermişsin, şimdi duyuruyorsun. {going to} arkasından fiil yalın gelir: {walk}.', ipucu: ['{I’m} ile başla.', '{to}’dan sonra fiil hangi biçimde?'] },
       { id: 'n3', tur: 'sec', durum: 'Fırtına var. Bahçedeki ağaç yana yatmış, kökleri görünüyor.', cumle: 'Look at that tree! It ___ down.',
         secenek: ['is going to fall', ['falls', 'Yalın biçim genel bir düzeni anlatır. Burada gözünün önünde bir belirti var.'], ['is going fall', '{going} ile fiil arasında {to} gerekir.']],
         tr: 'Şu ağaca bak! Devrilecek.', neden: 'Belirti ortada: {is going to fall}.', ipucu: ['Ağaç henüz devrilmedi ama ne haber veriyor?', '{is} + {going to} + yalın fiil.'] },
@@ -70,7 +70,7 @@
         tr: 'Şu trafiğe bak! Geç kalacağız.', neden: 'Şu anki trafik sonucu gösteriyor: {are going to be}.', ipucu: ['{late} bir sıfat, önüne {be} ister.', '{We} + {are} + {going to} + {be}.'] },
       { id: 'n8', tur: 'sec', durum: 'Dün gece aramaya niyetlenmiştin ama telefonunun şarjı bitti.', cumle: 'I ___ you last night, but my phone died.',
         secenek: ['was going to call', ['am going to call', '{last night} geçmişte. Olmamış niyet {was going to} ister.'], ['was going call', '{going} ile fiil arasında {to} gerekir.']],
-        tr: 'Dün gece seni arayacaktım ama telefonumun şarjı bitti.', neden: '“Arayacaktım”: geçmişte kalmış niyet.', ipucu: ['Niyet ne zamandı? Gerçekleşti mi?', '“-ecektim” = {was going to}.'] }
+        tr: 'Dün gece seni arayacaktım ama telefonumun şarjı bitti.', neden: '“Arayacaktım” derken niyet vardı ama iş olmadı. Geçmişte kalan niyet {was going to} ile anlatılır.', ipucu: ['Niyet ne zamandı? Gerçekleşti mi?', '“-ecektim” = {was going to}.'] }
     ],
 
     orta: [
@@ -85,7 +85,7 @@
       { id: 'o4', tur: 'uret', enAz: 4, durum: 'Nora bir karar aldı. Sen de iki kararını, artık yapmayacağın bir şeyi ve yapacakken vazgeçtiğin bir şeyi anlat.', diyalog: [['Nora', 'I’m going to spend less time on my phone.'], ['Sen', '...']],
         olcut: ['{going to} yanında fiil yalın.', '{I’m not going to} ile bir cümlem var.', '{I was going to ..., but ...} ile bir cümlem var.'], ornek: 'Good idea! I’m going to read more. I’m going to go to bed earlier, too. I’m not going to work at weekends. I was going to join a gym, but it was too expensive.' },
       { id: 'o5', tur: 'sec', durum: 'Kerem’in yüzü bembeyaz, duvara tutunuyor.', diyalog: [['Ece', 'What’s wrong with Kerem?'], ['Sen', 'I think he ___. Get a chair!']],
-        secenek: ['is going to faint', ['faints', 'Yalın biçim alışkanlık anlatır. Burada gözünün önünde bir belirti var.'], ['going to faint', '{is} eksik.']],
+        secenek: ['is going to faint', ['faints', 'Yalın biçim alışkanlık anlatır. Burada gözünün önünde bir belirti var.'], ['going to faint', '{is} eksik. {going to} tek başına kimin bayılacağını söyleyemez.']],
         tr: 'Sanırım bayılacak. Bir sandalye getir!', neden: 'Yüzünün rengi haber veriyor: {is going to faint}.', ipucu: ['Belirti şu anda, olay birazdan.'] },
       { id: 'o6', tur: 'yaz', zaman: 'goingTo', kok: 'buy', fiil: 'was / going to / buy', durum: 'Biletleri alacaktın ama site açılmadı.', diyalog: [['Sam', 'Did you get the tickets?'], ['Sen', 'Sorry! I ___ them, but the website wasn’t working.']], cevap: ['was going to buy'],
         tr: 'Kusura bakma! Onları alacaktım ama site çalışmıyordu.', neden: 'Geçmişte kalmış, gerçekleşmemiş niyet: {was going to buy}.', ipucu: ['“Alacaktım”: niyet geçmişte kaldı.'] },

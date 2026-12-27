@@ -84,7 +84,7 @@
         tr: 'Dükkânın en pahalı çantası bu!', neden: 'Uzun sıfat: {the most} + sıfat. Kuyruk yok.', ipucu: ['Üç hece: yardımcı kelime gerekir.', '{more} değil, onun “en” hâli.'] },
       { id: 'n7', tur: 'sec', durum: 'Nora ninenin mantısını tattı, gözlerini kapadı, kaşığı bırakmadı.', cumle: 'Wow! This is the best food I’ve ___ eaten!',
         secenek: ['ever', ['never', '{never} “hiç yemedim” der. Yiyor, hem de en iyisini: {ever}.'], ['always', '{always} “her zaman” demek. Bugüne dek yediklerinin en iyisi: {ever}.']],
-        tr: 'Vay! Bugüne kadar yediğim en iyi yemek bu!', neden: '{the best ... I’ve ever ...}: “bugüne dek” {ever}.', ipucu: ['Nora mantıyı yedi mi, yemedi mi?', '“Bugüne dek” dört harfli bir kelime.'] },
+        tr: 'Vay! Bugüne kadar yediğim en iyi yemek bu!', neden: 'Bugüne dek yediğin bütün yemekleri ölçü alıyorsun. “En ... olanı”ndan sonra bu anlamı {ever} taşır.', ipucu: ['Nora mantıyı yedi mi, yemedi mi?', '“Bugüne dek” dört harfli bir kelime.'] },
       { id: 'n8', tur: 'diz', durum: 'Sınıf arkadaşların evlenmiş, sırada fotoğraflar var. Birini gösteriyorsun.', tr: 'Bu benim en eski arkadaşım.', parca: ['This is', 'my', 'oldest', 'friend.'], sahte: ['the', 'most old'],
         neden: '{my} varsa {the} çekilir: {my oldest friend}.', ipucu: ['{my} ile {the} yan yana durur mu?', 'Tek hece: kuyruk.'] }
     ],
@@ -92,7 +92,7 @@
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'kalip', kok: 'easy', fiil: 'easy', durum: 'Sam haritayı ters tutuyor. Müzeye yürüyecek.', diyalog: [['Sam', 'How do I get to the museum?'], ['Sen', 'Follow the river. It’s ___ way.']], cevap: ['the easiest'],
         tani: { 'the most easy': '{-y} ile biten kuyruk alır: {the easiest}.', easiest: 'Başına {the} gelir: {the easiest}.', 'the easyest': '{y} → {i}: {the easiest}.', 'the easier': 'Bütün yolların içinde “en”: {the easiest}.' },
-        tr: 'Nehri takip et. En kolay yol o.', neden: '{easy → the easiest}: {y} harfi {i} olur.', ipucu: ['İki hece, son harf {y}. {the} unutulmasın.'] },
+        tr: 'Nehri takip et. En kolay yol o.', neden: 'Birçok yoldan en kolayı bu. {easy} kısa sayılır, {y} harfi {i} olup {-est} alır.', ipucu: ['İki hece, son harf {y}. {the} unutulmasın.'] },
       { id: 'o2', tur: 'sec', secenekTr: true, durum: 'İki kişi aynı konserden çıktı.', diyalog: [['Ali', 'It’s the best concert I’ve ever been to.'], ['Nora', 'It’s one of the longest concerts I’ve ever been to.']],
         secenek: ['Ali hayran kalmış, Nora biraz sıkılmış olabilir.', ['Nora hayran kalmış, Ali biraz sıkılmış olabilir.', '{the best}: Ali için rekor. Nora yalnızca uzunluğundan söz ediyor.'], ['İkisi de konserin çok kısa olduğunu düşünüyor.', '{one of the longest}: en uzunlardan biri. Kısa diyen yok.']],
         tr: 'Ali: Gittiğim en iyi konserdi. Nora: Gittiğim en uzun konserlerden biriydi.', neden: '{one of the longest} + çoğul: “en uzunlardan biri”. Övgü mü, şikâyet mi, sıfat söyler.', ipucu: ['Nora iyi mi, uzun mu dedi?'] },
@@ -103,7 +103,7 @@
         olcut: ['En az iki {-est}, iki {the most}.', 'En az bir {in} + yer ya da {of} + süre.', 'Bir {I’ve ever ...}.'], ornek: 'Start at the old market. It’s the cheapest place in the city, and the noisiest. Then go to the castle. It’s the best view I’ve ever seen, but it’s also the longest walk. The most interesting museum is the one with nobody in it. The best soup’s at the bus station. I’m serious! Friday’s the busiest day of the week, so come on Sunday. What’s the strangest thing you’ve ever eaten?' },
       { id: 'o5', tur: 'sec', durum: 'Yarış bitti. Kerem podyumda, gümüş madalyası göğsünde.', diyalog: [['Deniz', 'So you didn’t win.'], ['Kerem', 'No, but I’m ___ runner in Bursa!']],
         secenek: ['the second fastest', ['second the fastest', '{the} başta durur, sayı ardından gelir: {the second fastest}.'], ['the fastest second', 'Sayı sıfattan önce gelir: {the second fastest}.']],
-        tr: 'Hayır, ama Bursa’nın en hızlı ikinci koşucusuyum!', neden: '{the} + sıra sayısı + {-est}: {the second fastest}.', ipucu: ['Üç parça: {the}, sayı, kuyruklu sıfat.'] },
+        tr: 'Hayır, ama Bursa’nın en hızlı ikinci koşucusuyum!', neden: '“En hızlı ikinci” derken sıra sayısı, “en”in önüne geçer. {the} ise yalnızca bir kez, başta gelir.', ipucu: ['Üç parça: {the}, sayı, kuyruklu sıfat.'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'one', fiil: 'one / popular', durum: 'Kuaförde bekliyorsun. Dergideki dizi oyuncusunu her yerde görüyorsun.', diyalog: [['Sam', 'Who’s he?'], ['Sen', 'Really? He’s ___ actors in Türkiye!']], cevap: ['one of the most popular'],
         tani: { 'one the most popular': '“-lerden biri” için {of}: {one of the most popular}.', 'one of most popular': '{the} de gerekir: {one of the most popular}.', 'the most popular': '“Biri” diyorsun: {one of the most popular}.', 'one of the popularest': 'Uzun sıfat {most} alır: {one of the most popular}.' },
         tr: 'Ciddi misin? Türkiye’nin en sevilen oyuncularından biri!', neden: '{one of the most popular} + çoğul isim: “en ...lerden biri”.', ipucu: ['“En ...lerden biri”: {one} ile başla, {the} de içinde.'] },

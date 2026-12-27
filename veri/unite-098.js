@@ -32,7 +32,7 @@
       sonuc: '{-ing}: duyguyu **yayan** (film, haber, dayın). {-ed}: duyguyu **yaşayan** (sen, annen, köpek). Kişi iki uçta da olabilir: {He’s bored} ya da {He’s boring}.'
     },
     ogren: {
-      sezdir: 'İlk derste bir öğrenci öğretmene dönüp içtenlikle söyler: {I’m boring.} Öğretmen gülümser: “Hiç de değilsin!” Çocuk “sıkıldım” demek istemişti, “sıkıcıyım” dedi. İki harf fark, bütün kişiliğin değişti. Türkçede de “sıkıl-” ile “sıkıcı” ayrıdır. İngilizcede o ayrımı sondaki ek yapar.',
+      sezdir: 'İlk derste bir öğrenci öğretmene dönüp içtenlikle söyler: {I’m boring.} Öğretmen gülümser: “Hiç de değilsin!” Çocuk “sıkıldım” demek istemişti, “sıkıcıyım” dedi. Tek bir ek değişti, cümlenin anlamı tersine döndü. Türkçede de “sıkıl-” ile “sıkıcı” ayrıdır. İngilizcede o ayrımı sondaki ek yapar.',
       mantik: [
         '{-ing} bir şeyin **etkisini** söyler: {boring, tiring, interesting, frightening}. {-ed} birinin **duygusunu**: {bored, tired, interested, frightened}. Türkçesi yol gösterir: “-ici, -tıran” çoğu zaman {-ing}, “-mış, -an” ise {-ed}: şaşırtıcı {surprising}, şaşırmış {surprised}.',
         'Eşya duygu yaşamaz, bu yüzden {The film was bored} kurulmaz. Kişi ise iki ucu da oynar: {She’s interested} (ilgi duyuyor), {She’s interesting} (ilgi çekiyor). Duygunun edatı ezberlenir: {bored with, interested in, frightened of, surprised at / by, excited about}.'
@@ -46,8 +46,8 @@
       ],
       kullanim: [
         { ad: 'Ne nasıl?', ac: 'Olay, eşya, haber: {-ing}.', gunluk: [['What a disappointing pizza!', 'Ne hayal kırıklığı bir pizza!']], kariyer: [['The meeting was exhausting.', 'Toplantı çok yorucuydu.']] },
-        { ad: 'Ben nasılım?', ac: 'Duygu: {-ed}.', gunluk: [['I’m so excited about the trip!', 'Gezi için çok heyecanlıyım!']], kariyer: [['I’m interested in the job.', 'İşle ilgileniyorum.']] },
-        { ad: 'Kişi iki uçta', ac: 'Hangisini demek istiyorsun?', gunluk: [['He’s bored because the film is boring.', 'Film sıkıcı olduğu için canı sıkılıyor.']], kariyer: [['Our new boss is really inspiring.', 'Yeni patronumuz gerçekten ilham verici.'], ['He looked bored in the meeting.', 'Toplantıda canı sıkılmış görünüyordu.']] },
+        { ad: 'Ben nasılım?', ac: 'Duyguyu yaşayan sensin; yaşayan {-ed} alır.', gunluk: [['I’m so excited about the trip!', 'Gezi için çok heyecanlıyım!']], kariyer: [['I’m interested in the job.', 'İşle ilgileniyorum.']] },
+        { ad: 'Kişi iki uçta', ac: 'Bir insan hem sıkılabilir ({bored}) hem sıkıcı olabilir ({boring}). Ek, hangisini dediğini belli eder.', gunluk: [['He’s bored because the film is boring.', 'Film sıkıcı olduğu için canı sıkılıyor.']], kariyer: [['Our new boss is really inspiring.', 'Yeni patronumuz gerçekten ilham verici.'], ['He looked bored in the meeting.', 'Toplantıda canı sıkılmış görünüyordu.']] },
         { ad: 'Edatlar', ac: 'Duygunun peşinden gelen küçük kelime.', gunluk: [['She’s frightened of the dark.', 'Karanlıktan korkar.']], kariyer: [['They were surprised at the price.', 'Fiyata şaşırdılar.']] },
         { ad: 'Fiil olarak', ac: 'Aynı kök, kişi nesne olur.', gunluk: [['Maths has never interested me.', 'Matematik hiç ilgimi çekmedi.']], kariyer: [['His answer surprised everybody.', 'Cevabı herkesi şaşırttı.']] }
       ],
@@ -70,10 +70,10 @@
         tr: 'Canım çok sıkılıyor!', neden: '{-ed}: duygu konuşanda. Sam sıkıcı değil, sıkılmış.', ipucu: ['Son sesi dinle: {-ing} mi, {-ed} mi?', 'Tavana bakan kişi ne hisseder?'] },
       { id: 'n2', tur: 'sec', durum: 'Üç saatlik belgesel bitti, konusu çimento. Işıklar yandı.', cumle: 'That was the most ___ film of my life.',
         secenek: ['boring', ['bored', 'Film bir şey hissetmez, sıkıntıyı yayar: {boring}.'], ['boredom', '{boredom} bir isim: “can sıkıntısı”. İsimden önce sıfat gerekir: {boring}.']],
-        tr: 'Hayatımın en sıkıcı filmiydi.', neden: 'Etkiyi yayan film: {-ing}.', ipucu: ['Film mi sıkıldı, sen mi?', 'Duyguyu atan ucu seç.'] },
+        tr: 'Hayatımın en sıkıcı filmiydi.', neden: 'Sıkılan sensin, sıkıcı olan film. Duyguyu yayan şey {-ing} alır: {boring}.', ipucu: ['Film mi sıkıldı, sen mi?', 'Duyguyu atan ucu seç.'] },
       { id: 'n3', tur: 'yaz', zaman: 'kalip', kok: 'surprise', fiil: 'surprise', durum: 'Kapıyı açtın, kırk kişi “İyi ki doğdun!” diye bağırdı. Fotoğrafta gözlerin kocaman.', cumle: 'I was so ___! Look at my face!', cevap: ['surprised'],
         tani: { surprising: 'Şaşıran sensin, şaşırtan parti: {surprised}.', surprise: 'Sıfat gerekir: {surprised}.', suprised: 'İlk {r} harfi düşmüş: {surprised}.' },
-        tr: 'Çok şaşırdım! Yüzüme bak!', neden: 'Duyguyu yaşayan {I}: {-ed}.', ipucu: ['Şaşıran mısın, şaşırtan mı?', '“Şaşır-mış”: hangi ek?'] },
+        tr: 'Çok şaşırdım! Yüzüme bak!', neden: 'Şaşkınlığı yaşayan sensin. Duyguyu duyan kişi {-ed} alır: {surprised}.', ipucu: ['Şaşıran mısın, şaşırtan mı?', '“Şaşır-mış”: hangi ek?'] },
       { id: 'n4', tur: 'diz', durum: 'Hemşire kapıda, gece vardiyası yeni bitti, ayakkabıları elinde.', tr: 'İşi çok yorucu ama hiç yorgun görünmüyor.', parca: ['Her job', 'is very tiring,', 'but', 'she never looks', 'tired.'], sahte: ['is very tired,', 'tiring.'],
         neden: 'İş yorar ({tiring}), kişi yorulur ({tired}). Aynı cümlede iki uç.', ipucu: ['Yoran ne, yorulan kim?', '{job} bir şey hisseder mi?'] },
       { id: 'n5', tur: 'sec', durum: 'İş görüşmesinin sonu. Gözlerinin içi gülüyor.', cumle: 'Thank you. I’m very ___ in this job.',

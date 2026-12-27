@@ -40,10 +40,10 @@
         ['artık', 'I don’t eat meat any more.', 'olumsuz + any more = no longer']
       ],
       kullanim: [
-        { ad: 'Sürüyor', ac: 'Bitmesini beklerdin, bitmedi.', gunluk: [['Are you still hungry?', 'Hâlâ aç mısın?'], ['I still love that song.', 'O şarkıyı hâlâ severim.']], kariyer: [['I’m still waiting for an answer.', 'Hâlâ cevap bekliyorum.']] },
-        { ad: 'Daha değil', ac: 'Olmadı, ama olacak.', gunluk: [['Don’t open it yet!', 'Daha açma!']], kariyer: [['We haven’t decided yet.', 'Daha karar vermedik.'], ['Has Ece left yet?', 'Ece çıktı mı?']] },
-        { ad: 'Çoktan', ac: 'Beklenenden erken oldu.', gunluk: [['It’s already dark!', 'Hava çoktan kararmış!']], kariyer: [['I’ve already sent the bill.', 'Faturayı çoktan gönderdim.']] },
-        { ad: 'Artık değil', ac: 'Eskiden vardı.', gunluk: [['We’re not friends any more.', 'Artık arkadaş değiliz.'], ['I’m not hungry any more.', 'Artık aç değilim.']], kariyer: [['She no longer works for us.', 'Artık bizde çalışmıyor.'], ['We don’t use paper any more.', 'Artık kâğıt kullanmıyoruz.']] },
+        { ad: 'Sürüyor', ac: 'Bitmesini beklerdin ama sürüyor: {still}, cümlenin ortasında.', gunluk: [['Are you still hungry?', 'Hâlâ aç mısın?'], ['I still love that song.', 'O şarkıyı hâlâ severim.']], kariyer: [['I’m still waiting for an answer.', 'Hâlâ cevap bekliyorum.']] },
+        { ad: 'Daha değil', ac: 'Olmadı ama olmasını bekliyorsun: {yet}, olumsuzda ve cümlenin sonunda.', gunluk: [['Don’t open it yet!', 'Daha açma!']], kariyer: [['We haven’t decided yet.', 'Daha karar vermedik.'], ['Has Ece left yet?', 'Ece çıktı mı?']] },
+        { ad: 'Çoktan', ac: 'Beklediğinden erken oldu, küçük bir şaşkınlık taşır: {already}.', gunluk: [['It’s already dark!', 'Hava çoktan kararmış!']], kariyer: [['I’ve already sent the bill.', 'Faturayı çoktan gönderdim.']] },
+        { ad: 'Artık değil', ac: 'Eskiden vardı, bitti: {any more} olumsuz cümlenin sonuna gelir.', gunluk: [['We’re not friends any more.', 'Artık arkadaş değiliz.'], ['I’m not hungry any more.', 'Artık aç değilim.']], kariyer: [['She no longer works for us.', 'Artık bizde çalışmıyor.'], ['We don’t use paper any more.', 'Artık kâğıt kullanmıyoruz.']] },
         { ad: 'Kısa cevap', ac: 'Tek başına da yeter.', gunluk: [['“Ready?” “Not yet!”', '“Hazır mısın?” “Daha değil!”']], kariyer: [['“Is he on holiday?” “Not any more.”', '“Tatilde mi?” “Artık değil.”']] }
       ],
       yazim: [
@@ -70,7 +70,7 @@
         tani: { yet: 'Cevap olumsuz: {not} de gerekir.', 'yet not': '{not} önde: {not yet}.', 'not already': '{already} olumluda “çoktan” demek. Burada {not yet}.', 'not still': '{still} burada kısa cevap kurmaz: {not yet}.', 'not any more': 'Daha varmadınız: {not yet}.' },
         tr: '“Vardık mı?” “Hayır, daha değil!”', neden: '{Not yet}: tek başına da tam bir cevap. “Daha değil, ama olacak.”', ipucu: ['İki kelime, ilki olumsuzluk.', '“Daha değil”deki “daha” hangisi?'] },
       { id: 'n4', tur: 'diz', durum: 'Garson hesabı getirdi. Sam’in tabağında yarım köfte, elinde çatal var.', tr: 'Özür dilerim, daha bitirmedim.', parca: ['Sorry,', 'I haven’t', 'finished', 'yet.'], sahte: ['still.', 'already.'],
-        neden: '{yet} olumsuz cümlenin sonunda: {haven’t finished yet}.', ipucu: ['“Daha” cümlenin hangi ucunda?', '{have} yanında üçüncü biçim.'] },
+        neden: 'Bitmedi ama bitecek, garson beklemeli. {yet} olumsuz cümlenin en sonunda durur.', ipucu: ['“Daha” cümlenin hangi ucunda?', '{have} yanında üçüncü biçim.'] },
       { id: 'n5', tur: 'sec', durum: 'Eski arkadaşın seni sigara molasına çağırdı. Üç yıldır içmiyorsun.', cumle: 'Thanks, but I don’t smoke ___.',
         secenek: ['any more', ['yet', '{yet} “daha başlamadım ama başlayacağım” der! Bıraktın: {any more}.'], ['still', '{still} olumsuzun önüne geçer ve “hâlâ” der. Bitmiş alışkanlık: {any more}.']],
         tr: 'Sağ ol ama artık sigara içmiyorum.', neden: '{not ... any more}: eskiden vardı, bitti.', ipucu: ['Eskiden içiyordun, şimdi bitti.', '{yet} desen arkadaşın ne anlardı?'] },
@@ -81,7 +81,7 @@
         secenek: ['already', ['yet', '{yet} olumsuz ve soru cümlesi ister. Olumluda “çoktan” {already}.'], ['any more', '{any more} olumsuz ister. “Çoktan”: {already}.']],
         tr: 'Onu çoktan izledim. Hepsini!', neden: 'Beklenenden erken: {already}, {have} ile üçüncü biçimin arasında.', ipucu: ['Mina’nın bilmediği şey: iş bitmiş.', '{have} ile {seen} arasına giren kelime.'] },
       { id: 'n8', tur: 'diz', durum: 'Eski evinin önünden geçiyorsunuz, balkonda yabancı çamaşırlar.', tr: 'Artık burada oturmuyoruz.', parca: ['We', 'don’t', 'live here', 'any more.'], sahte: ['no more.', 'yet.'],
-        neden: 'Olumsuz fiil + ... + {any more}: “artık -miyor”.', ipucu: ['Olumsuzu {don’t} taşıyor.', '“Artık değil” cümlenin sonunda.'] }
+        neden: 'Eskiden orada yaşardınız, bitti. {any more} olumsuz cümlenin sonuna gelir: “artık”.', ipucu: ['Olumsuzu {don’t} taşıyor.', '“Artık değil” cümlenin sonunda.'] }
     ],
 
     orta: [
@@ -93,7 +93,7 @@
         tr: 'Ali: Onu izledin mi? Nora: Onu şimdiden izledin mi?', neden: 'Soruda {yet} düz merak, {already} şaşkınlık: “bu kadar erken mi?”', ipucu: ['{already} “beklediğimden erken” demekti. Kim kaşlarını kaldırıyor?'] },
       { id: 'o3', tur: 'yaz', zaman: 'kalip', kok: 'still', fiil: 'still / be', durum: 'Okul arkadaşların yıllar sonra buluştu. Biri Sam’le Ece’nin ayrıldığını sanıyor.', diyalog: [['Deniz', 'Did Sam and Ece get divorced?'], ['Sen', 'No, no! They ___ together. They’ve got four cats.']], cevap: ['are still'],
         tani: { 'still are': 'Düz cümlede {be} öne geçer: {are still}.', 'still be': 'Özneye uyan biçim {are}: {are still}.', 'are yet': 'Süren durum: {are still}.', 'are already': '{already} “çoktan” demek. Süren durum: {are still}.' },
-        tr: 'Yok yok! Hâlâ birlikteler. Dört kedileri var.', neden: '{be} + {still}: {They’re still together}.', ipucu: ['{be} önde, “hâlâ” arkada.'] },
+        tr: 'Yok yok! Hâlâ birlikteler. Dört kedileri var.', neden: 'Ayrıldıklarını sanıyordu, oysa sürüyor. {still}, {be} fiilinin hemen arkasına gelir.', ipucu: ['{be} önde, “hâlâ” arkada.'] },
       { id: 'o4', tur: 'uret', enAz: 5, durum: 'Nora sana telefonda tatil hazırlığını soruyor. Uçak dört saat sonra, bavul yarım. Neyi çoktan yaptın, neyi daha yapmadın, ne hâlâ kayıp?', diyalog: [['Nora', 'Are you ready? The flight’s in four hours!'], ['Sen', '...']],
         olcut: ['Bir {already}, bir {yet}, bir {still}.', 'Bir {any more} ya da {no longer}.', 'Hepsi kendi koltuğunda.'], ornek: 'Almost! I’ve already packed three hats. I haven’t packed any trousers yet. I still can’t find my passport. It isn’t in the drawer any more, and Mum says she hasn’t touched it. Have you called a taxi yet? Good. The cat’s already asleep in my suitcase. I think she’s coming with us. Oh! She’s sitting on my passport!' },
       { id: 'o5', tur: 'sec', durum: 'Garson boş tabaklara uzandı ama Kerem elini kaldırdı.', diyalog: [['Garson', 'Can I take your plate?'], ['Kerem', 'No, I’m ___ eating!']],
@@ -101,7 +101,7 @@
         tr: 'Hayır, hâlâ yiyorum!', neden: 'İş sürüyor: {I’m still eating}. Lokantada en çok işe yarayan cümlelerden.', ipucu: ['Kerem bitirdi mi? Elini neden kaldırdı?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'already', fiil: 'already / have / tell', durum: 'Mina aynı hikâyeyi anlatmaya başlıyor: tavuk, bisiklet, belediye başkanı ...', diyalog: [['Mina', 'So there was this chicken, and ...'], ['Sen', 'Mina, you ___ me this story! Twice!']], cevap: ['have already told'],
         tani: { 'already told': 'Kısa konuşmada duyulur. Tam hâli {have already told}.', 'have told already': '{me} araya girecek, zarf ortada kalsın: {have already told}.', 'already have told': 'Zarf {have} kelimesinin arkasına sızar: {have already told}.', 'have already tell': '{have} yanında üçüncü biçim: {told}.', 'have yet told': 'Olumluda “çoktan” {already}: {have already told}.' },
-        tr: 'Mina, bu hikâyeyi bana çoktan anlattın! İki kere!', neden: '{have} + {already} + üçüncü biçim: {You’ve already told me}.', ipucu: ['“Çoktan” {have} ile üçüncü biçimin arasına girer.'] },
+        tr: 'Mina, bu hikâyeyi bana çoktan anlattın! İki kere!', neden: 'Mina’nın beklemediği şey: Hikâyeyi çoktan biliyorsun. {already}, {have} ile üçüncü biçimin arasına girer.', ipucu: ['“Çoktan” {have} ile üçüncü biçimin arasına girer.'] },
       { id: 'o7', tur: 'diz', durum: 'Salonda reklamlar dönüyor, arkadaşın hâlâ bilet kuyruğunda. Mesaj atıyorsun.', tr: 'Film daha başlamadı. Koş!', parca: ['The film', 'hasn’t', 'started', 'yet.', 'Run!'], sahte: ['any more.', 'still'],
         neden: '{yet} olumsuz cümlenin sonunda: “daha başlamadı ama başlayacak”.', ipucu: ['“Daha” sona gider. {any more} deseydin film bir daha başlamazdı.'] }
     ],

@@ -80,7 +80,7 @@
         tr: 'Ona niye bu kadar kaba davrandı?', neden: 'Birine karşı davranış: {nice to, kind to, rude to}.', ipucu: ['Kabalık kime yöneldi?', 'Kızgınlık değil, davranış.'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'upset', fiil: 'upset / it', durum: 'Mina sınavdan çıktı. Kâğıdın arka yüzünü görmediğini fark etti.', cumle: 'Don’t be ___ it. It’s only one question.', cevap: ['upset about'],
         tani: { 'upset with': '{upset with} kişiye kırgınlık. Olay için {upset about}.', 'upset for': 'Olay için {upset about}.', 'upset from': '“Buna üzülme”: {upset about}.', 'upset at': 'Buna da rastlarsın. En yaygını {upset about}.' },
-        tr: 'Buna üzülme. Yalnızca bir soru.', neden: '{upset / sad / worried about}: olay {about} ister.', ipucu: ['{worried} hangi edatı alıyorsa bu da onu alır.', 'Üzüldüğü şey bir olay.'] },
+        tr: 'Buna üzülme. Yalnızca bir soru.', neden: 'Onu üzen bir kişi değil, bir olay. Üzüntünün konusu {about} ile söylenir.', ipucu: ['{worried} hangi edatı alıyorsa bu da onu alır.', 'Üzüldüğü şey bir olay.'] },
       { id: 'n7', tur: 'sec', durum: 'Yaşlı adam eldivenini düşürdü, sen koştun, geri verdin.', cumle: 'Thank you! It was very nice ___ you.',
         secenek: ['of', ['from', '“Sizden” gibi düşünme. Davranışı yapan: {nice of you}.'], ['for', '{nice for you} “senin için hoş” demek! Övgü: {nice of you}.']],
         tr: 'Teşekkür ederim! Çok naziksiniz.', neden: '{nice / kind / good of you}: davranışın sahibini övmek.', ipucu: ['Nazik olan sensin.', 'Türkçedeki “sizden” kelimesini unut.'] },
@@ -91,7 +91,7 @@
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'kalip', kok: 'bored', fiil: 'bored / this game', durum: 'Nora üç haftadır aynı oyunu oynuyor. Tablet masanın öbür ucunda.', diyalog: [['Ali', 'Why aren’t you playing?'], ['Nora', 'I’m ___ this game. It’s always the same.']], cevap: ['bored with', 'bored of'],
         tani: { 'bored from': '“Oyundan sıkıldım”daki “-dan” {from} değil: {bored with}.', 'boring with': 'Sıkılan sensin: {bored}. Oyun {boring}.', 'bored by': 'Duyulur. En yaygın kalıp {bored with}.' },
-        tr: 'Bu oyundan sıkıldım. Hep aynı.', neden: '{bored with, fed up with}: bıkkınlık {with} ile.', ipucu: ['{pleased} ile aynı edat.'] },
+        tr: 'Bu oyundan sıkıldım. Hep aynı.', neden: 'Üç hafta aynı oyun, bıktın. Bıkkınlık {with} alır: {bored with, fed up with}.', ipucu: ['{pleased} ile aynı edat.'] },
       { id: 'o2', tur: 'sec', secenekTr: true, durum: 'Bir köpek haberde: bir çocuğu nehirden çıkardı. İki kişi konuşuyor.', diyalog: [['Kerem', 'I feel sorry for the dog.'], ['Mina', 'I’m sorry about the dog.']],
         secenek: ['Kerem köpeğe acıyor, Mina köpeğin yaptığı için özür diliyor.', ['Mina köpeğe acıyor, Kerem köpeğin yaptığı için özür diliyor.', '{feel sorry for}: acımak. Bunu söyleyen Kerem.'], ['İkisi de köpeği sahiplenmek istiyor.', '{sorry} üzüntü ya da özür söyler. Sahiplenmekten söz yok.']],
         tr: 'Kerem: Köpeğe acıyorum. Mina: Köpek için özür dilerim.', neden: '{sorry for}: acımak. {sorry about}: olay için özür.', ipucu: ['Hangisinin köpeği halıya işedi?'] },

@@ -45,10 +45,10 @@
         ['O zamana', 'I’ll be home by then.', 'by then / until then']
       ],
       kullanim: [
-        { ad: 'Son tarih', ac: 'Ödev, fatura, uçak.', gunluk: [['We have to be there by six.', 'En geç altıda orada olmalıyız.']], kariyer: [['Please reply by the end of the day.', 'Lütfen gün sonuna kadar cevap verin.']] },
+        { ad: 'Son tarih', ac: '“En geç” demek: Daha erken olabilir, geç olamaz.', gunluk: [['We have to be there by six.', 'En geç altıda orada olmalıyız.']], kariyer: [['Please reply by the end of the day.', 'Lütfen gün sonuna kadar cevap verin.']] },
         { ad: 'Ne zamana kadar sürüyor?', ac: 'Açık, kapalı, bekliyor, kalıyor.', gunluk: [['The museum’s open until eight.', 'Müze sekize kadar açık.']], kariyer: [['I’m in a meeting until three.', 'Üçe kadar toplantıdayım.']] },
         { ad: '-ene kadar yapma', ac: '{Don’t ... until ...}.', gunluk: [['Don’t eat until everybody’s here.', 'Herkes gelene kadar yeme.']], kariyer: [['Don’t send it until I’ve read it.', 'Ben okuyana kadar gönderme.']] },
-        { ad: '-diğinde çoktan', ac: '{by the time}.', gunluk: [['By the time I woke up, it was noon.', 'Uyandığımda öğlen olmuştu.']], kariyer: [['The job will be finished by the time you’re back.', 'Sen dönene kadar iş bitmiş olur.']] },
+        { ad: '-diğinde çoktan', ac: 'Sen vardığında öbür iş çoktan bitmişti: {by the time} + cümle.', gunluk: [['By the time I woke up, it was noon.', 'Uyandığımda öğlen olmuştu.']], kariyer: [['The job will be finished by the time you’re back.', 'Sen dönene kadar iş bitmiş olur.']] },
         { ad: 'Şimdi', ac: '{by now} ile {until now}.', gunluk: [['They should be home by now.', 'Şimdiye evde olmalılar.']], kariyer: [['Until now, nobody has complained.', 'Şimdiye kadar kimse şikâyet etmedi.']] }
       ],
       yazim: [
@@ -57,7 +57,7 @@
       ],
       tuzaklar: [
         { yanlis: 'Finish it until Friday.', dogru: 'Finish it by Friday.', neden: '“Cumaya kadar bitir”deki “kadar” {until} çağırır. Ama bitirmek bir an: son tarih {by}.' },
-        { yanlis: 'I’ll wait by six.', dogru: 'I’ll wait until six.', neden: 'Beklemek süren bir iş. {by six} dersen altı beklemenin son anı olmaz, bitiş çizgisi olur.' },
+        { yanlis: 'I’ll wait by six.', dogru: 'I’ll wait until six.', neden: 'Beklemek süren bir iş. {by}, altıdan önce bir anda olup bitecek işler içindir: {I’ll finish by six}.' },
         { yanlis: 'By the time you’ll arrive, we’ll be gone.', dogru: 'By the time you arrive, we’ll be gone.', neden: 'Gelecek ana cümlede kalır. {by the time} arkasında geniş zaman, {when, if} gibi.' },
         { yanlis: 'Wait until I will call.', dogru: 'Wait until I call.', neden: '“Arayana kadar”: {until} arkasında {will} yok, geniş zaman var.' },
         { yanlis: 'I’m here until 2019.', dogru: 'I’ve been here since 2019.', neden: '“2019’dan beri” geçmişteki başlangıç: {since}. {until} bitişi söyler.' }
@@ -103,7 +103,7 @@
         olcut: ['Bir {by} + zaman.', 'Bir {until} + zaman ya da cümle.', 'Bir {by the time} ya da {by then}.'], ornek: 'Then I’ll be up by seven. By then you should be ready, too. I’ll make sandwiches while you shower. Don’t lock the door until I’ve found my keys. By the time we get to the station, there’ll be a queue. Can you buy the tickets online tonight? We’re staying until Sunday, right? My mum needs the car by Monday morning.' },
       { id: 'o5', tur: 'sec', durum: 'Kapının önü. Koli elinde, nakliyeci terli.', diyalog: [['Nakliyeci', 'I can wait in the van ___ you’re ready.'], ['Mina', 'Ten minutes, I promise!']],
         secenek: ['until', ['by', 'Beklemek süren bir iş, arkada da cümle var: {until}.'], ['by the time', '{by the time} “-diğinde çoktan” der. “Siz hazır olana kadar”: {until}.']],
-        tr: 'Siz hazır olana kadar kamyonette bekleyebilirim.', neden: 'Süren iş + cümle: {until you’re ready}.', ipucu: ['Beklemek ne kadar sürecek: bir an mı, bir süre mi?'] },
+        tr: 'Siz hazır olana kadar kamyonette bekleyebilirim.', neden: 'Bekleme iş bitene dek sürecek. Süren iş {until} ister, {by} “en geç” demek olurdu.', ipucu: ['Beklemek ne kadar sürecek: bir an mı, bir süre mi?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'finish', fiil: 'finish / by / Friday', durum: 'Usta banyoyu üç haftadır yapıyor. Duş hâlâ mutfakta.', diyalog: [['Usta', 'It’s nearly done!'], ['Sen', 'You said that last week. Please ___!']], cevap: ['finish it by Friday'],
         tani: { 'finish it until friday': 'Bitirmek bir an: {by Friday}.', 'finish by friday': 'Neyi? {finish it by Friday}.', 'finish it at friday': 'En geç cuma: {by Friday}.', 'finish it for friday': 'Buna da rastlarsın. Son tarih için {by Friday}.' },
         tr: 'Lütfen en geç cumaya bitirin!', neden: 'Son tarih: {by Friday}. Bitirmek bir an.', ipucu: ['“En geç cuma.” Neyi bitirecek: {it} araya girer.'] },

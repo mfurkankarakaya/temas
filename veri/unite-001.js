@@ -70,7 +70,7 @@
 
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'simdi', kok: 'cook', durum: 'Nora arıyor. Ocağın başındasın.', diyalog: [['Nora', 'Hi! Can you talk?'], ['Sen', 'Can I call you later? I ___ dinner.'], ['Nora', 'Of course. Enjoy your meal!']], cevap: ['am cooking', 'am making', 'am preparing'],
-        tr: 'Seni sonra arasam? Akşam yemeği pişiriyorum.', neden: 'Yemek ocakta, iş sürüyor.', ipucu: ['Neden konuşamadığını söylüyorsun: şu an süren bir iş var.'] },
+        tr: 'Seni sonra arasam? Akşam yemeği pişiriyorum.', neden: 'Yemek ocakta, pişirme işi konuştuğun anda sürüyor. Süren iş {am} + {-ing} ister.', ipucu: ['Neden konuşamadığını söylüyorsun: şu an süren bir iş var.'] },
       { id: 'o2', tur: 'yaz', zaman: 'simdi', kok: 'look', fiil: 'you / look', durum: 'Mina bilgisayar başında, bir alışveriş sitesinde. Sohbeti sen sürdür.', diyalog: [['Mina', 'I’m on a shopping site.'], ['Sen', 'What ___ for?'], ['Mina', 'A desk lamp.']], cevap: ['are you looking'],
         tr: 'Ne arıyorsun?', neden: 'Arama işi sürüyor ve bu bir soru: {are}, {you}’nun önüne geçer.', ipucu: ['Mina’nın cevabı “masa lambası”. Demek ki soru “ne arıyorsun?”'] },
       { id: 'o3', tur: 'sec', durum: 'Deniz ile Kerem fırında sırada. Bir cümlede anlaşamıyorlar. Sen ne dersin?', secenekTr: true,

@@ -40,7 +40,7 @@
         ['Başta', 'Unless it rains, we’ll walk.', 'unless + cümle, + ana cümle']
       ],
       kullanim: [
-        { ad: 'Uyarı', ac: 'Yapmazsan kötü olur.', gunluk: [['You’ll be cold unless you wear a coat.', 'Palto giymezsen üşürsün.']], kariyer: [['We’ll lose them unless we answer today.', 'Bugün cevap vermezsek onları kaybederiz.']] },
+        { ad: 'Uyarı', ac: 'Tek kurtuluş yolunu söylersin: “-mezsen”. Olumsuzluk {unless} içindedir, yanındaki fiil olumlu kalır.', gunluk: [['You’ll be cold unless you wear a coat.', 'Palto giymezsen üşürsün.']], kariyer: [['We’ll lose them unless we answer today.', 'Bugün cevap vermezsek onları kaybederiz.']] },
         { ad: 'Son çare', ac: '{Don’t ... unless ...}', gunluk: [['Don’t wake him unless it’s important.', 'Önemli değilse onu uyandırma.']], kariyer: [['Don’t sign it unless you’ve read it.', 'Okumadıysan imzalama.']] },
         { ad: 'İzin ve şart', ac: '{as long as}: evet, ama ...', gunluk: [['You can have a cat as long as you feed it.', 'Beslediğin sürece kedin olabilir.']], kariyer: [['You can leave early as long as you tell me.', 'Bana söylediğin sürece erken çıkabilirsin.']] },
         { ad: 'Yazılı şart', ac: '{provided}: sözleşme, duyuru, mektup.', gunluk: [['Pets are welcome provided they’re quiet.', 'Sessiz oldukları sürece evcil hayvanlar kabul edilir.']], kariyer: [['You’ll get the bonus provided you meet your goals.', 'Hedeflerini tutturman şartıyla ikramiyeyi alırsın.']] },
@@ -62,7 +62,7 @@
     normal: [
       { id: 'n1', tur: 'sec', dinle: 'I won’t go unless you come with me.', durum: 'Sınıf toplantısı davetiyesi masada. Mina kollarını kavuşturdu. Ne dedi?', secenekTr: true,
         secenek: ['Benimle gelmezsen gitmem.', ['Benimle gelirsen gitmem.', '{unless}: “-mezse”. Mina seni yanında istiyor.'], ['Sen gitmezsen ben giderim.', '{I won’t go}: Mina gitmem diyor. Şartı senin gelmen.']],
-        tr: 'Benimle gelmezsen gitmem.', neden: '{unless you come} = {if you don’t come}: “gelmezsen”.', ipucu: ['{unless} içinde bir “-mez” saklı.', 'Mina yalnız gitmek istiyor mu?'] },
+        tr: 'Benimle gelmezsen gitmem.', neden: '{unless} olumsuzluğu kendi içinde taşır: “gelmezsen”. Bu yüzden arkasındaki fiil olumlu görünür.', ipucu: ['{unless} içinde bir “-mez” saklı.', 'Mina yalnız gitmek istiyor mu?'] },
       { id: 'n2', tur: 'sec', durum: 'Ev arkadaşın köpeğini getirmek istiyor. Sen halıya bakıyorsun.', cumle: 'Okay, he can stay ___ he doesn’t sleep on my bed.',
         secenek: ['as long as', ['unless', '{unless} zaten “-mezse” der, ardından {doesn’t} anlamı ters çevirir. Şart: {as long as}.'], ['as far as', '{as far as} mesafe ya da “bildiğim kadarıyla”. Şart: {as long as}.']],
         tr: 'Peki, yatağımda uyumadığı sürece kalabilir.', neden: 'İzin + şart: {as long as}, “-dığı sürece”.', ipucu: ['İzin veriyorsun ama bir şartla.', '“-dığı sürece” üç kelime.'] },

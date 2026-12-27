@@ -57,7 +57,7 @@
     normal: [
       { id: 'n1', tur: 'sec', dinle: 'We lived in Adana for ten years.', durum: 'Yeni tanıştığın biri bunu söylüyor. Ne anladın?', secenekTr: true,
         secenek: ['Adana’da yaşadıkları dönem kapanmış.', ['Hâlâ Adana’da yaşıyorlar.', 'O zaman {We have lived in Adana for ten years} derdi. {lived} dönemi kapatır.'], ['Adana’ya taşınmak istiyorlar.', 'Bu bir istek olurdu: {We want to move to Adana.}']],
-        tr: 'On yıl Adana’da yaşadık.', neden: '{lived}: başladı, sürdü, bitti.', ipucu: ['{lived} kelimesinin sonundaki {-ed} ne söylüyor?', 'Dönem açık mı, kapanmış mı?'] },
+        tr: 'On yıl Adana’da yaşadık.', neden: '{lived} o dönemi başı ve sonuyla geçmişte bırakır. Bugün de orada olsalardı {We’ve lived} duyardın.', ipucu: ['{lived} kelimesinin sonundaki {-ed} ne söylüyor?', 'Dönem açık mı, kapanmış mı?'] },
       { id: 'n2', tur: 'diz', durum: 'Sabah dinç uyandın, nedenini söylüyorsun.', tr: 'Dün gece erken yattım.', parca: ['I', 'went', 'to bed', 'early', 'last night.'], sahte: ['go'], alternatif: ['Last night I went to bed early'],
         neden: '{last night} bitmiş bir zaman. {go} fiilinin geçmişi {went}.', ipucu: ['{go} fiili kural dışı. Geçmiş biçimini parçalar arasında bul.', 'Zaman ifadesi cümlenin sonuna yakışır.'] },
       { id: 'n3', tur: 'sec', durum: 'Arkadaşını dün iki kez aradın, açmadı.', cumle: 'Where ___ you yesterday? I called you twice.',

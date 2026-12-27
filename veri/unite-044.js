@@ -75,7 +75,7 @@
         secenek: ['was born', ['am born', 'Doğum geçmişte bitti: {was born}.'], ['born', '{born} tek başına durmaz, {was} ister.']],
         tr: 'Trabzon’da doğdum ama Ankara’da büyüdüm.', neden: 'Doğum geçmişte bir kez oldu. “Doğdum” iki parça ister: {I was born}.', ipucu: ['Doğum ne zaman oldu?', 'İki parça: {was} + ...'] },
       { id: 'n4', tur: 'diz', durum: 'Fotoğraf çekilirken kaçan amcanı anlatıyorsun.', tr: 'Amcam fotoğrafının çekilmesinden nefret eder.', parca: ['My uncle', 'hates', 'being', 'photographed.'], sahte: ['be', 'photographing'],
-        neden: '{hate} yanında {-ing}, edilgen: {being} + {photographed}.', ipucu: ['Amcan çeken mi, çekilen mi?', '{hate} yanında {be} değil, {-ing} almış hâli.'] },
+        neden: '{hate} arkasından {-ing} ister, amcan ise çeken değil çekilen. İkisi birleşince {being photographed} olur.', ipucu: ['Amcan çeken mi, çekilen mi?', '{hate} yanında {be} değil, {-ing} almış hâli.'] },
       { id: 'n5', tur: 'sec', durum: 'İlk maaş gününü bekleyen arkadaşına soruyorsun.', cumle: 'When ___ paid?',
         secenek: ['do you get', ['are you get', '{get} burada normal bir fiil gibi davranır: soruda {do} ister.'], ['get you', 'Soruda {do} gerekir: {do you get paid}.']],
         tr: 'Paranı ne zaman alıyorsun?', neden: '{get} burada {be} gibi değil, sıradan bir fiil gibi davranır: soruda {do/did} gelir.', ipucu: ['{get} bir yardımcı fiil mi, normal bir fiil mi?', '{When do you ...}'] },
@@ -84,7 +84,7 @@
         tr: 'Bana bir form daha getirmem söylendi!', neden: 'Söyleyen görevli, sözü alan sensin. “Bana söylendi”: {I was told}.', ipucu: ['“Bana”yı özne yap.', '{was} + {tell} fiilinin üçüncü biçimi.'] },
       { id: 'n7', tur: 'sec', durum: 'Yeni oyunun kuralları karışık ama Ece sabırla anlatmış.', cumle: 'The rules ___.',
         secenek: ['were explained to us', ['were explained us', '{explain} yanında kişi {to} ile gelir: {explained to us}.'], ['explained to us', 'Kurallar anlatmadı, anlatıldı: {were} eksik.']],
-        tr: 'Kurallar bize anlatıldı.', neden: '{explain something to somebody}: edilgende de {to us} kalır.', ipucu: ['Kurallar anlatan mı, anlatılan mı?', '{explain} kişiyi hangi kelimeyle alır?'] },
+        tr: 'Kurallar bize anlatıldı.', neden: '{explain us} diye bir yapı yok. Kişi her zaman {to} ile gelir, edilgende de {to us} kalır.', ipucu: ['Kurallar anlatan mı, anlatılan mı?', '{explain} kişiyi hangi kelimeyle alır?'] },
       { id: 'n8', tur: 'diz', durum: 'Piknikte gökyüzü bir anda karardı.', tr: 'Fırtınaya yakalandık.', parca: ['We', 'got', 'caught', 'in a storm.'], sahte: ['catch', 'did'],
         neden: 'Beklenmedik olay, konuşma dili: {got} + {caught}.', ipucu: ['Başınıza gelen bir olay: {get}’in geçmişi.', '{catch, caught, caught}'] }
     ],
@@ -106,7 +106,7 @@
         tr: 'Sam: Sonunda köpek yaralandı. Mina: Hayır! Köpeği herkes severdi!', neden: 'Yaralanmak bir olay: {got} olur. Sevilmek süren bir durum: yalnızca {be}.', ipucu: ['Yaralanmak ve sevilmek: hangisi bir anda olur?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'invite', fiil: 'not / get / invite', durum: 'Ofiste herkes müdürün düğününü konuşuyor.', diyalog: [['Deniz', 'What are you going to wear to the wedding?'], ['Sen', 'What wedding? I ___!']], cevap: ['didn’t get invited', 'wasn’t invited', 'haven’t been invited'],
         tani: { 'was not get invited': '{get} normal fiil: olumsuzu {didn’t get invited}.', 'did not got invited': '{did} yanında yalın fiil: {didn’t get invited}.', 'did not invite': 'Bu “davet etmedim” olur: {didn’t get invited}.' },
-        tr: 'Ne düğünü? Ben davet edilmedim ki!', neden: '{get} ile olumsuz: {didn’t get} + {invited}. {wasn’t invited} de olur.', ipucu: ['{get} varsa olumsuzu {did} kurar.'] },
+        tr: 'Ne düğünü? Ben davet edilmedim ki!', neden: 'Konuşma dilinde {get} edilgen kurabilir. {get} sıradan bir fiildir, olumsuzunu {didn’t} yapar.', ipucu: ['{get} varsa olumsuzu {did} kurar.'] },
       { id: 'o7', tur: 'diz', durum: 'Kedi pastadan yemiş ve kaçmış. Kimse bir şey görmemiş.', tr: 'Görülmeden odadan çıktı.', parca: ['She', 'left', 'the room', 'without', 'being', 'seen.'], sahte: ['be', 'seeing'],
         neden: '{without} yanında fiil {-ing} alır. Gören değil, görülen kedi: {being seen}.', ipucu: ['{without} yanında fiil hangi biçimi alır?'] }
     ],

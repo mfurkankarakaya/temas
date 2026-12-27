@@ -55,10 +55,10 @@
       ],
       kullanim: [
         { ad: 'Eşya tarif ederken', ac: 'Kayıp eşya, alışveriş, bitpazarı.', gunluk: [['It’s a small black leather purse.', 'Küçük, siyah, deri bir cüzdan.']], kariyer: [['We need a big round table.', 'Büyük, yuvarlak bir masaya ihtiyacımız var.']] },
-        { ad: 'İnsan tarif ederken', ac: 'Boy, saç, göz.', gunluk: [['He’s got long dark hair.', 'Uzun, koyu renk saçları var.']], kariyer: [['Look for a tall young man in a suit.', 'Takım elbiseli, uzun boylu, genç bir adam ara.']] },
-        { ad: 'look, seem + sıfat', ac: 'Dışarıdan nasıl görünüyor?', gunluk: [['You look different. New glasses?', 'Farklı görünüyorsun. Yeni gözlük mü?']], kariyer: [['The client seemed pleased.', 'Müşteri memnun görünüyordu.']] },
+        { ad: 'İnsan tarif ederken', ac: 'Birden çok sıfat yan yana gelince sıra bellidir: önce boy, sonra yaş, sonra renk.', gunluk: [['He’s got long dark hair.', 'Uzun, koyu renk saçları var.']], kariyer: [['Look for a tall young man in a suit.', 'Takım elbiseli, uzun boylu, genç bir adam ara.']] },
+        { ad: 'look, seem + sıfat', ac: 'Yapılan işi değil, dışarıdan görünen hâli anlatırsın; bu yüzden zarf değil sıfat gelir.', gunluk: [['You look different. New glasses?', 'Farklı görünüyorsun. Yeni gözlük mü?']], kariyer: [['The client seemed pleased.', 'Müşteri memnun görünüyordu.']] },
         { ad: 'smell, taste, feel, sound', ac: 'Burun, dil, el, kulak.', gunluk: [['Something smells delicious!', 'Bir şey nefis kokuyor!']], kariyer: [['That sounds reasonable.', 'Kulağa makul geliyor.']] },
-        { ad: 'first, next, last + sayı', ac: 'Sayı arkada kalır.', gunluk: [['The first two days were cold.', 'İlk iki gün soğuktu.']], kariyer: [['Please read the last three pages.', 'Lütfen son üç sayfayı oku.']] }
+        { ad: 'first, next, last + sayı', ac: 'Türkçede “iki ilk gün” demeyiz, İngilizcede de sayı arkada kalır: {the first two days}.', gunluk: [['The first two days were cold.', 'İlk iki gün soğuktu.']], kariyer: [['Please read the last three pages.', 'Lütfen son üç sayfayı oku.']] }
       ],
       yazim: [
         ['a big old brown bag', 'Farklı türden sıfatların arasına and girmez. Virgül de çoğu zaman gerekmez.'],
@@ -79,10 +79,10 @@
         tr: 'Büyük, eski, kahverengi bir çanta kaybettim.', neden: 'Boy, yaş, renk: {big old brown}. Kulağın bu sırayı bekler.', ipucu: ['Üç sıfat var: boy, yaş, renk.', 'Çantadan hemen önceki kelime rengi söylüyor.'] },
       { id: 'n2', tur: 'sec', durum: 'Kuzenin yeni arabasını gönderdi. Kibrit kutusu kadar, kıpkırmızı.', cumle: 'Look! He’s bought ___!',
         secenek: ['a small red car', ['a red small car', 'Boy renkten önce gelir: {small red}.'], ['a car small red', 'Sıfatlar isimden önce durur: {a small red car}.']],
-        tr: 'Bak! Küçük, kırmızı bir araba almış!', neden: 'Boy → renk → isim.', ipucu: ['Biri boy, biri renk. Hangisi arabaya daha yakın?', 'Renk değişmez, isme yakın durur.'] },
+        tr: 'Bak! Küçük, kırmızı bir araba almış!', neden: 'Birden çok sıfatın sırası bellidir: Önce boy, sonra renk gelir, isim en sonda kalır.', ipucu: ['Biri boy, biri renk. Hangisi arabaya daha yakın?', 'Renk değişmez, isme yakın durur.'] },
       { id: 'n3', tur: 'yaz', zaman: 'kalip', kok: 'look', fiil: 'look / tired', durum: 'Ece kapıda. Gözlerinin altı mosmor, ayakkabısının tekini ters giymiş.', cumle: 'Oh, Ece. You ___! Sit down.', cevap: ['look tired'],
         tani: { 'look tiredly': '{look} “görünmek” olunca sıfat ister: {look tired}.', 'look like tired': '{like} isimden önce gelir. Sıfatla yalnızca {look tired}.', 'are look tired': 'Tek fiil yeter: {look tired}.', 'look tiring': 'Yorulan o: {tired}.', 'looks tired': '{You} yanında {-s} olmaz: {look tired}.' },
-        tr: 'Ah Ece. Yorgun görünüyorsun! Otur.', neden: '{look} + sıfat: “... görünmek”.', ipucu: ['“Yorgun görün-”: araya hiçbir şey girmez.', '{You are tired}: {are} yerine {look} koy.'] },
+        tr: 'Ah Ece. Yorgun görünüyorsun! Otur.', neden: 'Ece bir iş yapmıyor, dışarıdan öyle görünüyor. {look} bu anlamda zarf değil sıfat ister: {tired}.', ipucu: ['“Yorgun görün-”: araya hiçbir şey girmez.', '{You are tired}: {are} yerine {look} koy.'] },
       { id: 'n4', tur: 'diz', durum: 'Dedenin sandığından bir kutu çıktı. İçinden toz ve bir masal kokusu yayılıyor.', tr: 'Eski, güzel, ahşap bir kutu buldum.', parca: ['I found', 'a beautiful', 'old', 'wooden', 'box.'], sahte: ['woods', 'oldly'],
         neden: 'Görüş ({beautiful}), yaş ({old}), neyden ({wooden}), sonra isim.', ipucu: ['Senin görüşün en önde.', 'Neyden yapıldığı isme en yakın.'] },
       { id: 'n5', tur: 'sec', durum: 'Mutfaktan tarçın ve tereyağı kokusu geliyor. Burnun seni ele verdi.', cumle: 'Mmm! That smells ___!',

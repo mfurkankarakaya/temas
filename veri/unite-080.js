@@ -45,7 +45,7 @@
         ['Kap ve içindeki', 'a tea cup / a cup of tea', 'boş kap / dolu kap']
       ],
       kullanim: [
-        { ad: 'Meslek ve yer', ac: 'Türkçedeki tamlama, eksiz.', gunluk: [['Is there a bus stop near here?', 'Yakında otobüs durağı var mı?']], kariyer: [['My brother’s a hotel manager.', 'Kardeşim otel müdürü.']] },
+        { ad: 'Meslek ve yer', ac: 'Türkçedeki “otobüs durağı” gibi, ama ek almadan yan yana. Asıl şey sonda durur.', gunluk: [['Is there a bus stop near here?', 'Yakında otobüs durağı var mı?']], kariyer: [['My brother’s a hotel manager.', 'Kardeşim otel müdürü.']] },
         { ad: 'Yemek', ac: 'Öndeki malzeme, sondaki yemek.', gunluk: [['Grandma’s apple pie is dangerous.', 'Büyükannemin elmalı turtası tehlikeli.']], kariyer: [['Today’s special is fish soup.', 'Günün yemeği balık çorbası.']] },
         { ad: 'Süre, uzunluk, tutar', ac: 'Öne geçince birim tekil.', gunluk: [['We had a six-hour delay.', 'Altı saat rötar yaptık.']], kariyer: [['It’s a two-day course.', 'İki günlük bir kurs.']] },
         { ad: 'Yaş', ac: 'İsim gelirse tekil ve tireli.', gunluk: [['A four-year-old boy fixed my phone.', 'Dört yaşında bir oğlan telefonumu düzeltti.']], kariyer: [['They sell a twenty-year-old cheese.', 'Yirmi yıllık bir peynir satıyorlar.']] },
@@ -84,7 +84,7 @@
         tr: 'Üç saatlik filmdi! Bana kahve lazım.', neden: 'Sayı + birim isimden önce gelince tekil kalır: {three-hour}.', ipucu: ['“Üç saatlik film”: burada saat bir sıfat gibi.', 'Birimin sonundaki {-s} düşer mi?'] },
       { id: 'n7', tur: 'sec', durum: 'Mina telefonda, sesi titriyor. Yarın büyük şirketin kapısını çalacak.', cumle: 'I’ve got a ___ tomorrow. Wish me luck!',
         secenek: ['job interview', ['interview job', 'Asıl şey sonda: görüşme. {job interview}.'], ['jobs interview', 'İlk isim tekil kalır: {job interview}.']],
-        tr: 'Yarın iş görüşmem var. Bana şans dile!', neden: 'Türü {job}, asıl şey {interview}.', ipucu: ['Yarın olacak şey iş mi, görüşme mi?', 'Türkçedeki sırayla aynı.'] },
+        tr: 'Yarın iş görüşmem var. Bana şans dile!', neden: '“İş görüşmesi” gibi, asıl şey sonda durur: {interview}. Öndeki {job} yalnızca hangi tür olduğunu söyler.', ipucu: ['Yarın olacak şey iş mi, görüşme mi?', 'Türkçedeki sırayla aynı.'] },
       { id: 'n8', tur: 'diz', durum: 'Okul çıkışı Sam gözlerine inanamıyor, telefonunda bir video.', tr: 'On yaşında bir kız uçak kullanmış!', parca: ['A ten-year-old', 'girl', 'has flown', 'a plane!'], sahte: ['A ten-years-old', 'flew'],
         neden: 'İsimden önce yaş tekil ve tireli: {ten-year-old}.', ipucu: ['Yaş isimden önce: birim ek alır mı?', '{She’s ten years old} derken durum başka.'] }
     ],

@@ -51,9 +51,9 @@
         ['Ev', 'Let’s go home.', 'home, to yok']
       ],
       kullanim: [
-        { ad: 'Okul, üniversite', ac: 'Okuyan için yalın.', gunluk: [['What did you learn at school today?', 'Bugün okulda ne öğrendin?'], ['The school has a new roof.', 'Okulun yeni bir çatısı var.']], kariyer: [['She’s studying law at university.', 'Üniversitede hukuk okuyor.']] },
+        { ad: 'Okul, üniversite', ac: 'Öğrenci olarak gidiyorsan yalın. Binadan söz ediyorsan {the}.', gunluk: [['What did you learn at school today?', 'Bugün okulda ne öğrendin?'], ['The school has a new roof.', 'Okulun yeni bir çatısı var.']], kariyer: [['She’s studying law at university.', 'Üniversitede hukuk okuyor.']] },
         { ad: 'Hastane', ac: 'Yatan hasta için yalın.', gunluk: [['My uncle’s still in hospital.', 'Amcam hâlâ hastanede yatıyor.']], kariyer: [['The hospital needs more nurses.', 'Hastaneye daha çok hemşire lazım.']] },
-        { ad: 'Hapishane', ac: 'Mahkûm için yalın.', gunluk: [['He went to prison for five years.', 'Beş yıl hapis yattı.']], kariyer: [['She teaches music at the prison.', 'Hapishanede müzik dersi veriyor.']] },
+        { ad: 'Hapishane', ac: 'Ceza çeken için yalın. Orada çalışan ya da ziyaret eden için {the}.', gunluk: [['He went to prison for five years.', 'Beş yıl hapis yattı.']], kariyer: [['She teaches music at the prison.', 'Hapishanede müzik dersi veriyor.']] },
         { ad: 'bed ve work', ac: 'Uyumak ve çalışmak için yalın.', gunluk: [['It’s time to go to bed.', 'Yatma vakti.'], ['Don’t jump on the bed!', 'Yatağın üstünde zıplama!']], kariyer: [['I start work at nine.', 'İşe dokuzda başlarım.']] },
         { ad: 'home', ac: 'Hareketle gelince {to} yok.', gunluk: [['I walked home in the rain.', 'Yağmurda eve yürüdüm.']], kariyer: [['Do you work at home on Fridays?', 'Cumaları evde mi çalışıyorsun?']] }
       ],
@@ -87,7 +87,7 @@
         tr: 'Okulun önündeki durakta buluşalım.', neden: 'Durağın yerini tarif ediyorsun. Okul burada yalnızca bir bina: {the school}.', ipucu: ['Oraya derse mi gidiyorsunuz, buluşmaya mı?', 'Burada okul yalnızca bir bina.'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'work', fiil: '? / work', durum: 'Kapıyı bir çocuk açtı. Annesini soruyorsun, kadın hafta içi her gün fabrikada.', cumle: 'My mum isn’t here. She’s ___.', cevap: ['at work', 'still at work'],
         tani: { 'at the work': 'Kalıp yalın: {at work}.', 'in work': 'Kalıbın edatı {at}: {at work}.', working: 'Olur ama kök {work} isim olarak isteniyor: {at work}.', 'on work': 'Kalıbın edatı {at}: {at work}.', work: 'Edat eksik: {at work}.', 'at her work': 'Kalıp yalın: {at work}.' },
-        tr: 'Annem burada değil. İşte.', neden: '{at work, at school, at home}: üçü de {at} ile, yalın.', ipucu: ['{at home} derken hangi edatı kullanıyorsun?', '“İşte” iki kelime: edat ve yalın isim.'] },
+        tr: 'Annem burada değil. İşte.', neden: 'Kadın bir binada değil, işinin başında. {work} bu anlamda {the} almaz: {at work}.', ipucu: ['{at home} derken hangi edatı kullanıyorsun?', '“İşte” iki kelime: edat ve yalın isim.'] },
       { id: 'n7', tur: 'sec', durum: 'Kerem’in elinde fırça, tulumu boya içinde. Dün cezaevinin yemekhanesindeydi.', cumle: 'I spent yesterday at ___. The kitchen’s yellow now!',
         secenek: ['the prison', ['prison', 'Yalın {prison} mahkûm demek! Kerem boyacı: {the prison}.'], ['to prison', '{at} zaten var, {to} gelmez: {the prison}.']],
         tr: 'Dünü hapishanede geçirdim. Mutfak artık sarı!', neden: 'Kerem oraya boya için gitti. Başka iş için gidilen yer bina sayılır: {the prison}.', ipucu: ['Kerem mahkûm mu, boyacı mı?', 'Yalın olsaydı annesi ağlardı.'] },

@@ -45,11 +45,11 @@
         ['Aynı an, iki yol', 'during the flight = while I was flying', 'isim ya da cümle']
       ],
       kullanim: [
-        { ad: 'Hikâyenin zamanı', ac: 'Olay adı: {during}.', gunluk: [['We met during the war.', 'Savaş sırasında tanıştık.']], kariyer: [['Two people left during my talk.', 'Konuşmam sırasında iki kişi çıktı.']] },
-        { ad: 'Ne kadar sürdü?', ac: 'Süre: {for}.', gunluk: [['I’ve been awake for twenty hours.', 'Yirmi saattir uyanığım.']], kariyer: [['We talked for five minutes.', 'Beş dakika konuştuk.']] },
-        { ad: 'İki iş bir arada', ac: 'Cümle: {while}.', gunluk: [['Don’t talk while you’re eating.', 'Yemek yerken konuşma.']], kariyer: [['I’ll book the room while you call them.', 'Sen onları ararken ben odayı ayırtırım.']] },
+        { ad: 'Hikâyenin zamanı', ac: '“Ne zaman?” sorusunun cevabı. {during} yanına bir olayın adını alır.', gunluk: [['We met during the war.', 'Savaş sırasında tanıştık.']], kariyer: [['Two people left during my talk.', 'Konuşmam sırasında iki kişi çıktı.']] },
+        { ad: 'Ne kadar sürdü?', ac: '“Ne kadar?” sorusunun cevabı. {for} yanına sayılabilen bir süre alır.', gunluk: [['I’ve been awake for twenty hours.', 'Yirmi saattir uyanığım.']], kariyer: [['We talked for five minutes.', 'Beş dakika konuştuk.']] },
+        { ad: 'İki iş bir arada', ac: 'İki iş aynı anda sürüyor. {while} yanına özneli, fiilli bir cümle alır.', gunluk: [['Don’t talk while you’re eating.', 'Yemek yerken konuşma.']], kariyer: [['I’ll book the room while you call them.', 'Sen onları ararken ben odayı ayırtırım.']] },
         { ad: 'Yardım istemek', ac: '{while} + geniş zaman.', gunluk: [['Can you watch him while I shower?', 'Ben duş alırken ona bakar mısın?']], kariyer: [['Could you wait here while I check?', 'Ben bakarken burada bekler misiniz?']] },
-        { ad: 'Karşıtlık', ac: '{while}: “oysa”.', gunluk: [['He loves the city, while I love the sea.', 'O şehri sever, ben denizi.']], kariyer: [['Sales went up, while costs stayed the same.', 'Satışlar arttı, giderler ise aynı kaldı.']] }
+        { ad: 'Karşıtlık', ac: 'Zaman değil, iki tarafı karşı karşıya koyuyor: “oysa, ise”.', gunluk: [['He loves the city, while I love the sea.', 'O şehri sever, ben denizi.']], kariyer: [['Sales went up, while costs stayed the same.', 'Satışlar arttı, giderler ise aynı kaldı.']] }
       ],
       yazim: [
         ['for a while', '“Bir süre”: while burada isim olmuş. I rested for a while.'],
@@ -73,18 +73,18 @@
         tr: 'İki saat konuştuk!', neden: '{two hours} bir ölçü: “ne kadar sürdü?” sorusuna {for} cevap verir.', ipucu: ['{two hours} bir olay mı, bir ölçü mü?', '“Ne kadar süre?” sorusunun kelimesi.'] },
       { id: 'n3', tur: 'yaz', zaman: 'kalip', kok: 'sleep', fiil: 'while / I / sleep', durum: 'Sabah uyandın, buzdolabı boş, kardeşin suçlu suçlu bakıyor.', cumle: 'Somebody ate everything ___!', cevap: ['while I was sleeping', 'while I was asleep', 'while I slept', 'as I was sleeping'],
         tani: { 'during i was sleeping': '{during} isim ister. Arkada cümle var: {while I was sleeping}.', 'while i am sleeping': 'Hikâye dün gecede: {was sleeping}.', 'during my sleep': 'Anlaşılır ama burada {while} ile kur: {while I was sleeping}.', 'while sleeping': 'Uyuyan sensin, yiyen başkası! {while I was sleeping}.' },
-        tr: 'Ben uyurken biri her şeyi yemiş!', neden: '{while} + özne + fiil: “-ken”.', ipucu: ['“Ben uyur-ken”: özne ve fiil.', 'Hikâye dün gece, süren bir iş.'] },
+        tr: 'Ben uyurken biri her şeyi yemiş!', neden: 'Yemek, sen uyurken bitti. Arkada özne ve fiil varsa {during} değil {while} gelir.', ipucu: ['“Ben uyur-ken”: özne ve fiil.', 'Hikâye dün gece, süren bir iş.'] },
       { id: 'n4', tur: 'diz', durum: 'Ustaya sesleniyorsun. O tavanda, sen merdivenin altındasın.', tr: 'Sen onu tamir ederken ben merdiveni tutarım.', parca: ['I’ll hold', 'the ladder', 'while', 'you fix it.'], sahte: ['during', 'you’ll fix it.'], alternatif: ['While you fix it, I’ll hold the ladder.'],
         neden: '{while} + geniş zaman: gelecekte iki iş bir arada.', ipucu: ['“Tamir eder-ken”: cümle.', '{will} yalnızca ana yarıda.'] },
       { id: 'n5', tur: 'sec', durum: 'Düğün salonunun önü. Herkes el sallıyor, sen ıslaksın.', cumle: 'It started raining ___ the wedding!',
         secenek: ['during', ['while', '{while} özne ve fiil ister: {while they were getting married}. Arkada isim var: {during}.'], ['for', '{for} süre söyler. Olay adı: {during}.']],
-        tr: 'Düğün sırasında yağmur başladı!', neden: 'Olayın adı: {during the wedding}.', ipucu: ['{the wedding}: isim mi, cümle mi, süre mi?', '“Sırasında”.'] },
+        tr: 'Düğün sırasında yağmur başladı!', neden: '{the wedding} bir isim, içinde fiil yok. Bir olayın adından önce {while} değil {during} gelir.', ipucu: ['{the wedding}: isim mi, cümle mi, süre mi?', '“Sırasında”.'] },
       { id: 'n6', tur: 'yaz', zaman: 'kalip', kok: 'for', fiil: 'for / a week', durum: 'Doktor diz filmine baktı, reçeteyi uzattı.', cumle: 'Don’t run ___, please.', cevap: ['for a week', 'for at least a week', 'for one week'],
         tani: { 'during a week': 'Bir süre: {for a week}.', 'since a week': '{since} başlangıç noktası ister: {for a week}.', 'while a week': '{while} cümle ister: {for a week}.', 'a week': '“Bir hafta boyunca”: {for} de gerekir.' },
         tr: 'Lütfen bir hafta koşma.', neden: 'Koşmama süresi bir hafta: ölçünün önünde {for}.', ipucu: ['“Bir hafta boyunca”: ne kadar süre?', '{for} + ölçü.'] },
       { id: 'n7', tur: 'sec', durum: 'Kursa yeni başlayan Deniz sıkılmış gibi görünüyor.', cumle: 'She drew cats ___ the teacher was talking.',
         secenek: ['while', ['during', '{during} isim ister: {during the lesson}. Arkada cümle var: {while}.'], ['for', '{for} süre söyler. Arkada cümle var: {while}.']],
-        tr: 'Öğretmen konuşurken kedi çizdi.', neden: 'Arkada özne ve fiil: {while}.', ipucu: ['{the teacher was talking}: özne ve fiil var.', '“-ken”.'] },
+        tr: 'Öğretmen konuşurken kedi çizdi.', neden: 'Arkada bir cümle başlıyor: {the teacher was talking}. {during} yalnızca isim alır, cümleye {while} yakışır.', ipucu: ['{the teacher was talking}: özne ve fiil var.', '“-ken”.'] },
       { id: 'n8', tur: 'diz', durum: 'Uzun uçuştan sonra Ali’nin gözleri kapanıyor.', tr: 'Uçuş sırasında altı film izledim.', parca: ['I watched', 'six films', 'during', 'the flight.'], sahte: ['while', 'for'],
         neden: 'Olayın adı: {during the flight}. Cümle olsaydı {while I was flying}.', ipucu: ['{the flight} bir isim.', '“Sırasında”.'] }
     ],
@@ -92,7 +92,7 @@
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'kalip', kok: 'for', fiil: 'for / hour', durum: 'Kahve bitmiş, telefonun şarjı da. Nora sonunda kapıda.', diyalog: [['Nora', 'Have you been here long?'], ['Sen', '___! Where were you?']], cevap: ['For an hour', 'For over an hour', 'For more than an hour'],
         tani: { 'during an hour': 'Süre: {For an hour}.', 'since an hour': '{since} başlangıç noktası ister: {For an hour}.', 'for a hour': '{h} okunmaz, sesli başlar: {an hour}.', 'an hour': 'Cevap da {for} ister: {For an hour}.' },
-        tr: 'Bir saattir! Neredeydin?', neden: '“Bir saat-tir”: süre, {for}.', ipucu: ['{Have you been ... long?} süre sorar. Cevabı süre.'] },
+        tr: 'Bir saattir! Neredeydin?', neden: '“Bir saattir” ne kadar beklediğini söylüyor. Süreyi {for} ölçer; {during} yanına bir olayın adı gelir.', ipucu: ['{Have you been ... long?} süre sorar. Cevabı süre.'] },
       { id: 'o2', tur: 'sec', secenekTr: true, durum: 'İki kişi aynı geceyi anlatıyor.', diyalog: [['Ali', 'I read during the night.'], ['Nora', 'I read for the whole night.']],
         secenek: ['Ali gecenin bir bölümünde okumuş, Nora sabaha kadar.', ['Nora gecenin bir bölümünde okumuş, Ali sabaha kadar.', '{for the whole night}: bütün gece boyunca. Bunu söyleyen Nora.'], ['İkisi de gece hiç uyumamış.', 'Ali’nin {during the night} dediği “gecenin bir vakti” olabilir.']],
         tr: 'Ali: Geceleyin okudum. Nora: Bütün gece okudum.', neden: '{during} zamanı gösterir, {for} ne kadar sürdüğünü.', ipucu: ['Hangisi sürenin tamamını söylüyor?'] },

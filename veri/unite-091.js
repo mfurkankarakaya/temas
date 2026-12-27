@@ -87,7 +87,7 @@
         secenek: ['every', ['each of', 'Sıklık söylüyorsun ve {of} burada boşta kalır: {every summer}.'], ['all', '{all summer} “bütün yaz boyunca” olurdu. “Her yaz”: {every summer}.']],
         tr: 'Her yaz aynı köye gideriz.', neden: '“Ne sıklıkta?” sorusunun cevabı {every} ile gelir.', ipucu: ['Tek bir yazdan mı, tekrarlanan yazlardan mı söz ediyor?', '{every day, every week} gibi.'] },
       { id: 'n8', tur: 'diz', durum: 'Otel müdürü gururla koridoru gösteriyor. Altı kapı, altı renk.', tr: 'Her odanın kendi rengi var.', parca: ['Each', 'room', 'has', 'its own', 'colour.'], sahte: ['rooms', 'have'],
-        neden: '{each} + tekil isim + tekil fiil: {each room has}.', ipucu: ['{Each} arkasında isim tekil mi, çoğul mu?', 'Fiil de tekil kalır.'] }
+        neden: 'Altı oda var, sen her birine ayrı ayrı bakıyorsun. {each} tekil isim ve tekil fiil ister: {has}.', ipucu: ['{Each} arkasında isim tekil mi, çoğul mu?', 'Fiil de tekil kalır.'] }
     ],
 
     orta: [

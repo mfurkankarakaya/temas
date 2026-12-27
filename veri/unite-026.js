@@ -72,7 +72,7 @@
         tr: 'Dedem gençken denizde beş kilometre yüzebiliyordu.', neden: 'Geçmişteki genel beceri: {could} + yalın fiil.', ipucu: ['Bugünkü bir beceri mi, eski bir beceri mi?', '{could} yanında fiil hangi biçimde?'] },
       { id: 'n4', tur: 'yaz', zaman: 'kalip', kok: 'come', fiil: 'will / be able to / come', durum: 'Nora cumartesi doğum günü yapıyor. O gün boşsun.', cumle: 'Great news! I ___ to your party.', cevap: ['will be able to come'],
         tani: { 'can come': 'Bu da doğru ve doğal. Burada {can}’in {will} ile giremediği kalıbı çalışıyoruz: {will be able to come}.', 'will can come': '{will} ile {can} yan yana gelmez. {can} yerini {be able to}’ya bırakır.' },
-        tr: 'Harika haber! Partine gelebileceğim.', neden: '{will} + {be able to} + yalın fiil: “-ebileceğim”.', ipucu: ['{will} yanında {can} duramaz.', '{will} + {be able to} + yalın fiil.'] },
+        tr: 'Harika haber! Partine gelebileceğim.', neden: '“Gelebileceğim” iki bilgiyi üst üste koyar. {will} ile {can} yan yana gelemediği için {be able to} devreye girer.', ipucu: ['{will} yanında {can} duramaz.', '{will} + {be able to} + yalın fiil.'] },
       { id: 'n5', tur: 'sec', durum: 'Asansör bozulmuştu, içeridekiler bir saat bekledi. Sonra kapı açıldı.', cumle: 'The lift stopped, but everyone ___ out in the end.',
         secenek: ['managed to get', ['could get', 'Tek bir olayda, zorlukla başarılmış bir iş var. {could} genel beceriyi anlatır.'], ['managed get', '{manage} ile fiil arasında {to} gerekir.']],
         tr: 'Asansör durdu ama sonunda herkes çıkmayı başardı.', neden: 'O kez, zor da olsa: {managed to get}. {was able to get} de olurdu.', ipucu: ['Genel bir beceri mi, o günkü bir başarı mı?', '“Başardı” = {manage}.'] },
@@ -83,13 +83,13 @@
         tr: 'Her yere baktım ama kumandayı bulamadım.', neden: 'Olumsuzda {couldn’t} tek olay için de kullanılır.', ipucu: ['{looked} geçmişte. {can’t} nasıl değişir?', '{could} + {not} + yalın fiil.'] },
       { id: 'n8', tur: 'sec', durum: 'İş ilanını okuyorsun.', cumle: 'You must ___ two languages for this job.',
         secenek: ['be able to speak', ['can speak', '{must} yanında ikinci bir yardımcı fiil, {can}, duramaz.'], ['able to speak', '{able} bir sıfat. Önünde {be} gerekir.']],
-        tr: 'Bu iş için iki dil konuşabilmelisin.', neden: '{must} + {be able to} + yalın fiil.', ipucu: ['{must} ile {can} yan yana gelir mi?', '{able} sıfatının önünde hangi fiil durur?'] }
+        tr: 'Bu iş için iki dil konuşabilmelisin.', neden: '{must} ile {can} yan yana duramaz. “-ebilmek” anlamını burada {be able to} taşır.', ipucu: ['{must} ile {can} yan yana gelir mi?', '{able} sıfatının önünde hangi fiil durur?'] }
     ],
 
     orta: [
       { id: 'o1', tur: 'yaz', zaman: 'kalip', kok: 'help', fiil: 'might / be able to / help', durum: 'Sam’in bilgisayarı açılmıyor. Ece bu işlerden anlar ama emin değilsin.', diyalog: [['Sam', 'My laptop won’t start.'], ['Sen', 'Ask Ece. She ___ you.']], cevap: ['might be able to help'],
         tani: { 'might can help': '{might} ile {can} yan yana gelmez. {can} yerini {be able to}’ya bırakır.', 'can help': 'Emin olsaydın olurdu. “Belki yardım edebilir” için {might be able to help}.', 'might help': 'Doğru bir cümle: belki yardım eder. “Edebilir” anlamı için {might be able to help}.' },
-        tr: 'Ece’ye sor. Belki sana yardım edebilir.', neden: '{might} yanında {can} yerine {be able to}.', ipucu: ['“Belki” + “-ebilir”. İki yardımcı yan yana gelmiyor.'] },
+        tr: 'Ece’ye sor. Belki sana yardım edebilir.', neden: '“Belki yardım edebilir” derken {might} yanına {can} gelemez. Yerini {be able to} alır.', ipucu: ['“Belki” + “-ebilir”. İki yardımcı yan yana gelmiyor.'] },
       { id: 'o2', tur: 'yaz', zaman: 'kalip', kok: 'see', fiil: 'you / could / see', durum: 'Nora tatilde kaldığı oteli anlatıyor. Denizi görüp göremediklerini sor.', diyalog: [['Nora', 'Our hotel was right on the beach.'], ['Sen', 'Lucky you! ___ the sea from your room?'], ['Nora', 'Yes, every morning!']], cevap: ['Could you see', 'Were you able to see'],
         tani: { 'can you see': 'Tatil bitti, {was} dedi. Geçmişte {Could you see}.', 'did you see': 'Bu “gördün mü” der. “Görebiliyor muydun” için {Could you see}.' },
         tr: 'Ne şanslısınız! Odanızdan denizi görebiliyor muydunuz?', neden: 'Geçmişte duyu fiiliyle: {Could you see}.', ipucu: ['Nora {was} dedi. {can} geçmişte ne olur?'] },
@@ -103,7 +103,7 @@
         tr: 'Hayır ama yarın bitirebilirim.', neden: '{will be able to}. {I can finish it tomorrow} da çok doğal olurdu.', ipucu: ['{able} yalnız kalmaz. Önünde ne olmalı?'] },
       { id: 'o6', tur: 'yaz', zaman: 'kalip', kok: 'fix', fiil: 'managed to / fix', durum: 'Musluk üç gündür akıyordu. Baban iki saat uğraştı, artık akmıyor.', diyalog: [['Ece', 'Is the tap still leaking?'], ['Sen', 'No. It was difficult, but Dad ___ it last night.']], cevap: ['managed to fix', 'was able to fix'],
         tani: { 'could fix': 'O gece zorlukla başarmış. {could} genel beceriyi anlatır: {managed to fix}.' },
-        tr: 'Hayır. Zordu ama babam dün gece onarmayı başardı.', neden: 'Zor ama oldu: {managed to fix}.', ipucu: ['{manage} geçmişe girer, asıl fiil yalın kalır.'] },
+        tr: 'Hayır. Zordu ama babam dün gece onarmayı başardı.', neden: 'İki saat uğraştı ve sonunda oldu. Zorlanarak başarılan tek bir iş {managed to} ile anlatılır.', ipucu: ['{manage} geçmişe girer, asıl fiil yalın kalır.'] },
       { id: 'o7', tur: 'diz', durum: 'Konserden en arkada yer bulmuştunuz.', tr: 'Sahneyi görebiliyorduk ama sözleri duyamıyorduk.', parca: ['We could', 'see', 'the stage,', 'but', 'we couldn’t', 'hear', 'the words.'], sahte: ['heard'],
         neden: 'Duyu fiilleriyle geçmişte {could} ve {couldn’t}. Fiiller yalın.', ipucu: ['Geçmişi {could} taşıyor. Fiiller nasıl kalır?'] }
     ],

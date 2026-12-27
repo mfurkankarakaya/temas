@@ -41,7 +41,7 @@
       gecmis: ['It [was|be] forty *degrees* in the shade.', 'Gölgede kırk dereceydi.'], gelecek: ['The temperature [will fall|fall] by ten *degrees*.', 'Sıcaklık on derece düşecek.'] } },
     { id: 'pull', en: 'pull', tr: 'çekmek', tur: 'fiil', sira: 799, bicim: 'pull / pulls, pulling, pulled', not: 'Kapının üstünde yazar: {Pull}, “çekiniz”. Tersi {push}, “itiniz”. Şaka yapıp kandırmak {pull somebody’s leg}: bacağını çekmek!', cumle: {
       genis: ['This horse [pulls|pull] a heavy cart.', 'Bu at ağır bir arabayı çeker.'], simdi: ['The dog [is pulling|pull] me into the park.', 'Köpek beni parka çekiyor.'],
-      gecmis: ['She [pulled|pull] the wrong door.', 'Kapının çekilmeyenini çekti.'], gelecek: ['The dentist [will pull|pull] the tooth out.', 'Diş hekimi dişi çekecek.'] } },
+      gecmis: ['She [pulled|pull] the wrong door.', 'Yanlış kapıyı çekti.'], gelecek: ['The dentist [will pull|pull] the tooth out.', 'Diş hekimi dişi çekecek.'] } },
     { id: 'red', en: 'red', tr: 'kırmızı', tur: 'sıfat', sira: 800, bicim: 'red, redder, reddest', not: 'Domates, kalp, kırmızı ışık. Kızıl saç {red hair}. Yüzü kızarmak {go red}. Bütçede {in the red}: “ekside”.', cumle: {
       genis: ['The light [is|be] *red*. Stop!', 'Işık kırmızı. Dur!'], simdi: ['Your face [is turning|turn] *red*.', 'Yüzün kızarıyor.'],
       gecmis: ['He [wore|wear] a *red* jacket.', 'Kırmızı bir ceket giydi.'], gelecek: ['I [will paint|paint] the door *red*.', 'Kapıyı kırmızıya boyayacağım.'] } },

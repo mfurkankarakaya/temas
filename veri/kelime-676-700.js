@@ -7,7 +7,7 @@
       genis: ['The sea [is|be] *cold* in May.', 'Deniz mayısta soğuktur.'], simdi: ['Your soup [is getting|get] *cold*.', 'Çorban soğuyor.'],
       gecmis: ['I [caught|catch] a *cold* on the ferry.', 'Vapurda nezle oldum.'], gelecek: ['It [will be|be] very *cold* tonight.', 'Bu gece çok soğuk olacak.'] } },
     { id: 'push', en: 'push', tr: 'itmek', tur: 'fiil', sira: 868, bicim: 'push / pushes, pushing, pushed', not: 'Kapıda yazar: {Push}, “itiniz”. Tersi {pull}. Düğmeye basmak {push a button}. Birini zorlamak da {push}: {Don’t push me!}', cumle: {
-      genis: ['He always [pushes|push] the wrong button.', 'Hep basılmayacak düğmeye basar.'], simdi: ['Two men [are pushing|push] our car.', 'İki adam arabamızı itiyor.'],
+      genis: ['He always [pushes|push] the wrong button.', 'Hep yanlış düğmeye basar.'], simdi: ['Two men [are pushing|push] our car.', 'İki adam arabamızı itiyor.'],
       gecmis: ['She [pushed|push] the door with her foot.', 'Kapıyı ayağıyla itti.'], gelecek: ['I [will push|push] you on the swing.', 'Seni salıncakta sallayacağım.'] } },
     { id: 'quarter', en: 'quarter', tr: 'çeyrek', tur: 'isim', sira: 869, bicim: 'quarter, quarters', not: 'Saat: {quarter past six} altıyı çeyrek geçe, {quarter to six} altıya çeyrek var. Dörtte bir. ABD’de 25 sentlik para.', cumle: {
       genis: ['The bus [comes|come] at a *quarter* past.', 'Otobüs çeyrek geçe gelir.'], simdi: ['She [is cutting|cut] the apple into *quarters*.', 'Elmayı dörde bölüyor.'],
@@ -30,7 +30,7 @@
     { id: 'competition', en: 'competition', tr: 'yarışma; rekabet', tur: 'isim', sira: 875, bicim: 'competition, competitions', not: 'Yarışmaya girmek {enter a competition}. İş dünyasında rekabet ve rakipler {the competition}. Fiili {compete}, yarışmacı {competitor}.', cumle: {
       genis: ['The *competition* [starts|start] at noon.', 'Yarışma öğlen başlar.'], simdi: ['Our school [is planning|plan] a chess *competition*.', 'Okulumuz bir satranç yarışması planlıyor.'],
       gecmis: ['My pumpkin [won|win] the *competition*.', 'Yarışmayı balkabağım kazandı.'], gelecek: ['The *competition* [will be|be] hard this year.', 'Rekabet bu yıl zorlu olacak.'] } },
-    { id: 'theory', en: 'theory', tr: 'kuram, teori', tur: 'isim', sira: 876, bicim: 'theory, theories', not: 'Çoğulu {theories}. Kâğıt üstünde: {in theory}. Tersi {in practice}. Müzik teorisi {music theory}: bunu iyi bilirsin. {th} dişlerin arasından.', cumle: {
+    { id: 'theory', en: 'theory', tr: 'kuram, teori', tur: 'isim', sira: 876, bicim: 'theory, theories', not: 'Çoğulu {theories}. Kâğıt üstünde: {in theory}. Tersi {in practice}. Müzik teorisi {music theory}. {th} dişlerin arasından.', cumle: {
       genis: ['In *theory*, this [works|work].', 'Teoride bu işe yarar.'], simdi: ['She [is testing|test] a new *theory*.', 'Yeni bir kuramı sınıyor.'],
       gecmis: ['His *theory* [explained|explain] everything.', 'Kuramı her şeyi açıkladı.'], gelecek: ['We [will study|study] music *theory* first.', 'Önce müzik teorisi çalışacağız.'] } },
     { id: 'propose', en: 'propose', tr: 'önermek; evlenme teklif etmek', tur: 'fiil', sira: 877, bicim: 'propose / proposes, proposing, proposed', not: 'Toplantıda resmî öneri: {propose a plan}. Diz çöküp yapılan: {propose to somebody}. Gündelik öneri {suggest}. İsmi {proposal}.', cumle: {
@@ -44,7 +44,7 @@
       gecmis: ['Her *argument* [changed|change] my mind.', 'Gerekçesi fikrimi değiştirdi.'], gelecek: ['That *argument* [will convince|convince] nobody.', 'O gerekçe kimseyi ikna etmeyecek.'] } },
     { id: 'adult', en: 'adult', tr: 'yetişkin', tur: 'isim', sira: 880, bicim: 'adult, adults', not: 'On sekiz ve üstü. Vurgu iki türlü: {A-dult} ya da {a-DULT}. Günlük dilde {grown-up} daha sıcak. Bilet gişesinde: {Two adults, please}.', cumle: {
       genis: ['An *adult* ticket [costs|cost] ten euros.', 'Yetişkin bileti on avro.'], simdi: ['Two *adults* [are waiting|wait] outside.', 'Dışarıda iki yetişkin bekliyor.'],
-      gecmis: ['The *adults* [danced|dance] more than the children.', 'Yetişkinler çocuklardan çok dans etti.'], gelecek: ['You [will be|be] an *adult* one day.', 'Bir gün yetişkin olacaksın.'] } },
+      gecmis: ['The *adults* [danced|dance] more than the children.', 'Yetişkinler çocuklardan daha çok dans etti.'], gelecek: ['You [will be|be] an *adult* one day.', 'Bir gün yetişkin olacaksın.'] } },
     { id: 'fly', en: 'fly', tr: 'uçmak; sinek', tur: 'fiil / isim', sira: 881, bicim: 'fly / flies, flying, flew', not: 'Üç biçim: {fly, flew, flown}. Uçakla gitmek {fly to Rome}. Zaman uçar {Time flies}. Sinek de {fly}: uçan şey!', cumle: {
       genis: ['Time [flies|fly] when you’re with friends.', 'Arkadaşlarlayken zaman uçar gider.'], simdi: ['A bee [is flying|fly] around my head.', 'Başımın çevresinde bir arı uçuyor.'],
       gecmis: ['We [flew|fly] over the mountains.', 'Dağların üstünden uçtuk.'], gelecek: ['She [will fly|fly] to Rome on Friday.', 'Cuma günü Roma’ya uçacak.'] } },
